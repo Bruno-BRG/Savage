@@ -1,0 +1,154 @@
+[
+ {
+  "title": "Rolagens de Característica",
+  "items": [
+   "Dif. padrão 4. Cada 4 acima = uma ampliação.",
+   "Dados explodem (Ás): role de novo e some no máximo.",
+   "Carta Selvagem rola também o Dado Selvagem (d6) e fica com o maior.",
+   "Falha Crítica: Dado de Característica e Dado Selvagem dão 1.",
+   "Sem perícia: d4-2.",
+   "Ação Múltipla: -2 por ação extra (máx. 3 ações).",
+   "Benes: rerrolar uma Característica, Absorver dano, recuperar de Abalado."
+  ]
+ },
+ {
+  "title": "Distância",
+  "items": [
+   "Curta: 0",
+   "Média: -2",
+   "Longa: -4",
+   "Extrema (até 4× Longa): -8, só Mirando ou com luneta."
+  ]
+ },
+ {
+  "title": "Cobertura",
+  "items": [
+   "Leve (até 25%): -2",
+   "Média (50%): -4",
+   "Pesada (75%): -6",
+   "Quase total (90%+): -8"
+  ]
+ },
+ {
+  "title": "Iluminação",
+  "items": [
+   "Penumbra: -2",
+   "Escuridão: -4 (alvos invisíveis além de 10 quadros)",
+   "Breu: -6"
+  ]
+ },
+ {
+  "title": "Ataques Localizados",
+  "items": [
+   "Membro: -2",
+   "Mão: -4 (pode Desarmar)",
+   "Cabeça ou órgãos vitais: -4, +4 de dano",
+   "Rosto com capacete aberto: -5"
+  ]
+ },
+ {
+  "title": "Opções de Combate",
+  "items": [
+   "Ataque Selvagem: +2 acerto e dano, fica Vulnerável.",
+   "Agrupar: +1 por atacante adjacente extra (máx. +4).",
+   "Defensor Desarmado: +2 contra quem não tem arma.",
+   "Defender: Aparar +4 (ação inteira).",
+   "Mirar: +2 ou ignora 2 pontos de penalidade.",
+   "Finalização: alvo indefeso, +4 (Vulnerável não acumula).",
+   "Empurrar, Agarrar, Desarmar, Testes (Desafios): resistidos.",
+   "Prender a Respiração / Recuar: ataque livre dos adjacentes."
+  ]
+ },
+ {
+  "title": "Dano",
+  "items": [
+   "Dano ≥ Resistência: Abalado.",
+   "Cada ampliação sobre a Resistência: +1 Ferimento.",
+   "Abalado de novo: sofre um Ferimento.",
+   "Ampliação no ataque: +1d6 de dano.",
+   "Ferimentos: -1 por nível em Características e Movimentação (máx. -3).",
+   "Além de 3 Ferimentos: Incapacitado (Vigor; role na Tabela de Lesões)."
+  ]
+ },
+ {
+  "title": "Recuperação",
+  "items": [
+   "Abalado: no início do turno, Espírito (ação livre). Sucesso remove.",
+   "Atordoado: Vigor no início do turno. Sucesso: Distraído e Vulnerável; ampliação: sem efeito.",
+   "Cura natural: Vigor a cada 5 dias (ampliação cura 2).",
+   "Hora de Ouro: Curar remove Ferimentos sofridos há menos de uma hora.",
+   "Fadiga e Exaustão: melhoram um nível por hora (salvo outra fonte)."
+  ]
+ },
+ {
+  "title": "Estágios",
+  "items": [
+   "Novato: 0–3 Progressos",
+   "Experiente: 4–7",
+   "Veterano: 8–11",
+   "Heroico: 12–15",
+   "Lendário: 16+"
+  ]
+ },
+ {
+  "title": "Progresso (um por vez)",
+  "items": [
+   "Ganhar uma nova Vantagem.",
+   "Aumentar uma perícia ≥ ao atributo ligado em um tipo.",
+   "Aumentar duas perícias abaixo do atributo ligado em um tipo cada.",
+   "Comprar uma nova perícia em d4.",
+   "Aumentar um atributo em um tipo (uma vez por Estágio; Lendário: a cada 2 Progressos).",
+   "Remover uma Complicação Menor ou reduzir uma Maior para Menor."
+  ]
+ },
+ {
+  "title": "Tamanho e Escala",
+  "items": [
+   "Minúsculo (Tamanho −4): Escala −6 (corvo, rato)",
+   "Muito Pequeno (−3): Escala −4 (gato, cão pequeno)",
+   "Pequeno (−2): Escala −2 (coiote, lince)",
+   "Normal (−1 a 3): Escala 0 (humano, lobo, cavalo, touro)",
+   "Grande (4 a 7): Escala +2, +1 Ferimento (tubarão branco, elefante, T-Rex)",
+   "Enorme (8 a 11): Escala +4, +2 Ferimentos (dragão, baleia)",
+   "Colossal (12+): Escala +6, +3 Ferimentos (kaiju)",
+   "O Tamanho soma direto na Resistência. A diferença de Escala modifica o ataque."
+  ]
+ },
+ {
+  "title": "Modelos de Área",
+  "items": [
+   "Pequeno: 4 m de diâmetro (2 alvos sem mapa)",
+   "Médio: 8 m (3 alvos)",
+   "Grande: 12 m (4 alvos)",
+   "Cone: 18 m (3 alvos)"
+  ]
+ },
+ {
+  "title": "Velocidade Relativa",
+  "items": [
+   "95 km/h: −1",
+   "190 km/h: −2",
+   "380 km/h: −4",
+   "Mach 1+: −6",
+   "Mach 2+: −8",
+   "Perto da luz: −10"
+  ]
+ },
+ {
+  "title": "Tarefas Dramáticas",
+  "items": [
+   "Ação contra o relógio: X fichas de tarefa em N rodadas.",
+   "Sucesso dá 1 ficha, ampliação 2.",
+   "Carta de Ação de Paus: Complicação — a rolagem tem −2; falha = desastre ou falha total.",
+   "Curinga: +2 em todas as rolagens dessa rodada."
+  ]
+ },
+ {
+  "title": "Encontro Rápido",
+  "items": [
+   "Cada herói faz uma rolagem de perícia que represente sua contribuição.",
+   "Sucesso conta; ampliação conta como dois.",
+   "Falhas custam recursos, Fadiga ou Ferimentos (critério do Mestre)."
+  ]
+ }
+]

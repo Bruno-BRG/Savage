@@ -1,0 +1,742 @@
+[
+ {
+  "name": "Aranha Gigante",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Aranhas gigantes são do tamanho de cães grandes e vivem em ninhos de 1d6 + 2 aracnídeos. Elas saem com frequência para caçar em grupos, quando presas são escassas em seus covis. Seus covis são forrados com ossos e itens de suas vítimas, sendo frequentemente fartos em tesouros para aqueles corajosos o bastante para tentar obtê-los.",
+  "attributes": "Agilidade d10, Astúcia d4 (A), Espírito d6, Força d10, Vigor d6",
+  "skills": "Atirar d10, Atletismo d10, Furtividade d10, Intimidar d10, Lutar d8, Perceber d8",
+  "pace": "8",
+  "parry": "6",
+  "toughness": "4",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Andar Nas Paredes: As criaturas se movem com toda sua Movimentação nas paredes e no teto! Sinistro!",
+   "Mordida: For+d4.",
+   "Tamanho -1: Essas aranhas são do tamanho de um cachorro.",
+   "Tecer: Aranhas podem lançar teias de seu tórax que são do tamanho de um Modelo Pequeno de Explosão. Isso é uma rolagem de Atirar com Distância de 6 quadros. Um acerto significa que a vitima está Enredada ou Presa com uma ampliação (veja Preso e Enredado, pág. 124).",
+   "Veneno (-4): Geralmente Moderado ou Letal. Veja pág. 147."
+  ]
+ },
+ {
+  "name": "Aves de Rapina",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Águias, falcões e grandes aves de rapina similares.",
+  "attributes": "Agilidade d8, Astúcia d4 (A), Espírito d6, Força d4-2, Vigor d6",
+  "skills": "Atletismo d8, Furtividade d8, Lutar d6, Perceber d10",
+  "pace": "3",
+  "parry": "5",
+  "toughness": "2",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Mordida/Garras: For+d4.",
+   "Tamanho −3 (Muito Pequeno): Aves de Rapina são leves e medem cerca de trinta centímetros.",
+   "Voo: Aves de Rapina voam com Movimentação 48 quadros."
+  ]
+ },
+ {
+  "name": "Bando",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Às vezes os inimigos mais mortais vêm nos menores frascos. O bando descrito abaixo pode ser de praticamente qualquer coisa – de formigas que mordem a vespas que ferroam. Eles cobrem uma área igual a um Modelo Médio de Explosão ou um Modelo Pequeno de Explosão e atacam todos em seu interior a cada rodada. Quando um bando é Incapacitado ele é dispersado.",
+  "attributes": "Agilidade d10, Astúcia d4 (A), Espírito d12, Força d8, Vigor d10",
+  "skills": "Perceber d6",
+  "pace": "10",
+  "parry": "4",
+  "toughness": "7",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Bando: Aparar +2. Como o bando é composto de dezenas, centenas ou milhares de criaturas, armas cortantes e perfurantes não causam nenhum dano real. Armas de área funcionam normalmente e um personagem pode pisotear para infligir dano com Força a cada rodada. É possível evadir de alguns bandos (abelhas, vespas, pássaros) ficando completamente submerso.",
+   "Divisão: Alguns bandos se dividem em dois bandos menores quando são Feridos (critério do Mestre). Reduza o Modelo de Explosão um tamanho depois de um Ferimento; bandos Pequenos são destruídos.",
+   "Mordida ou Ferroada: Bandos atacam suas vítimas com centenas de pequenas mordidas a cada rodada, acertando automaticamente e causando 2d4 de dano a todos no modelo no final de seu turno. Dano é aplicado ao ponto menos protegido (vítimas em trajes completamente selados são imunes). Bandos não são inteligentes o suficiente para fazer qualquer coisa além de se mover e morder e não deveriam realizar ações múltiplas, desafios etc."
+  ]
+ },
+ {
+  "name": "Cão/Lobo",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "As estatísticas abaixo são para cães grandes de ataque, como Rottweiler e Doberman Pinscher, assim como lobos, hienas e similares.",
+  "attributes": "Agilidade d8, Astúcia d6 (A), Espírito d6, Força d6, Vigor d6",
+  "skills": "Atletismo d8, Furtividade d8, Lutar d6, Perceber d10",
+  "pace": "8",
+  "parry": "5",
+  "toughness": "4",
+  "edges": "Prontidão",
+  "gear": "",
+  "special": [
+   "Mordida: For+d4.",
+   "Tamanho -1: Esses caninos pesam cerca de 30 quilos e suas cabeças chegam a mais ou menos a altura da cintura de um humano médio.",
+   "Velocidade: dado de corrida d10."
+  ]
+ },
+ {
+  "name": "Cavalo",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Cavalos de montaria equilibram velocidade com capacidade de carga.",
+  "attributes": "Agilidade d8, Astúcia d4 (A), Espírito d6, Força d12, Vigor d8",
+  "skills": "Atletismo d8, Lutar d4, Perceber d6",
+  "pace": "12",
+  "parry": "4",
+  "toughness": "8",
+  "edges": "Ligeiro",
+  "gear": "",
+  "special": [
+   "Coice: For+d4, na frente ou na traseira, conforme desejado.",
+   "Tamanho 2: Um cavalo típico pesa cerca de 500 quilos."
+  ]
+ },
+ {
+  "name": "Cavalo de Guerra",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Cavalos de guerra são criaturas grandes treinadas para agressão. Eles são treinados para lutar com ambos os cascos, tanto dianteiros quanto traseiros.",
+  "attributes": "Agilidade d6, Astúcia d4 (A), Espírito d6, Força d12+2, Vigor d10",
+  "skills": "Atletismo d6, Lutar d8, Perceber d6",
+  "pace": "8",
+  "parry": "6",
+  "toughness": "10",
+  "edges": "Ligeiro",
+  "gear": "",
+  "special": [
+   "Coice: For+d4, na frente ou na traseira, conforme desejado.",
+   "Tamanho 3: Cavalos de guerra são criaturas grandes criadas pelo seu poder e estatura."
+  ]
+ },
+ {
+  "name": "Draco",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Dracos são dragões não-voadores com inteligência animal (no lugar da consciência mais humana dos dragões verdadeiros). Contudo, eles são muito mais agressivos em combate direto do que seus primos distantes.",
+  "attributes": "Agilidade d6, Astúcia d6(A), Espírito d10, Força d12+6, Vigor d12",
+  "skills": "Atletismo d8, Furtividade d6, Intimidar d12, Lutar d10, Perceber d8",
+  "pace": "6",
+  "parry": "7",
+  "toughness": "18 (4)",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Armadura +4: Pele Escamosa.",
+   "Golpe de Cauda: For. A criatura pode fazer um ataque livre contra até dois oponentes na lateral ou atrás dela sem penalidade.",
+   "Medo: Dracos são criaturas assustadoras de se ver.",
+   "Mordida/Garras: For+d8.",
+   "Resiliente: Dracos podem receber um Ferimento antes que sejam Incapacitados.",
+   "Sopro de Fogo: Dracos sopram fogo causando 3d6 de dano (veja Armas de Sopro pág. 211).",
+   "Tamanho 6 (Grande): Dracos têm 6 metros de comprimento do focinho até a cauda."
+  ]
+ },
+ {
+  "name": "Dragão",
+  "wildcard": true,
+  "hindrances": "",
+  "description": "Dragões são monstros cuspidores de fogo que trazem ruína e desespero às vilas que assolam. Tais criaturas não devem ser combatidas levianamente, sendo mais do que um desafio, mesmo para um grupo de aventureiros experientes. Estas criaturas também são muito inteligentes e usarão tudo que tiverem a seu favor quando confrontadas por pretendentes a matadores de dragões.",
+  "attributes": "Agilidade d8, Astúcia d8, Espírito d10, Força d12+8, Vigor d12",
+  "skills": "Atletismo d10, Conhecimento Geral d6, Furtividade d8, Intimidar d12, Lutar d10, Perceber d12, Persuadir d10",
+  "pace": "8",
+  "parry": "7",
+  "toughness": "20 (4)",
+  "edges": "Frenesi (Apr), Focado",
+  "gear": "",
+  "special": [
+   "Armadura +4: Pele Escamosa.",
+   "Esmagar: Dragões ignoram até 4 pontos de penalidades por Escala quando atacam com suas garras.",
+   "Golpe de Cauda: For+d4. A criatura pode fazer um ataque livre contra até dois oponentes na lateral ou atrás dela sem penalidade.",
+   "Medo (-2): Qualquer um que veja um poderoso dragão deve fazer um teste de Medo -2.",
+   "Mordida/Garras: For+d8.",
+   "Sopro de Fogo: Dragões sopram fogo causando 3d6 de dano (veja Armas de Sopro, pág. 211).",
+   "Robusto: A criatura não sofre um ferimento por ser Abalado duas vezes.",
+   "Tamanho 8 (Enorme): Dragões são criaturas enormes com mais de 12 metros de comprimento do nariz até a cauda e pesando mais de 15 toneladas.",
+   "Voo: Dragões têm uma Movimentação Voando de 24 quadros."
+  ]
+ },
+ {
+  "name": "Elemental da Água",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Estes espíritos são criaturas borbulhantes de água em forma humana.",
+  "attributes": "Agilidade d8, Astúcia d6, Espírito d6, Força d10, Vigor d10",
+  "skills": "Atirar d8, Atletismo d6, Furtividade d8, Lutar d8, Perceber d6",
+  "pace": "6",
+  "parry": "6",
+  "toughness": "7",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Aquático: Movimentação 12.",
+   "Batida: For+d6, dano não letal.",
+   "Elemental: Sem dano adicional por Ataques Localizados, ignora 1 ponto de Penalidades por Ferimento, não respira, imune a doenças e veneno.",
+   "Escoar: Pode se espremer através de qualquer vão poroso como se fosse Terreno Acidentado.",
+   "Imunidade: Imune a ataques baseados em água.",
+   "Jato D’água: Pode projetar uma torrente de água usando um Modelo de Cone e sua perícia Atirar. Aqueles apanhados dentro recebem 2d6 de dano não letal. Pode ser Evadido."
+  ]
+ },
+ {
+  "name": "Elemental do Ar",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Elementais do ar se manifestam como redemoinhos conscientes.",
+  "attributes": "Agilidade d12, Astúcia d6, Espírito d6, Força d8, Vigor d6",
+  "skills": "Atirar d6, Atletismo d10, Furtividade d10, Lutar d8, Perceber d8",
+  "pace": "—",
+  "parry": "6",
+  "toughness": "5",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Elemental: Sem dano adicional por Ataques Localizados, ignora 1 ponto de Penalidades por Ferimento, não respira, imune a doenças e veneno.",
+   "Invulnerabilidade: Imune a ataques não mágicos.",
+   "Forma Gasosa: Pode manobrar através de qualquer superfície não sólida, passar através de fendas em portas ou janelas, subir como bolhas pela água etc.",
+   "Rajada de Vento: Elementais do ar podem mandar rajadas direcionadas de vento para empurrar seus inimigos. Eles podem escolher um alvo ou um Modelo de Cone e usam sua perícia Atirar para a rolagem. Aqueles que são afetados devem fazer uma rolagem de Força (com -2 se o elemental conseguiu uma ampliação) ou são atirados a 2d6 quadros. Qualquer um que acerte um objeto rígido (como uma parede) recebe 2d4 de dano não letal.",
+   "Voo: Elementais voam com Movimentação 12."
+  ]
+ },
+ {
+  "name": "Elemental do Fogo",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Elementais do fogo surgem como uma chama em forma humana.",
+  "attributes": "Agilidade d12+1, Astúcia d8, Espírito d8, Força d4, Vigor d6",
+  "skills": "Atirar d8, Atletismo d8, Furtividade d6, Lutar d10, Perceber d6",
+  "pace": "6",
+  "parry": "7",
+  "toughness": "5",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Ataque de Chamas: Pode projetar uma rajada ardente de fogo usando um Modelo de Cone e sua perícia Atirar. Personagens ali dentro recebem 3d6 de dano e podem pegar Fogo (veja pág. 144). Pode ser Evadido.",
+   "Elemental: Sem dano adicional por Ataques Localizados, ignora 1 ponto de Penalidades por Ferimento, não respira, imune a doenças e veneno.",
+   "Imunidade: Elementais do fogo são imunes a ataques baseados em calor e fogo.",
+   "Toque Flamejante: For+d6, chance de pegar Fogo (veja pág. 144)."
+  ]
+ },
+ {
+  "name": "Elemental da Terra",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Elementais da terra se manifestam como aglomerados de terra e pedra numa forma vagamente humana com um metro e meio de altura. Embora incrivelmente fortes, eles também são muito lentos e pesados.",
+  "attributes": "Agilidade d6, Astúcia d4, Espírito d6, Força d12, Vigor d10",
+  "skills": "Atletismo d6, Furtividade d6, Lutar d8, Perceber d4",
+  "pace": "4",
+  "parry": "6",
+  "toughness": "11 (4)",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Armadura +4: Pele de pedra.",
+   "Cavar (10 quadros): Elementais da terra podem se fundir ao solo.",
+   "Elemental: Sem dano adicional por Ataques Localizados, ignora 1 ponto de Penalidades por Ferimento, não respira, imune a doenças e veneno.",
+   "Imunidade: Imune a ataques baseados em terra (incluindo pedras atiradas ou poderes com Manifestações de terra, lama, pedras ou areia).",
+   "Pancada: For+d6.",
+   "Resiliente: Elementais da terra podem receber um Ferimento antes que sejam Incapacitados."
+  ]
+ },
+ {
+  "name": "Esqueleto",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "A pele desses mortos revividos já apodreceu, deixando-os ligeiramente mais rápidos que os zumbis ainda cobertos de carne. São encontrados geralmente em bandos nas legiões de um necromante maligno.",
+  "attributes": "Agilidade d8, Astúcia d4, Espírito d4, Força d6, Vigor d6",
+  "skills": "Atirar d6, Atletismo d6, Intimidar d6, Lutar d6, Perceber d4",
+  "pace": "7",
+  "parry": "5",
+  "toughness": "7",
+  "edges": "—",
+  "gear": "Varia",
+  "special": [
+   "Destemido: Esqueletos são Imunes a Medo e Intimidação.",
+   "Garras: For+d4.",
+   "Morto Vivo: +2 Resistência; +2 para se recuperar de Abalado; sem dano adicional por Ataques Localizados; ignora 1 ponto de Penalidades por Ferimentos; não respira; imune a doenças e veneno."
+  ]
+ },
+ {
+  "name": "Fantasma",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Espectros, sombras e assombrações às vezes retornam da morte para assombrar os vivos ou cumprir algum objetivo inacabado.",
+  "attributes": "Agilidade d6, Astúcia d6, Espírito d10, Força d6, Vigor d6",
+  "skills": "Atletismo d6, Conhecimento Geral d8, Furtividade d12, Intimidar d12, Lutar d6 Perceber d12, Provocar d10",
+  "pace": "6",
+  "parry": "5",
+  "toughness": "5",
+  "edges": "—",
+  "gear": "Objetos arremessados (For+d4)",
+  "special": [
+   "Etéreo: Fantasmas podem ficar invisíveis e imateriais à vontade e só podem ser feridos por ataques mágicos.",
+   "Medo (-2): Fantasmas provocam testes de Medo com -2 quando permitem que outros os vejam."
+  ]
+ },
+ {
+  "name": "Gato Pequeno",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Este é um gato doméstico comum, do tipo que pode ser um familiar para um conjurador, um companheiro animal para um Senhor das Feras ou uma forma alternativa para o poder mudança de forma.",
+  "attributes": "Agilidade d8, Astúcia d6 (A), Espírito d10, Força d4−3, Vigor d6",
+  "skills": "Atletismo d8, Furtividade d8, Perceber d6",
+  "pace": "6",
+  "parry": "2",
+  "toughness": "2",
+  "edges": "Acrobata",
+  "gear": "",
+  "special": [
+   "Mordida/Garras: For.",
+   "Tamanho −3 (Muito Pequeno): Geralmente gatos possuem menos de 30 centímetros.",
+   "Visão No Escuro: Gatos ignoram penalidades por Penumbra e Escuridão."
+  ]
+ },
+ {
+  "name": "Goblin",
+  "wildcard": false,
+  "hindrances": "Ganancioso (Maior)",
+  "description": "Goblins dos mitos e lendas são criaturas muito mais sinistras do que alguns jogos e a ficção retratam. Nos contos originais, eles eram criaturas terríveis que invadiam casas no meio da noite para roubar e devorar crianças desobedientes. As estatísticas aqui funcionam tanto para os goblins sombrios de “contos de fadas” como para aqueles encontrados ao lado de orcs em jogos de RPG contemporâneos.",
+  "attributes": "Agilidade d8, Astúcia d6, Espírito d6, Força d4, Vigor d6",
+  "skills": "Atirar d8, Atletismo d6, Conhecimento Geral d10, Furtividade d10, Lutar d6, Perceber d6, Persuadir d4, Provocar d6",
+  "pace": "5",
+  "parry": "5",
+  "toughness": "4",
+  "edges": "—",
+  "gear": "Lança curta (For+d4), Arco (Distância 12/24/48, Dano 2d6)",
+  "special": [
+   "Infravisão: Diminui penalidades por iluminação à metade quando ataca alvos com calor.",
+   "Tamanho -1: Goblins medem entre 90 centímetros e 1,20 metro de altura."
+  ]
+ },
+ {
+  "name": "Jacaré/Crocodilo",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Jacarés e crocodilos são elementos comuns da maioria dos jogos de aventura do gênero pulp. As estatísticas aqui representam um exemplar mediano de ambas as famílias. Versões muito maiores são frequentemente encontradas em áreas mais remotas.",
+  "attributes": "Agilidade d4, Astúcia d4 (A), Espírito d6, Força d10, Vigor d10",
+  "skills": "Atletismo d6, Furtividade d8, Lutar d8, Perceber d8",
+  "pace": "3",
+  "parry": "6",
+  "toughness": "10 (2)",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Aquático: Movimentação 5.",
+   "Armadura +2: Pele grossa.",
+   "Mordida: For+d6.",
+   "Rolar: Crocodilos e jacarés prendem sua vítimas com suas mandíbulas e rolam com elas. Se um desses grandes répteis acertar com uma ampliação, seu bônus de dano é um d10 em vez de um d6.",
+   "Tamanho 1: Crocodilos comuns têm cerca de 2 metros de comprimento, são pesados e pesam cerca de 250 quilos."
+  ]
+ },
+ {
+  "name": "Leão",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Os reis da selva são predadores ferozes, particularmente em campo aberto, onde suas presas não podem procurar abrigo.",
+  "attributes": "Agilidade d8, Astúcia d6 (A), Espírito d10, Força d12, Vigor d8",
+  "skills": "Atletismo d10, Furtividade d10, Lutar d8, Perceber d8",
+  "pace": "8",
+  "parry": "6",
+  "toughness": "7",
+  "edges": "Frenesi (Apr)",
+  "gear": "",
+  "special": [
+   "Bote: Leões dão o bote em suas presas para tirar o melhor de seu peso e suas garras. Se um leão fizer um Ataque Selvagem, ele adiciona +4 no dano em vez de +2.",
+   "Mordida/Garras: For+d6.",
+   "Tamanho 1: pesam cerca de 200 quilos.",
+   "Visão No Escuro: Leões ignoram penalidades por Penumbra e Escuridão."
+  ]
+ },
+ {
+  "name": "Liche",
+  "wildcard": true,
+  "hindrances": "",
+  "description": "Talvez seja a criatura mais diabólica de qualquer mundo de fantasia. O Liche é um necromante tão consumido pela magia negra que eventualmente se torna ele mesmo um morto-vivo.",
+  "attributes": "Agilidade d6, Astúcia d12+2, Espírito d10, Força d10, Vigor d10",
+  "skills": "Atletismo d6, Conhecimento Geral d8, Conjurar d12, Intimidar d12, Lutar d8, Ocultismo d12+2, Perceber d10, Persuadir d8",
+  "pace": "6",
+  "parry": "6",
+  "toughness": "15 (6)",
+  "edges": "Concentração, Extremamente Focado, Mago",
+  "gear": "Armadura mágica (+6), outros itens mágicos",
+  "special": [
+   "Feitiços: Liches têm 50 Pontos de Poder e conhecem todos os feitiços disponíveis.",
+   "Morto Vivo: +2 Resistência; +2 para se recuperar de Abalado; sem dano adicional por Ataques Localizados; ignora 1 ponto de Penalidades por Ferimentos; não respira; imune a doenças e veneno.",
+   "Toque da Morte: Liches drenam a vida daqueles ao seu redor com um toque. Em vez de um ataque normal, um liche pode fazer um Ataque de Toque (pág. 115). Cada ampliação em sua rolagem de Lutar automaticamente inflige um Ferimento ao seu alvo.",
+   "Zumbi: Liches, antes de mais nada são necromantes. Os mortos-vivos que eles ressuscitam através do feitiço zumbi são permanentes e eles podem escolher ressuscitar esqueletos assim como zumbis se desejarem. Alguns liches possuem exércitos inteiros de mortos-vivos à sua disposição."
+  ]
+ },
+ {
+  "name": "Lobo Atroz",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Lobos atrozes são muito grandes e ferozes, geralmente sendo usados por orcs como cães de ataque. Eles também podem ser encontrados em alcateias nas mais profundas e escuras florestas.",
+  "attributes": "Agilidade d8, Astúcia d4 (A), Espírito d6, Força d8, Vigor d8",
+  "skills": "Atletismo d8, Furtividade d8, Intimidar d8, Lutar d8, Perceber d6",
+  "pace": "10",
+  "parry": "6",
+  "toughness": "6",
+  "edges": "Prontidão",
+  "gear": "",
+  "special": [
+   "Mordida: For+d6.",
+   "Velocidade: dado de corrida d10."
+  ]
+ },
+ {
+  "name": "Lobisomem",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Quando uma lua cheia emerge, humanos infectados com licantropia perdem o controle e transformam-se em criaturas propensas ao assassinato. Alguns abraçam seu estado maldito e se satisfazem na destruição que causam. Customize as Habilidades Especiais que fizerem mais sentido para o seus estripadores em particular. Licantropos mais velhos ou “de sangue puro” podem ser Invulneráveis a tudo menos prata ou magia, por exemplo.",
+  "attributes": "Agilidade d8, Astúcia d6, Espírito d6, Força d12+2, Vigor d10",
+  "skills": "Atletismo d8, Conhecimento Geral d8, Furtividade d10, Intimidar d10, Lutar d12+2, Perceber d12, Sobrevivência d10",
+  "pace": "8",
+  "parry": "9",
+  "toughness": "8",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Infecção: Qualquer um morto por um lobisomem uma chance de 50% de também retornar como um lobisomem. O personagem se transforma involuntariamente a cada lua cheia. Ele só ganha controle sobre sua licantropia depois de 1d6 anos como um lobisomem.",
+   "Infravisão: Diminui penalidades por iluminação à metade quando ataca alvos com calor.",
+   "Medo (-2): Lobisomens gelam o sangue daqueles que os veem.",
+   "Mordida/Garras: For+d8.",
+   "Regeneração Rápida: Lobisomens podem tentar uma rolagem de cura natural a cada rodada a menos que os Ferimentos tenham sido causados por objetos de prata.",
+   "Tamanho 1: Lobisomens são criaturas robustas."
+  ]
+ },
+ {
+  "name": "Mecha",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "As estatísticas abaixo são para uma sentinela altamente mecanizada com 4m de altura que pode ser encontrada em uma campanha típica de ficção científica “hard”. É uma plataforma leve de patrulha com inteligência razoável, um kit de sensores e alta capacidade de manobra. Mechas apropriados para batalha possuem blindagem consideravelmente melhores, são maiores e possuem arsenal mais especializado.",
+  "attributes": "Agilidade d4, Astúcia d6, Espírito d4, Força d12+4, Vigor d8",
+  "skills": "Atirar d8, Lutar d6, Perceber d10",
+  "pace": "10",
+  "parry": "5",
+  "toughness": "14 (4)",
+  "edges": "Prontidão (Sensores)",
+  "gear": "Normalmente uma metralhadora ou lança-chamas",
+  "special": [
+   "Armadura +4",
+   "Construto: +2 para se recuperar de Abalado; ignora 1 ponto de Penalidades por Ferimento; não respira ou sofre por doença ou veneno.",
+   "Destemido: Mechas são imunes a Medo e Intimidação, mas podem ser espertos o suficiente para reagirem a situações que provocam medo apropriadamente.",
+   "Tamanho 4 (Grande): O mecha tem cerca de 4 metros de altura.",
+   "Visão Noturna: Kit de sensores ignora penalidades por Iluminação."
+  ]
+ },
+ {
+  "name": "Minotauro",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Minotauros medem mais de 2m de altura e possuem cabeças bovinas enormes com chifres. São usados como guardiões de labirintos em muitos mundos de fantasia. Em outros, eles são apenas outra raça de criaturas ocupando um território selvagem fantástico. Em todos os casos, são feras selvagens ansiosas pela batalha e pelo sabor da carne de seus inimigos.",
+  "attributes": "Agilidade: d8, Astúcia: d6, Espírito: d8, Força: d12+3, Vigor: d12",
+  "skills": "Atletismo d8, Conhecimento Geral d6, Furtividade d8, Intimidar d12, Lutar d10, Perceber d10, Persuadir d4",
+  "pace": "8",
+  "parry": "7 ou 8 (lança)",
+  "toughness": "12 (1)",
+  "edges": "Ligeiro",
+  "gear": "Armadura de couro (+1), lança (For+d6, Alcance 1, Aparar+1)",
+  "special": [
+   "Chifres: For+d4.",
+   "Resiliente: Minotauros podem receber um Ferimento antes que sejam Incapacitados.",
+   "Tamanho 3: Minotauros medem mais de 2 metros de altura e têm a massa muscular de um touro."
+  ]
+ },
+ {
+  "name": "Mula",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Mula é o cruzamento entre um burro e um cavalo e normalmente são usadas para transportar mercadorias pesadas ou puxar carroças. Como qualquer bom animal de estimação, o Mestre deve se sentir livre para dar à mula um pouco de personalidade. O ditado “teimoso como uma mula” certamente vem à cabeça.",
+  "attributes": "Agilidade d4, Astúcia d4(A), Espírito d6, Força d8, Vigor d8",
+  "skills": "Atletismo d4, Perceber d4",
+  "pace": "6",
+  "parry": "2",
+  "toughness": "8",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Coice: For.",
+   "Tamanho 2: Mulas são criaturas atarracadas pesando geralmente pouco menos de 500 quilos.",
+   "Teimoso: Mulas são animais “do contra”. Personagens devem subtrair 1 de suas rolagens de Cavalgar ao montá-las."
+  ]
+ },
+ {
+  "name": "Ogro",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Ogros são aparentados aos orcs e gigantes menores. Eles frequentemente são acolhidos por clãs orcs, que respeitam os brutamontes estúpidos por sua selvageria e força. Orcs frequentemente colocam seus ogros de “estimação” para lutar contra os de seus rivais.",
+  "attributes": "Agilidade d6, Astúcia d4, Espírito d6, Força d12+2, Vigor d12",
+  "skills": "Atletismo d6, Conhecimento Geral d6, Intimidar d8, Lutar d8, Perceber d4, Persuadir d4",
+  "pace": "7",
+  "parry": "6",
+  "toughness": "11 (1)",
+  "edges": "Brutamontes, Varredura",
+  "gear": "Peles grossas (+1), clava grande (For+d8)",
+  "special": [
+   "Resiliente: Ogros podem receber um Ferimento antes que sejam Incapacitados.",
+   "Tamanho 2: A maioria dos ogros tem quase 2,40 metros de altura, com barrigas arredondadas e braços e pernas pesados."
+  ]
+ },
+ {
+  "name": "Orc",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Orcs são humanoides selvagens de pele esverdeada com feições suínas, incluindo focinho e algumas vezes até mesmo presas. Possuem personalidades abomináveis e raramente fazem prisioneiros.",
+  "attributes": "Agilidade d6, Astúcia d4, Espírito d6, Força d8, Vigor d8",
+  "skills": "Atirar d6, Atletismo d6, Conhecimento Geral d6, Furtividade d6, Intimidar d8, Lutar d6, Perceber d6, Persuadir d4",
+  "pace": "6",
+  "parry": "5",
+  "toughness": "8 (1)",
+  "edges": "Brutamontes",
+  "gear": "Armadura de couro (+1), cimitarra (For+d8)",
+  "special": [
+   "Infravisão: Diminui penalidades por iluminação à metade quando atacam alvos com calor.",
+   "Tamanho 1: Orcs são ligeiramente maiores do que humanos."
+  ]
+ },
+ {
+  "name": "Orc, Líder Tribal",
+  "wildcard": true,
+  "hindrances": "",
+  "description": "O líder de pequenos clãs de orcs é sempre o brutamontes mais mortal do bando. Orcs líderes tribais geralmente possuem um item mágico ou dois em cenários onde tais coisas sejam relativamente comuns (a maioria dos mundos de “espada e feitiçaria”).",
+  "attributes": "Agilidade d8, Astúcia d6, Espírito d6, Força d10, Vigor d10",
+  "skills": "Atirar d8, Atletismo d8, Conhecimento Geral d8, Furtividade d6, Intimidar d10, Lutar d12, Perceber d6, Persuadir d6",
+  "pace": "6",
+  "parry": "8 (ou 7 Machado Grande)",
+  "toughness": "12 (4)",
+  "edges": "Brutamontes, Varredura",
+  "gear": "Colete de placas (+4), cota nos braços e pernas (+3), machado grande (For+d10, PA 2, Aparar -1)",
+  "special": [
+   "Infravisão: Diminuem à metade penalidades por Iluminação quando atacam alvos com calor.",
+   "Tamanho 1: Orcs são ligeiramente maiores do que humanos."
+  ]
+ },
+ {
+  "name": "Serpente Constritora",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Mais de 4 metros de comprimento raramente são mortais para o homem no mundo real, pois não são particularmente agressivas. Nos jogos, entretanto, tais criaturas podem ser provocadas, envenenar ou apenas agir sordidamente.",
+  "attributes": "Agilidade d4, Astúcia d4 (A), Espírito d8, Força d6, Vigor d6",
+  "skills": "Atletismo d6, Furtividade d6, Lutar d6, Perceber d10",
+  "pace": "4",
+  "parry": "5",
+  "toughness": "5",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Mordida: For.",
+   "Constrição: +2 em rolagens de Força e Atletismo feitas para agarrar."
+  ]
+ },
+ {
+  "name": "Serpente Venenosa",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Aqui estão estatísticas para Taipans (serpentes marrons australianas) e outras cobras e serpentes similares de tamanho médio portadoras de veneno extremamente mortal.",
+  "attributes": "Agilidade d8, Astúcia d4 (A), Espírito d6, Força d4-2, Vigor d6",
+  "skills": "Atletismo d6, Furtividade d8, Lutar d8, Perceber d12",
+  "pace": "4",
+  "parry": "6",
+  "toughness": "2",
+  "edges": "Rápido",
+  "gear": "",
+  "special": [
+   "Mordida: For+2.",
+   "Tamanho −3 (Muito Pequeno): A maioria das serpentes venenosas possui de 1 a 2 metros de comprimento, mas apenas alguns centímetros de espessura.",
+   "Veneno: O Mestre decide que tipo de veneno a serpente injeta (veja Veneno, pág. 147)."
+  ]
+ },
+ {
+  "name": "Soldado",
+  "wildcard": false,
+  "hindrances": "—",
+  "description": "Capangas, militares, soldados ou outros com treinamento básico atuam como infantaria para personagens mais poderosos. Eles devem ser customizados e equipados para sua função em particular.",
+  "attributes": "Agilidade d6, Astúcia d4, Espírito d6, Força d6, Vigor d6",
+  "skills": "Atirar d6, Atletismo d6, Conhecimento Geral d6, Furtividade d4, Intimidar d6, Lutar d6, Perceber d6, Persuadir d6",
+  "pace": "6",
+  "parry": "5",
+  "toughness": "5",
+  "edges": "Soldado",
+  "gear": "",
+  "special": []
+ },
+ {
+  "name": "Touro",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Touros normalmente só são agressivos com humanos quando estão enfurecidos. Porém, se você está procurando por estas estatísticas é porque o touro provavelmente já está furioso.",
+  "attributes": "Agilidade d6, Astúcia d4(A), Espírito d8, Força d12+3, Vigor d12",
+  "skills": "Atletismo d8, Lutar d4, Perceber d6",
+  "pace": "7",
+  "parry": "4",
+  "toughness": "11",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Chifres: For+d6.",
+   "Tamanho 3: A maioria dos touros pesa pouco menos de uma tonelada."
+  ]
+ },
+ {
+  "name": "Troll",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Nos mitos e lendas, trolls são criaturas carnívoras horríveis que vivem em florestas profundas, debaixo de pontes ou em cavernas escondidas nas montanhas. Nos jogos e na ficção moderna, são monstros com a habilidade de regenerar dano que não seja causado por fogo. Estas estatísticas refletem ambos os históricos.",
+  "attributes": "Agilidade d6, Astúcia d4, Espírito d6, Força d12+2, Vigor d10",
+  "skills": "Atletismo d6, Conhecimento Geral d8, Furtividade d4, Intimidar d10, Lutar d8, Perceber d6",
+  "pace": "7",
+  "parry": "6",
+  "toughness": "9 (1)",
+  "edges": "Brutamontes, Varredura (Apr)",
+  "gear": "Clava com espinhos (For+d8)",
+  "special": [
+   "Armadura +1: Pele borrachuda.",
+   "Mordida/Garras: For+d4.",
+   "Regeneração Rápida: Trolls podem tentar uma rolagem de cura natural a cada rodada, mesmo que estejam Incapacitados, a menos que seus ferimentos tenham sido causados por fogo ou chamas, ou que tenham sido queimados depois.",
+   "Resiliente: Trolls podem receber um Ferimento antes que sejam Incapacitados.",
+   "Tamanho 1: Trolls são criaturas altas e esguias com quase três metros de altura."
+  ]
+ },
+ {
+  "name": "Tubarão",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Essa estatística cobre tubarões cabeça chata e o galha branca.",
+  "attributes": "Agilidade d8, Astúcia d4 (A), Espírito d6, Força d8 (d10 para o cabeça chata), Vigor d8",
+  "skills": "Atletismo d8, Furtividade d8, Lutar d8, Perceber d12",
+  "pace": "—",
+  "parry": "6",
+  "toughness": "7",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Aquático: Movimentação 10.",
+   "Mordida: For+d6.",
+   "Tamanho 1: Tubarões pesam até 250 quilos."
+  ]
+ },
+ {
+  "name": "Tubarão Branco",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Estas estatísticas abrangem tubarões brancos medindo entre cinco e oito metros de comprimento.",
+  "attributes": "Agilidade d8, Astúcia d4 (A), Espírito d8, Força d12+4, Vigor d12",
+  "skills": "Atletismo d8, Furtividade d12, Lutar d10, Perceber d12",
+  "pace": "—",
+  "parry": "7",
+  "toughness": "12",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Aquático: Movimentação 10.",
+   "Mordida: For+d8.",
+   "Robusto: A criatura não sofre um ferimento por ser Abalado duas vezes.",
+   "Tamanho 4 (Grande): Tubarões brancos podem crescer até oito metros de comprimento."
+  ]
+ },
+ {
+  "name": "Urso",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Isto cobre ursos grandes como ursos cinzentos, pardos (kodiaks) e grandes ursos polares. Uma das táticas favoritas de todos esses ursos é agarrar e morder com suas terríveis presas.",
+  "attributes": "Agilidade d6, Astúcia d6 (A), Espírito d8, Força d12+2, Vigor d12",
+  "skills": "Atletismo d8, Furtividade d8, Lutar d8, Perceber d8",
+  "pace": "8",
+  "parry": "6",
+  "toughness": "10",
+  "edges": "Brutamontes",
+  "gear": "",
+  "special": [
+   "Mordida/Garras: For+d6.",
+   "Tamanho 2: Essas criaturas alcançam 2,40 m de altura e pesam mais de 500 quilos."
+  ]
+ },
+ {
+  "name": "Vampiro",
+  "wildcard": true,
+  "hindrances": "",
+  "description": "Os bebedores de sangue das lendas são comuns em muitos jogos de fantasia. Esse é um assecla vampiro relativamente jovem. Para vampiros mais fracos ignore a Habilidade Especial Invulnerabilidade.",
+  "attributes": "Agilidade d8, Astúcia d8, Espírito d8, Força d12+1, Vigor d10",
+  "skills": "Atirar d6, Atletismo d8, Conhecimento Geral d8, Furtividade d10, Intimidar d8, Lutar d8, Perceber d6, Persuadir d8",
+  "pace": "6",
+  "parry": "6",
+  "toughness": "9",
+  "edges": "Frenesi, Focado",
+  "gear": "",
+  "special": [
+   "Fraqueza (Água Benta): Um vampiro salpicado com água benta está Fatigado. Se imerso, ele entra em combustão como se fosse atingido por luz do sol (veja em adiante).",
+   "Fraqueza (Apenas se Convidado): Vampiros não podem entrar em uma propriedade particular sem serem convidados. Eles podem entrar em domínios públicos à vontade.",
+   "Fraqueza (Estaca no Coração): Um vampiro atingido por um Ataque Localizado no coração (-4) deve fazer uma rolagem de Vigor contra o dano. Se bem-sucedido, ele recebe o dano normalmente. Se falhar, ele desintegra e vira pó.",
+   "Fraqueza (Luz do Sol): Vampiros queimam sob a luz do sol. Eles recebem 2d4 de dano por rodada até que virem pó. Armadura protege normalmente.",
+   "Fraqueza (Símbolo Sagrado): Um personagem com um símbolo sagrado pode manter um vampiro a distância ao mostrar o símbolo. Um vampiro que queira atacar diretamente a vítima deve vencê-la em uma rolagem resistida de Espírito.",
+   "Invulnerabilidade: Vampiros só podem ser mortos por luz solar ou com uma estaca através do coração. Eles podem ser Abalados por outros ataques, mas nunca Feridos.",
+   "Mordida/Garras: For+d4.",
+   "Morto Vivo: +2 Resistência; +2 para se recuperar de Abalado; sem dano adicional por Ataques Localizados; ignora 1 ponto de Penalidades por Ferimentos; não respira; imune a doenças e veneno.",
+   "Senhor Vampírico: Qualquer um morto por um vampiro tem uma chance de 50% de também retornar como um vampiro em 1d4 dias."
+  ]
+ },
+ {
+  "name": "Vampiro Ancião",
+  "wildcard": true,
+  "hindrances": "",
+  "description": "As estatísticas abaixo são para um vampiro um pouco abaixo do lendário Drácula, mas muito acima daqueles sugadores de sangue recém saídos da sepultura. As habilidades listadas abaixo são padrão – o Mestre pode querer adicionar outras Vantagens como convir ao modo de vida anterior do vampiro.",
+  "attributes": "Agilidade d8, Astúcia d10, Espírito d10, Força d12+3, Vigor d12",
+  "skills": "Atirar d8, Atletismo d8, Conhecimento Geral d10, Furtividade d10, Intimidar d12, Lutar d10, Perceber d8, Persuadir d12",
+  "pace": "6",
+  "parry": "7",
+  "toughness": "10",
+  "edges": "Frenesi (Apr), Focado",
+  "gear": "",
+  "special": [
+   "Crianças da Noite: Vampiros anciões possuem a habilidade de convocar e controlar lobos ou ratos. Isto requer uma ação e uma rolagem de Astúcia com -2. Se for bem-sucedido, 1d6 lobos ou 1d6 bandos de ratos (veja Bandos na pág. 219) surgem das redondezas selvagens em 1d6+2 rodadas.",
+   "Encantar: Vampiros podem usar o poder fantoche naqueles atraídos por ele (critério do Mestre) usando sua Astúcia como sua perícia arcana. Eles podem lançar e manter o poder indefinidamente, mas podem afetar apenas um alvo por vez.",
+   "Fraqueza (Água Benta): Um vampiro salpicado com água benta está Fatigado. Se imerso, ele entra em combustão como se fosse atingido por luz do sol (veja em adiante).",
+   "Fraqueza (Apenas se Convidado): Vampiros não podem entrar em uma propriedade particular sem serem convidados. Eles podem entrar em domínios públicos à vontade.",
+   "Fraqueza (Estaca no Coração): Um vampiro atingido por um Ataque Localizado no coração (-4) deve fazer uma rolagem de Vigor contra o dano total. Se bem-sucedido, ele recebe o dano normalmente. Se falhar, ele desintegra e vira pó.",
+   "Fraqueza (Luz do Sol): Vampiros queimam sob a luz do sol. Eles recebem 2d4 de dano por rodada até que virem pó. Armadura protege normalmente.",
+   "Fraqueza (Símbolo Sagrado): Um personagem pode manter um vampiro a distância ao mostrar um símbolo sagrado. Um vampiro que queira atacar diretamente a vítima deve vencê-la em uma rolagem resistida de Espírito.",
+   "Invulnerabilidade: Vampiros só podem ser mortos por luz solar ou com uma estaca através do coração. Eles podem ser Abalados por outros ataques, mas nunca Feridos.",
+   "Mordida/Garras: For+d4.",
+   "Morto Vivo: +2 Resistência; +2 para se recuperar de Abalado; sem dano adicional por Ataques Localizados; ignora 1 ponto de Penalidades por Ferimentos; não respira; imune a doenças e veneno.",
+   "Mudança de Forma: Como uma ação, um vampiro pode transformar-se em um lobo ou morcego com uma rolagem de Astúcia com -2. Mudar de volta para forma humanoide requer uma rolagem de Astúcia.",
+   "Névoa: Vampiros anciões possuem a habilidade de se transformar em névoa. Fazê-lo (ou retornar a forma humana) requer uma ação e uma rolagem de Astúcia com -2.",
+   "Senhor Vampírico: Qualquer um morto por um vampiro tem uma chance de 50% de também retornar como um vampiro em 1d4 dias."
+  ]
+ },
+ {
+  "name": "Verme Gigante",
+  "wildcard": true,
+  "hindrances": "",
+  "description": "Planícies isoladas às vezes ocultam vermes enormes que cavam túneis sob a terra para devorar aventureiros desavisados. Estas coisas sentem vibrações através da terra, percebendo uma pessoa a cerca de 200 metros. As estatísticas abaixo são para um monstro com 15 metros de comprimento.",
+  "attributes": "Agilidade d6, Astúcia d6 (A), Espírito d10, Força d12+9, Vigor d12",
+  "skills": "Atletismo d6, Furtividade d10, Lutar d6, Perceber d10",
+  "pace": "6",
+  "parry": "5",
+  "toughness": "21 (4)",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Armadura +4: Pele Escamosa.",
+   "Batida: Vermes gigantes esmagam suas presas debaixo dos seus corpos gigantes. Coloque três Modelos Pequenos de Explosão adjacentes uns aos outros e em linha reta para representar a parte do corpo da criatura que é usada para esmagar. Tudo na área deve superar o verme em uma rolagem resistida de Atletismo contra Agilidade ou recebe sua Força em dano. Ignore modificadores de Escala quando fizer um ataque de Batida.",
+   "Cavar (20 quadros): Vermes gigantes podem criar túneis debaixo da terra, sendo bloqueados apenas por rocha sólida.",
+   "Mordida: For+d8.",
+   "Robusto: A criatura não sofre um ferimento por ser Abalado duas vezes.",
+   "Tamanho 9 (Enorme): Vermes gigantes normalmente tem 15 metros de comprimento e 3 de diâmetro."
+  ]
+ },
+ {
+  "name": "Zumbi",
+  "wildcard": false,
+  "hindrances": "",
+  "description": "Estes cadáveres ambulantes são os clássicos monstros gemedores em busca de carne fresca.",
+  "attributes": "Agilidade d6, Astúcia d4, Espírito d4, Força d6, Vigor d6",
+  "skills": "Atirar d6, Atletismo d4, Intimidar d6, Lutar d6, Perceber d4",
+  "pace": "4",
+  "parry": "5",
+  "toughness": "7",
+  "edges": "—",
+  "gear": "",
+  "special": [
+   "Destemido: Zumbis são Imunes a Medo e Intimidação.",
+   "Mordida/Garras: For.",
+   "Morto Vivo: +2 Resistência; +2 para se recuperar de Abalado; sem dano adicional por Ataques Localizados; ignora 1 ponto de Penalidades por Ferimentos; não respira; imune a doenças e veneno.",
+   "Fraqueza (Cabeça): Ataques Localizados na cabeça de um zumbi causam +4 de dano."
+  ]
+ }
+]

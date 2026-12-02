@@ -1,0 +1,806 @@
+[
+ {
+  "name": "Ambidestro",
+  "category": "Antecedente",
+  "requirements": "N, Agi d8",
+  "summary": "Ignore a penalidade de -2 quando faz rolagens de Característica com a mão inábil."
+ },
+ {
+  "name": "Antecedente Arcano",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "Concede acesso aos Antecedentes Arcanos (Capítulo Cinco)."
+ },
+ {
+  "name": "Aristocrata",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "+2 em Conhecimento Geral e rede de contatos com a elite."
+ },
+ {
+  "name": "Atraente",
+  "category": "Antecedente",
+  "requirements": "N, Vig d6",
+  "summary": "+1 em rolagens de Performance e Persuadir."
+ },
+ {
+  "name": "Muito Atraente",
+  "category": "Antecedente",
+  "requirements": "N, Atraente",
+  "summary": "+2 em rolagens de Performance e Persuadir."
+ },
+ {
+  "name": "Brutamontes",
+  "category": "Antecedente",
+  "requirements": "N, For d6, Vig d6",
+  "summary": "Associe Atletismo à Força em vez de Agilidade (inclusive para resistir). Curta Distância de itens arremessados +1 (dobre para Média e de novo para Longa)."
+ },
+ {
+  "name": "Carismático",
+  "category": "Antecedente",
+  "requirements": "N, Esp d8",
+  "summary": "Rerrolagem gratuita quando usa Persuadir."
+ },
+ {
+  "name": "Corajoso",
+  "category": "Antecedente",
+  "requirements": "N, Esp d6",
+  "summary": "+2 em testes de Medo e -2 em rolagens na Tabela de Medo."
+ },
+ {
+  "name": "Cura Rápida",
+  "category": "Antecedente",
+  "requirements": "N, Vig d8",
+  "summary": "+2 Vigor em rolagens de cura natural; testa a cada 3 dias."
+ },
+ {
+  "name": "Famoso",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "+1 em Persuadir quando é reconhecido (Conhecimento Geral); dobra o cachê habitual por Performance."
+ },
+ {
+  "name": "Muito Famoso",
+  "category": "Antecedente",
+  "requirements": "E, Famoso",
+  "summary": "+2 em Persuadir quando reconhecido; 5× ou mais o cachê habitual por Performance."
+ },
+ {
+  "name": "Furioso",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "Depois de ficar Abalado ou Ferido: ataques corpo a corpo devem ser Ataques Selvagens, +1 tipo de dado de Força, +2 Resistência, ignora um nível de Ferimentos; Falha Crítica em Lutar acerta alvo aleatório. Fadiga a cada 5 rodadas; encerra com Astúcia -2."
+ },
+ {
+  "name": "Impulso",
+  "category": "Antecedente",
+  "requirements": "N, Esp d8",
+  "summary": "+2 quando gasta um Bene para rerrolar uma rolagem de Característica."
+ },
+ {
+  "name": "Ligeiro",
+  "category": "Antecedente",
+  "requirements": "N, Agi d6",
+  "summary": "Movimentação +2; aumente o dado de corrida em um tipo."
+ },
+ {
+  "name": "Linguista",
+  "category": "Antecedente",
+  "requirements": "N, Ast d6",
+  "summary": "d6 em um número de idiomas igual à metade do dado de Astúcia."
+ },
+ {
+  "name": "Musculoso",
+  "category": "Antecedente",
+  "requirements": "N, For d6, Vig d6",
+  "summary": "Tamanho (e Resistência) +1. Força conta um tipo maior para Sobrecarga e Força Mínima."
+ },
+ {
+  "name": "Prontidão",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "+2 em rolagens de Perceber."
+ },
+ {
+  "name": "Rápido",
+  "category": "Antecedente",
+  "requirements": "N, Agi d8",
+  "summary": "Pode descartar Cartas de Ação 5 ou menores e sacar de novo."
+ },
+ {
+  "name": "Resistência Arcana",
+  "category": "Antecedente",
+  "requirements": "N, Esp d8",
+  "summary": "Perícias arcanas que miram o herói sofrem -2 (mesmo de aliados); dano mágico reduzido em 2."
+ },
+ {
+  "name": "Resistência Arcana Aprimorada",
+  "category": "Antecedente",
+  "requirements": "N, Resistência Arcana",
+  "summary": "Como Resistência Arcana, mas -4 e dano mágico reduzido em 4."
+ },
+ {
+  "name": "Rico",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "Três vezes os recursos iniciais e $150.000 de salário anual."
+ },
+ {
+  "name": "Podre de Rico",
+  "category": "Antecedente",
+  "requirements": "N, Rico",
+  "summary": "Cinco vezes os recursos iniciais e $500.000 de salário anual."
+ },
+ {
+  "name": "Sorte",
+  "category": "Antecedente",
+  "requirements": "N",
+  "summary": "+1 Bene no início de cada sessão."
+ },
+ {
+  "name": "Sorte Grande",
+  "category": "Antecedente",
+  "requirements": "N, Sorte",
+  "summary": "+2 Benes no início de cada sessão."
+ },
+ {
+  "name": "Arma Predileta",
+  "category": "Combate",
+  "requirements": "N, d8 na perícia relacionada",
+  "summary": "+1 em Atletismo (arremessar), Lutar ou Atirar com uma arma específica; +1 Aparar com a arma preparada."
+ },
+ {
+  "name": "Arma Predileta Aprimorada",
+  "category": "Combate",
+  "requirements": "E, Arma Predileta",
+  "summary": "O bônus no ataque e no Aparar sobe para +2."
+ },
+ {
+  "name": "Artista Marcial",
+  "category": "Combate",
+  "requirements": "N, Lutar d6",
+  "summary": "Lutar desarmado +1; punhos e pés são Armas Naturais; +d4 de dano desarmado (ou +1 tipo de dado)."
+ },
+ {
+  "name": "Guerreiro Marcial",
+  "category": "Combate",
+  "requirements": "E, Artista Marcial",
+  "summary": "Lutar desarmado +2; aumenta o dado de dano em um tipo."
+ },
+ {
+  "name": "Atacar Primeiro",
+  "category": "Combate",
+  "requirements": "N, Agi d8",
+  "summary": "Ataque livre de Lutar uma vez por turno quando um adversário entra no Alcance."
+ },
+ {
+  "name": "Atacar Primeiro Aprimorado",
+  "category": "Combate",
+  "requirements": "H, Atacar Primeiro",
+  "summary": "Ataque livre de Lutar contra até três adversários que entram no Alcance."
+ },
+ {
+  "name": "Atirador",
+  "category": "Combate",
+  "requirements": "E, Atletismo d8 ou Atirar d8",
+  "summary": "Ignora até 2 pontos de penalidades (Distância, Cobertura, Ataque Localizado, Escala, Velocidade) ou +1 na primeira rolagem de ataque. Não pode se mover nem usar CdT maior que 1."
+ },
+ {
+  "name": "Atirar com Duas Armas",
+  "category": "Combate",
+  "requirements": "N, Agi d8",
+  "summary": "Rolagem extra de Atirar ou Atletismo (arremessar) com segunda arma na mão inábil, sem penalidade de Ação Múltipla."
+ },
+ {
+  "name": "Bloquear",
+  "category": "Combate",
+  "requirements": "E, Lutar d8",
+  "summary": "+1 Aparar; ignora 1 ponto do bônus de Agrupar."
+ },
+ {
+  "name": "Bloquear Aprimorado",
+  "category": "Combate",
+  "requirements": "V, Bloquear",
+  "summary": "+2 Aparar; ignora 2 pontos do bônus de Agrupar."
+ },
+ {
+  "name": "Brigão",
+  "category": "Combate",
+  "requirements": "N, For d8, Vig d8",
+  "summary": "Resistência +1; +d4 de dano com os punhos (ou +1 tipo de dado com Artista Marcial, Garras etc.)."
+ },
+ {
+  "name": "Pugilista",
+  "category": "Combate",
+  "requirements": "E, Brigão",
+  "summary": "Aumenta o dado de dano desarmado em um tipo e Resistência em mais +1."
+ },
+ {
+  "name": "Calculista",
+  "category": "Combate",
+  "requirements": "N, Ast d8",
+  "summary": "Ignore até 2 pontos de penalidades em uma ação com Carta de Ação 5 ou menor."
+ },
+ {
+  "name": "Contra-Ataque",
+  "category": "Combate",
+  "requirements": "E, Lutar d8",
+  "summary": "Ataque livre de Lutar uma vez por turno contra um inimigo que falhou em um ataque de Lutar."
+ },
+ {
+  "name": "Contra-Ataque Aprimorado",
+  "category": "Combate",
+  "requirements": "V, Contra-Ataque",
+  "summary": "Como Contra-Ataque, contra até três ataques falhos por turno."
+ },
+ {
+  "name": "Corredor",
+  "category": "Combate",
+  "requirements": "N, Agi d8",
+  "summary": "Ignora Terreno Acidentado; +2 em Atletismo em perseguições e para escalar."
+ },
+ {
+  "name": "Disparo Rápido",
+  "category": "Combate",
+  "requirements": "E, Atirar d6",
+  "summary": "Aumenta a CdT em 1 em um ataque de Atirar por turno."
+ },
+ {
+  "name": "Disparo Rápido Aprimorado",
+  "category": "Combate",
+  "requirements": "V, Disparo Rápido",
+  "summary": "Aumenta a CdT em 1 em até dois ataques de Atirar por turno."
+ },
+ {
+  "name": "Disparo Duplo",
+  "category": "Combate",
+  "requirements": "E, Atirar d6",
+  "summary": "+1 para acertar e no dano ao disparar. CdT por ação não pode passar de 1."
+ },
+ {
+  "name": "Duro de Matar",
+  "category": "Combate",
+  "requirements": "N, Esp d8",
+  "summary": "Ignora Penalidades por Ferimentos nas rolagens de Vigor para evitar Sangrar."
+ },
+ {
+  "name": "Muito Duro de Matar",
+  "category": "Combate",
+  "requirements": "V, Duro de Matar",
+  "summary": "Role um dado se o personagem morrer. Mesmo Incapacitado, ele sobrevive de alguma maneira (veja o texto)."
+ },
+ {
+  "name": "Esquiva",
+  "category": "Combate",
+  "requirements": "E, Agi d8",
+  "summary": "-2 para ser atingido por ataques a distância."
+ },
+ {
+  "name": "Esquiva Aprimorada",
+  "category": "Combate",
+  "requirements": "E, Esquiva",
+  "summary": "+2 nos totais de Evasão."
+ },
+ {
+  "name": "Finta",
+  "category": "Combate",
+  "requirements": "N, Lutar d8",
+  "summary": "Em um Desafio com Lutar, o inimigo pode resistir com Astúcia em vez de Agilidade."
+ },
+ {
+  "name": "Focado",
+  "category": "Combate",
+  "requirements": "E, Ast d8",
+  "summary": "Saque uma Carta de Ação adicional por rodada e escolha qual usar."
+ },
+ {
+  "name": "Extremamente Focado",
+  "category": "Combate",
+  "requirements": "E, Focado",
+  "summary": "Saque duas Cartas de Ação adicionais por rodada e escolha qual usar."
+ },
+ {
+  "name": "Frenesi",
+  "category": "Combate",
+  "requirements": "E, Lutar d8",
+  "summary": "Role um segundo dado de Lutar em um ataque corpo a corpo por turno."
+ },
+ {
+  "name": "Frenesi Aprimorado",
+  "category": "Combate",
+  "requirements": "V, Frenesi",
+  "summary": "Role um segundo dado de Lutar em dois ataques corpo a corpo por turno."
+ },
+ {
+  "name": "Golpe Poderoso",
+  "category": "Combate",
+  "requirements": "CS, N, Lutar d8",
+  "summary": "Dobre o dano do primeiro ataque de Lutar bem-sucedido quando sacar um Curinga."
+ },
+ {
+  "name": "Impiedoso",
+  "category": "Combate",
+  "requirements": "E",
+  "summary": "+2 de dano quando gasta um Bene para rerrolar dano."
+ },
+ {
+  "name": "Instinto Assassino",
+  "category": "Combate",
+  "requirements": "E",
+  "summary": "Rerrolagem gratuita em qualquer Desafio que o herói inicie."
+ },
+ {
+  "name": "Lutador Improvisador",
+  "category": "Combate",
+  "requirements": "E, Ast d6",
+  "summary": "Ignore a penalidade de -2 ao atacar com armas improvisadas."
+ },
+ {
+  "name": "Lutar com Duas Armas",
+  "category": "Combate",
+  "requirements": "N, Agi d8",
+  "summary": "Rolagem extra de Lutar com segunda arma corpo a corpo na mão inábil, sem penalidade de Ação Múltipla."
+ },
+ {
+  "name": "Mãos Firmes",
+  "category": "Combate",
+  "requirements": "N, Agi d8",
+  "summary": "Ignora a penalidade de Plataforma Instável; penalidade de correr cai para -1."
+ },
+ {
+  "name": "Matador de Gigantes",
+  "category": "Combate",
+  "requirements": "V",
+  "summary": "+1d6 de dano contra criaturas três Tamanhos ou mais maiores."
+ },
+ {
+  "name": "Nervos de Aço",
+  "category": "Combate",
+  "requirements": "N, Vig d8",
+  "summary": "Ignore um nível de Penalidades por Ferimento."
+ },
+ {
+  "name": "Nervos de Aço Aprimorado",
+  "category": "Combate",
+  "requirements": "N, Nervos de Aço",
+  "summary": "Ignore dois níveis de Penalidades por Ferimento."
+ },
+ {
+  "name": "Queixo de Ferro",
+  "category": "Combate",
+  "requirements": "N, Vig d8",
+  "summary": "+2 em Vigor e Absorção para evitar o Golpe Nocauteador."
+ },
+ {
+  "name": "Reflexos de Combate",
+  "category": "Combate",
+  "requirements": "E",
+  "summary": "+2 em Espírito para se recuperar de Abalado ou Atordoado."
+ },
+ {
+  "name": "Retirada",
+  "category": "Combate",
+  "requirements": "N, Agi d8",
+  "summary": "Um adversário adjacente não ganha ataque livre quando você se retira do corpo a corpo."
+ },
+ {
+  "name": "Retirada Aprimorada",
+  "category": "Combate",
+  "requirements": "E, Retirada",
+  "summary": "Três adversários adjacentes não ganham ataques livres quando você se retira."
+ },
+ {
+  "name": "Rock and Roll!",
+  "category": "Combate",
+  "requirements": "E, Atirar d8",
+  "summary": "Ignore a penalidade de Recuo com armas de CdT 2+. O personagem não pode se mover."
+ },
+ {
+  "name": "Tiro Mortal",
+  "category": "Combate",
+  "requirements": "CS, N, Atletismo d8 ou Atirar d8",
+  "summary": "Dobre o dano do primeiro ataque de Atirar ou arremesso bem-sucedido quando sacar um Curinga."
+ },
+ {
+  "name": "Varredura",
+  "category": "Combate",
+  "requirements": "N, For d8, Lutar d8",
+  "summary": "Rolagem de Lutar com -2 para acertar todos no Alcance; uma vez por turno."
+ },
+ {
+  "name": "Varredura Aprimorada",
+  "category": "Combate",
+  "requirements": "V, Varredura",
+  "summary": "Como Varredura, mas sem a penalidade de -2."
+ },
+ {
+  "name": "Campeão",
+  "category": "Estranha",
+  "requirements": "N, Esp d8, Lutar d6",
+  "summary": "+2 de dano contra criaturas sobrenaturais malignas."
+ },
+ {
+  "name": "Chi",
+  "category": "Estranha",
+  "requirements": "V, Guerreiro Marcial",
+  "summary": "Uma vez por combate: rerrole um ataque falho, faça um inimigo rerrolar um acerto, ou some +d6 a um ataque desarmado."
+ },
+ {
+  "name": "Coragem Líquida",
+  "category": "Estranha",
+  "requirements": "N, Vig d8",
+  "summary": "Álcool aumenta o Vigor em um tipo e ignora um nível de Ferimento; -1 em Agilidade, Astúcia e perícias ligadas."
+ },
+ {
+  "name": "Curandeiro",
+  "category": "Estranha",
+  "requirements": "N, Esp d8",
+  "summary": "+2 em rolagens de Cura, mágica ou não."
+ },
+ {
+  "name": "Elo Animal",
+  "category": "Estranha",
+  "requirements": "N",
+  "summary": "Pode gastar Benes pelos animais sob seu controle."
+ },
+ {
+  "name": "Noção do Perigo",
+  "category": "Estranha",
+  "requirements": "N",
+  "summary": "Rolagem de Perceber com +2 para sentir emboscadas e afins."
+ },
+ {
+  "name": "Senhor das Feras",
+  "category": "Estranha",
+  "requirements": "N, Esp d8",
+  "summary": "Animais gostam do herói; ele tem um companheiro animal."
+ },
+ {
+  "name": "Sucateiro",
+  "category": "Estranha",
+  "requirements": "N, Sorte",
+  "summary": "Encontra um item necessário uma vez por encontro."
+ },
+ {
+  "name": "Comando",
+  "category": "Liderança",
+  "requirements": "N, Ast d6",
+  "summary": "+1 nas rolagens de recuperação de Extras Abalados ou Atordoados no Raio de Comando."
+ },
+ {
+  "name": "Presença de Comando",
+  "category": "Liderança",
+  "requirements": "E, Comando",
+  "summary": "Raio de Comando passa a 10 quadros (20 metros)."
+ },
+ {
+  "name": "Estrategista",
+  "category": "Liderança",
+  "requirements": "E, Ast d8, Comando, Conhecimento Batalha d6",
+  "summary": "Saque uma Carta de Ação extra por turno e entregue a um Extra aliado no Raio de Comando."
+ },
+ {
+  "name": "Mestre Estrategista",
+  "category": "Liderança",
+  "requirements": "V, Estrategista",
+  "summary": "Saque e distribua duas Cartas de Ação extras em vez de uma."
+ },
+ {
+  "name": "Fervor",
+  "category": "Liderança",
+  "requirements": "V, Esp d8, Comando",
+  "summary": "Extras no Raio somam +1 no dano com Lutar."
+ },
+ {
+  "name": "Inspirar",
+  "category": "Liderança",
+  "requirements": "E, Comando",
+  "summary": "Uma vez por turno, role Conhecimento Batalha para dar Suporte a um tipo de rolagem para todos no Raio de Comando."
+ },
+ {
+  "name": "Líder Nato",
+  "category": "Liderança",
+  "requirements": "E, Esp d8, Comando",
+  "summary": "Vantagens de Liderança passam a valer para Cartas Selvagens."
+ },
+ {
+  "name": "Mantenham a Formação!",
+  "category": "Liderança",
+  "requirements": "E, Ast d8, Comando",
+  "summary": "+1 na Resistência de Extras no Raio de Comando."
+ },
+ {
+  "name": "Artífice",
+  "category": "Poder",
+  "requirements": "E, AA",
+  "summary": "Permite criar Dispositivos Arcanos."
+ },
+ {
+  "name": "Canalização",
+  "category": "Poder",
+  "requirements": "E, AA",
+  "summary": "Com uma ampliação na ativação, reduz o custo em Pontos de Poder em 1."
+ },
+ {
+  "name": "Concentração",
+  "category": "Poder",
+  "requirements": "E, AA",
+  "summary": "Dobra a Duração de poderes não Instantâneos."
+ },
+ {
+  "name": "Drenar a Alma",
+  "category": "Poder",
+  "requirements": "E, AA, perícia arcana d10",
+  "summary": "Recupera 5 Pontos de Poder em troca de um nível de Fadiga."
+ },
+ {
+  "name": "Engenhoqueiro",
+  "category": "Poder",
+  "requirements": "E, AA (Ciência Estranha), Ciência Estranha d6",
+  "summary": "Gasta 3 PP para criar um dispositivo que replica outro poder."
+ },
+ {
+  "name": "Esforço Extra",
+  "category": "Poder",
+  "requirements": "E, AA (Dom), Foco d6",
+  "summary": "Aumente o Foco em +1 por 1 PP ou +2 por 3 PP."
+ },
+ {
+  "name": "Guerreiro Sagrado/Profano",
+  "category": "Poder",
+  "requirements": "E, AA (Milagres), Fé d6",
+  "summary": "Some +1 a +4 em rolagens de Absorção, 1 PP por ponto."
+ },
+ {
+  "name": "Mago",
+  "category": "Poder",
+  "requirements": "E, AA (Magia), Conjurar d6",
+  "summary": "Gaste 1 PP extra para mudar a Manifestação de um feitiço."
+ },
+ {
+  "name": "Mentalista",
+  "category": "Poder",
+  "requirements": "E, AA (Psiônicos), Psiônicos d6",
+  "summary": "+2 em rolagens resistidas de Psiônicos."
+ },
+ {
+  "name": "Novos Poderes",
+  "category": "Poder",
+  "requirements": "N, AA",
+  "summary": "O personagem aprende dois novos poderes."
+ },
+ {
+  "name": "Pontos de Poder",
+  "category": "Poder",
+  "requirements": "N, AA",
+  "summary": "+5 Pontos de Poder; no máximo uma vez por Estágio."
+ },
+ {
+  "name": "Recarga Rápida",
+  "category": "Poder",
+  "requirements": "E, Esp d6, AA",
+  "summary": "Recupera 10 Pontos de Poder por hora."
+ },
+ {
+  "name": "Recarga Rápida Aprimorada",
+  "category": "Poder",
+  "requirements": "V, Recarga Rápida",
+  "summary": "Recupera 20 Pontos de Poder por hora."
+ },
+ {
+  "name": "Surto de Poder",
+  "category": "Poder",
+  "requirements": "CS, N, AA, perícia arcana d8",
+  "summary": "Recupera 10 PP quando saca um Curinga em combate."
+ },
+ {
+  "name": "Acrobata",
+  "category": "Profissional",
+  "requirements": "N, Agi d8, Atletismo d8",
+  "summary": "Rerrolagem gratuita em tentativas de Atletismo."
+ },
+ {
+  "name": "Combatente Acrobata",
+  "category": "Profissional",
+  "requirements": "E, Acrobata",
+  "summary": "−1 para ser acertado por ataques a distância e corpo a corpo."
+ },
+ {
+  "name": "Ás",
+  "category": "Profissional",
+  "requirements": "N, Agi d8",
+  "summary": "Pode gastar Benes para Absorver dano do veículo; ignora até 2 pontos de penalidades de manobra."
+ },
+ {
+  "name": "Assassino",
+  "category": "Profissional",
+  "requirements": "N, Agi d8, Lutar d6, Furtividade d8",
+  "summary": "+2 de dano contra inimigos Vulneráveis ou quando tem A Finalização."
+ },
+ {
+  "name": "Erudito",
+  "category": "Profissional",
+  "requirements": "N, Pesquisar d8",
+  "summary": "+2 em qualquer perícia de \"conhecimento\"."
+ },
+ {
+  "name": "Investigador",
+  "category": "Profissional",
+  "requirements": "N, Ast d8, Pesquisar d8",
+  "summary": "+2 em Pesquisar e em certos tipos de rolagem de Perceber."
+ },
+ {
+  "name": "Ladrão",
+  "category": "Profissional",
+  "requirements": "N, Agi d8, Furtividade d6, Ladinagem d6",
+  "summary": "+1 em Ladinagem, Atletismo para escalar e Furtividade em ambiente urbano."
+ },
+ {
+  "name": "Mateiro",
+  "category": "Profissional",
+  "requirements": "N, Esp d6, Sobrevivência d8",
+  "summary": "+2 em Sobrevivência e Furtividade em áreas selvagens."
+ },
+ {
+  "name": "McGyver",
+  "category": "Profissional",
+  "requirements": "N, Ast d6, Consertar d6, Perceber d8",
+  "summary": "Cria rapidamente dispositivos improvisados com sucata."
+ },
+ {
+  "name": "Pau Pra Toda Obra",
+  "category": "Profissional",
+  "requirements": "N, Ast d10",
+  "summary": "Ganhe d4 (d6 com ampliação) em uma perícia até trocar."
+ },
+ {
+  "name": "Senhor Conserta Tudo",
+  "category": "Profissional",
+  "requirements": "N, Consertar d8",
+  "summary": "+2 em Consertar; metade do tempo com uma ampliação."
+ },
+ {
+  "name": "Soldado",
+  "category": "Profissional",
+  "requirements": "N, For d6, Vig d6",
+  "summary": "Força conta um tipo maior para Sobrecarga e For Mín. Rerrole Vigor contra Perigos ambientais."
+ },
+ {
+  "name": "Agitador",
+  "category": "Social",
+  "requirements": "E, Esp d8",
+  "summary": "Uma vez por turno, faz um Desafio de Intimidar ou Provocar contra todos os inimigos em um Modelo Médio de Explosão."
+ },
+ {
+  "name": "Ameaçador",
+  "category": "Social",
+  "requirements": "N, ver texto",
+  "summary": "+2 em Intimidar."
+ },
+ {
+  "name": "Cativar o Ambiente",
+  "category": "Social",
+  "requirements": "N, Esp d8",
+  "summary": "Uma vez por turno, role um segundo dado no Suporte com Performance ou Persuadir e aplique a outro aliado."
+ },
+ {
+  "name": "Cativar a Multidão",
+  "category": "Social",
+  "requirements": "E, Cativar o Ambiente",
+  "summary": "Como acima, duas vezes por turno."
+ },
+ {
+  "name": "Conexões",
+  "category": "Social",
+  "requirements": "N",
+  "summary": "Contatos dão ajuda ou favores uma vez por sessão."
+ },
+ {
+  "name": "Confiável",
+  "category": "Social",
+  "requirements": "N, Esp d8",
+  "summary": "Rerrolagem gratuita em rolagens de Suporte."
+ },
+ {
+  "name": "Elevar o Moral",
+  "category": "Social",
+  "requirements": "N, Esp d8",
+  "summary": "Pode remover Distraído ou Vulnerável de aliados depois de um Desafio."
+ },
+ {
+  "name": "Elo Comum",
+  "category": "Social",
+  "requirements": "CS, N, Esp d8",
+  "summary": "Pode ceder Benes livremente a outros."
+ },
+ {
+  "name": "Humilhar",
+  "category": "Social",
+  "requirements": "N, Provocar d8",
+  "summary": "Rerrolagem gratuita em rolagens de Provocar."
+ },
+ {
+  "name": "Manha",
+  "category": "Social",
+  "requirements": "N, Ast d6",
+  "summary": "+2 em Conhecimento Geral e contatos com a criminalidade."
+ },
+ {
+  "name": "Obstinado",
+  "category": "Social",
+  "requirements": "N, Esp d8",
+  "summary": "+2 para resistir a Desafios baseados em Astúcia ou Espírito."
+ },
+ {
+  "name": "Vontade de Ferro",
+  "category": "Social",
+  "requirements": "E, Corajoso, Obstinado",
+  "summary": "O bônus de Obstinado também vale para resistir e se recuperar de poderes."
+ },
+ {
+  "name": "Provocador",
+  "category": "Social",
+  "requirements": "N, Provocar d6",
+  "summary": "Com uma ampliação em Provocar, pode \"provocar\" o inimigo a te atacar. Veja o texto."
+ },
+ {
+  "name": "Réplica",
+  "category": "Social",
+  "requirements": "N, Provocar d6",
+  "summary": "Ampliação ao resistir a Provocar ou Intimidar deixa o inimigo Distraído."
+ },
+ {
+  "name": "Duro na Queda",
+  "category": "Lendária",
+  "requirements": "L, Vig d8",
+  "summary": "Pode receber quatro Ferimentos antes de ficar Incapacitado."
+ },
+ {
+  "name": "Muito Duro na Queda",
+  "category": "Lendária",
+  "requirements": "L, Duro na Queda, Vig d12",
+  "summary": "Pode receber cinco Ferimentos antes de ficar Incapacitado."
+ },
+ {
+  "name": "Mestre de Arma",
+  "category": "Lendária",
+  "requirements": "L, Lutar d12",
+  "summary": "Aparar +1; o dado de bônus de dano em Lutar é d8."
+ },
+ {
+  "name": "Mestre das Armas",
+  "category": "Lendária",
+  "requirements": "L, Mestre de Arma",
+  "summary": "Aparar mais +1; o dado de bônus de dano em Lutar é d10."
+ },
+ {
+  "name": "Parceiro",
+  "category": "Lendária",
+  "requirements": "CS, L",
+  "summary": "Ganha um parceiro Carta Selvagem."
+ },
+ {
+  "name": "Profissional",
+  "category": "Lendária",
+  "requirements": "L, d12 na Característica",
+  "summary": "A Característica e seu limite aumentam em um tipo."
+ },
+ {
+  "name": "Especialista",
+  "category": "Lendária",
+  "requirements": "L, Profissional na Característica",
+  "summary": "A Característica e seu limite aumentam em mais um tipo."
+ },
+ {
+  "name": "Mestre",
+  "category": "Lendária",
+  "requirements": "CS, L, Especialista na Característica",
+  "summary": "O Dado Selvagem é d10 na Característica escolhida."
+ },
+ {
+  "name": "Seguidores",
+  "category": "Lendária",
+  "requirements": "CS, L",
+  "summary": "O herói tem cinco seguidores."
+ }
+]

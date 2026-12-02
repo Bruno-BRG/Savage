@@ -1,0 +1,434 @@
+[
+ {
+  "name": "Adivinhação",
+  "rank": "H",
+  "pp": "5",
+  "range": "Pessoal",
+  "duration": "5 min.",
+  "summary": "Conjurador faz perguntas a entidades."
+ },
+ {
+  "name": "Ajuda",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "I",
+  "summary": "Remove Fadiga ou Abalado; ou Atordoado com uma ampliação."
+ },
+ {
+  "name": "Amigo das Feras",
+  "rank": "N",
+  "pp": "E",
+  "range": "As",
+  "duration": "10 min.",
+  "summary": "Controla animais."
+ },
+ {
+  "name": "Andar nas Paredes",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "5",
+  "summary": "Anda nas paredes com metade da Movimentação (total com ampliação)."
+ },
+ {
+  "name": "Atordoar",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Alvo fica Atordoado."
+ },
+ {
+  "name": "Aumentar/Reduzir Característica",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "5/I",
+  "summary": "Aumenta ou reduz uma perícia ou atributo."
+ },
+ {
+  "name": "Banir",
+  "rank": "V",
+  "pp": "3",
+  "range": "As",
+  "duration": "I",
+  "summary": "Rolagem resistida contra Espírito para banir entidades."
+ },
+ {
+  "name": "Barreira",
+  "rank": "E",
+  "pp": "2",
+  "range": "As",
+  "duration": "5",
+  "summary": "Cria uma barreira de 5 quadros de comprimento e 1 de altura, Dureza 10."
+ },
+ {
+  "name": "Campo de Dano",
+  "rank": "E",
+  "pp": "4",
+  "range": "As",
+  "duration": "5",
+  "summary": "Cria uma aura que causa 2d4 de dano."
+ },
+ {
+  "name": "Cavar",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "5",
+  "summary": "Alvo cria túneis sob a terra."
+ },
+ {
+  "name": "Cegar",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Inflige penalidade de -2/-4 às vítimas."
+ },
+ {
+  "name": "Confusão",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "I",
+  "summary": "Deixa o alvo Distraído e Vulnerável."
+ },
+ {
+  "name": "Conjurar Aliado",
+  "rank": "N",
+  "pp": "Esp.",
+  "range": "As",
+  "duration": "5",
+  "summary": "Conjura algum tipo de aliado."
+ },
+ {
+  "name": "Crescimento/Encolhimento",
+  "rank": "E",
+  "pp": "E",
+  "range": "As",
+  "duration": "5",
+  "summary": "Aumenta ou diminui de Tamanho."
+ },
+ {
+  "name": "Cura",
+  "rank": "N",
+  "pp": "3",
+  "range": "T",
+  "duration": "I",
+  "summary": "Remove Ferimentos sofridos há menos de uma hora."
+ },
+ {
+  "name": "Dádiva do Guerreiro",
+  "rank": "E",
+  "pp": "4",
+  "range": "As",
+  "duration": "5",
+  "summary": "Concede uma Vantagem de Combate."
+ },
+ {
+  "name": "Deflexão",
+  "rank": "N",
+  "pp": "3",
+  "range": "As",
+  "duration": "5",
+  "summary": "-2/-4 para atacar o receptor."
+ },
+ {
+  "name": "Detectar/Ocultar Arcano",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "E",
+  "summary": "Detecta magia por Duração 5 ou oculta por 1 hora."
+ },
+ {
+  "name": "Devastação",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Alvos em MME ou Cone ficam Distraídos e podem ser arremessados."
+ },
+ {
+  "name": "Disfarce",
+  "rank": "E",
+  "pp": "2",
+  "range": "As",
+  "duration": "10 min.",
+  "summary": "Alvo se parece com outra pessoa."
+ },
+ {
+  "name": "Dissipar",
+  "rank": "E",
+  "pp": "1",
+  "range": "As",
+  "duration": "I",
+  "summary": "Nega efeitos mágicos."
+ },
+ {
+  "name": "Drenar Pontos de Poder",
+  "rank": "V",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Drena d6 PP de um inimigo com rolagem resistida de perícias arcanas."
+ },
+ {
+  "name": "Elo Mental",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "30 min.",
+  "summary": "Elo mental até 1,5 km (8 km com ampliação)."
+ },
+ {
+  "name": "Empatia",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "5",
+  "summary": "Resistida contra Espírito; +2 em ataques sociais pela Duração."
+ },
+ {
+  "name": "Enredar",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Prende ou Enreda inimigos."
+ },
+ {
+  "name": "Explosão",
+  "rank": "E",
+  "pp": "3",
+  "range": "As×2",
+  "duration": "I",
+  "summary": "2d6 de dano em um Modelo Médio de Explosão."
+ },
+ {
+  "name": "Falar Idioma",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "10 min.",
+  "summary": "Fala e compreende idiomas."
+ },
+ {
+  "name": "Fantoche",
+  "rank": "V",
+  "pp": "3",
+  "range": "As",
+  "duration": "5",
+  "summary": "Resistida contra Espírito para controlar o alvo."
+ },
+ {
+  "name": "Ferir",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "5",
+  "summary": "Aumenta o dano da arma em +2/+4."
+ },
+ {
+  "name": "Iluminar/Obscurecer",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "10 min.",
+  "summary": "Cria ou dissipa iluminação."
+ },
+ {
+  "name": "Ilusão",
+  "rank": "N",
+  "pp": "3",
+  "range": "As",
+  "duration": "5",
+  "summary": "Cria imagens imaginárias."
+ },
+ {
+  "name": "Intangibilidade",
+  "rank": "H",
+  "pp": "5",
+  "range": "As",
+  "duration": "5",
+  "summary": "Alvo se torna incorpóreo."
+ },
+ {
+  "name": "Invisibilidade",
+  "rank": "E",
+  "pp": "5",
+  "range": "As",
+  "duration": "5",
+  "summary": "Alvo fica invisível (-4/-6 para afetar)."
+ },
+ {
+  "name": "Leitura de Objeto",
+  "rank": "E",
+  "pp": "2",
+  "range": "T",
+  "duration": "E",
+  "summary": "Revela os últimos 5 anos de um objeto (100 anos com ampliação)."
+ },
+ {
+  "name": "Leitura Mental",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Resistida contra Astúcia para ler a mente."
+ },
+ {
+  "name": "Limpeza Mental",
+  "rank": "V",
+  "pp": "3",
+  "range": "As",
+  "duration": "I",
+  "summary": "Remove e altera memórias."
+ },
+ {
+  "name": "Manipulação Elemental",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "5",
+  "summary": "Manipulação menor de elementos básicos."
+ },
+ {
+  "name": "Medo",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Provoca um Teste de Medo."
+ },
+ {
+  "name": "Morosidade/Velocidade",
+  "rank": "E",
+  "pp": "2",
+  "range": "As",
+  "duration": "I/5",
+  "summary": "Aumenta ou diminui movimento."
+ },
+ {
+  "name": "Mudança de Forma",
+  "rank": "N",
+  "pp": "Esp.",
+  "range": "Pessoal",
+  "duration": "5",
+  "summary": "Assume a forma de várias criaturas."
+ },
+ {
+  "name": "Proteção",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "5",
+  "summary": "Concede Armadura +2/+4."
+ },
+ {
+  "name": "Proteção Ambiental",
+  "rank": "N",
+  "pp": "2",
+  "range": "As",
+  "duration": "1 hora",
+  "summary": "Protege o alvo contra ambientes perigosos."
+ },
+ {
+  "name": "Proteção Arcana",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "5",
+  "summary": "Conjuradores inimigos sofrem -2 (-4) ao mirar o alvo; reduz dano mágico igual."
+ },
+ {
+  "name": "Raio",
+  "rank": "N",
+  "pp": "1",
+  "range": "As×2",
+  "duration": "I",
+  "summary": "Ataque a distância de 2d6 de dano."
+ },
+ {
+  "name": "Rajada",
+  "rank": "N",
+  "pp": "2",
+  "range": "Cone",
+  "duration": "I",
+  "summary": "Ataque em cone causando 2d6 de dano."
+ },
+ {
+  "name": "Ressurreição",
+  "rank": "H",
+  "pp": "30",
+  "range": "T",
+  "duration": "I",
+  "summary": "Traz os mortos de volta à vida."
+ },
+ {
+  "name": "Som/Silêncio",
+  "rank": "N",
+  "pp": "1",
+  "range": "As×5/As",
+  "duration": "I/5",
+  "summary": "Cria ou abafa som."
+ },
+ {
+  "name": "Sono",
+  "rank": "E",
+  "pp": "2",
+  "range": "As",
+  "duration": "1 hora",
+  "summary": "Bota as vítimas para dormir."
+ },
+ {
+  "name": "Telecinese",
+  "rank": "E",
+  "pp": "5",
+  "range": "As×2",
+  "duration": "5",
+  "summary": "Move itens com Força d10 (d12 com ampliação)."
+ },
+ {
+  "name": "Teleporte",
+  "rank": "E",
+  "pp": "2",
+  "range": "As",
+  "duration": "I",
+  "summary": "Teleporta até 12 quadros."
+ },
+ {
+  "name": "Visão Distante",
+  "rank": "E",
+  "pp": "2",
+  "range": "As",
+  "duration": "5",
+  "summary": "Vê a grandes distâncias; com ampliação reduz penalidades de Distância à metade."
+ },
+ {
+  "name": "Visão Sombria",
+  "rank": "N",
+  "pp": "1",
+  "range": "As",
+  "duration": "1 hora",
+  "summary": "Ignora até 4 pontos de penalidades de iluminação (6 com ampliação)."
+ },
+ {
+  "name": "Voar",
+  "rank": "V",
+  "pp": "3",
+  "range": "As",
+  "duration": "5",
+  "summary": "Alvo voa com Movimentação 12."
+ },
+ {
+  "name": "Zumbi",
+  "rank": "V",
+  "pp": "3",
+  "range": "As",
+  "duration": "1 hora",
+  "summary": "Ressuscita e controla mortos-vivos."
+ }
+]

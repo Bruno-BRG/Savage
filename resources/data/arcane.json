@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Magia",
+  "skill": "Conjurar",
+  "attr": "ast",
+  "powers": 3,
+  "pp": 10,
+  "summary": "Feiticeiros e cultistas que moldam energia mística com gestos, palavras e runas."
+ },
+ {
+  "name": "Milagres",
+  "skill": "Fé",
+  "attr": "esp",
+  "powers": 3,
+  "pp": 10,
+  "summary": "Poder de uma presença divina (deuses, natureza, espíritos)."
+ },
+ {
+  "name": "Psiônicos",
+  "skill": "Psiônicos",
+  "attr": "ast",
+  "powers": 3,
+  "pp": 10,
+  "summary": "Energia mental para manipular matéria, ler mentes e mais."
+ },
+ {
+  "name": "Ciência Estranha",
+  "skill": "Ciência Estranha",
+  "attr": "ast",
+  "powers": 2,
+  "pp": 15,
+  "summary": "Invenções além da tecnologia do cenário. Precisa do dispositivo à mão (improvisar: -2)."
+ },
+ {
+  "name": "Dom",
+  "skill": "Foco",
+  "attr": "esp",
+  "powers": 1,
+  "pp": 15,
+  "summary": "Habilidades inatas: super-poderes baixos, dons divinos, poderes alienígenas."
+ }
+]

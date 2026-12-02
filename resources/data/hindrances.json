@@ -1,0 +1,287 @@
+[
+ {
+  "name": "Almofadinha",
+  "type": "Menor",
+  "summary": "-2 em rolagens de Intimidar."
+ },
+ {
+  "name": "Analfabeto",
+  "type": "Menor",
+  "summary": "O personagem não sabe ler ou escrever."
+ },
+ {
+  "name": "Anêmico",
+  "type": "Menor",
+  "summary": "-2 Vigor quando resiste a Fadiga."
+ },
+ {
+  "name": "Arrogante",
+  "type": "Maior",
+  "summary": "Gosta de dominar seu oponente, desafia o inimigo mais poderoso em combate."
+ },
+ {
+  "name": "Atrapalhado",
+  "type": "Maior",
+  "summary": "-2 em rolagens de Atletismo e Furtividade."
+ },
+ {
+  "name": "Boca Grande",
+  "type": "Menor",
+  "summary": "Incapaz de manter segredos e constantemente revela informações privadas."
+ },
+ {
+  "name": "Cauteloso",
+  "type": "Menor",
+  "summary": "O personagem planeja demais e/ou é excessivamente cuidadoso."
+ },
+ {
+  "name": "Cego",
+  "type": "Maior",
+  "summary": "-6 em todas as ações que dependem da visão (mas tem a escolha de uma Vantagem grátis para compensar)."
+ },
+ {
+  "name": "Código de Honra",
+  "type": "Maior",
+  "summary": "O personagem mantém sua palavra e age como um cavalheiro."
+ },
+ {
+  "name": "Covarde",
+  "type": "Maior",
+  "summary": "-2 em testes de Medo e para resistir a Intimidar."
+ },
+ {
+  "name": "Curioso",
+  "type": "Maior",
+  "summary": "O personagem quer saber sobre tudo."
+ },
+ {
+  "name": "Deficiente Auditivo",
+  "type": "Menor/Maior",
+  "summary": "-4 pra Perceber sons; falha automática se completamente surdo."
+ },
+ {
+  "name": "Delirante",
+  "type": "Menor/Maior",
+  "summary": "O indivíduo acredita em algo estranho que causa problemas ocasionais ou frequentes para ele."
+ },
+ {
+  "name": "Desagradável",
+  "type": "Menor",
+  "summary": "-1 em rolagens de Persuadir."
+ },
+ {
+  "name": "Desastrado",
+  "type": "Menor",
+  "summary": "-2 para usar dispositivos elétricos ou mecânicos."
+ },
+ {
+  "name": "Desconfiado",
+  "type": "Menor/Maior",
+  "summary": "O indivíduo é paranoico. Como uma Complicação Maior aliados subtraem 2 quando dão Suporte a ele."
+ },
+ {
+  "name": "Desejo de Morrer",
+  "type": "Menor",
+  "summary": "O herói deseja morrer depois ou enquanto completa uma tarefa épica."
+ },
+ {
+  "name": "Excesso de Confiança",
+  "type": "Maior",
+  "summary": "O herói acredita que pode fazer qualquer coisa."
+ },
+ {
+  "name": "Feio",
+  "type": "Menor/Maior",
+  "summary": "O personagem é fisicamente pouco atraente e subtrai 1 ou 2 de rolagens de Persuadir."
+ },
+ {
+  "name": "Fobia",
+  "type": "Menor/Maior",
+  "summary": "O personagem tem medo de alguma coisa e subtrai -1/-2 de todas as rolagens de Característica em sua presença."
+ },
+ {
+  "name": "Forasteiro",
+  "type": "Menor/Maior",
+  "summary": "O personagem não se encaixa no ambiente local e subtrai 2 de rolagens de Persuadir. Como uma Complicação Maior ele não possui direitos legais ou outras consequências sérias."
+ },
+ {
+  "name": "Ganancioso",
+  "type": "Menor/Maior",
+  "summary": "O indivíduo é obcecado com riqueza e bens materiais."
+ },
+ {
+  "name": "Guiado",
+  "type": "Menor/Maior",
+  "summary": "As ações do herói são guiadas por um objetivo ou crença importante."
+ },
+ {
+  "name": "Hábito",
+  "type": "Menor/Maior",
+  "summary": "Viciado em algo, sofre Fadiga se for privado."
+ },
+ {
+  "name": "Heroico",
+  "type": "Maior",
+  "summary": "O herói sempre ajuda os necessitados."
+ },
+ {
+  "name": "Hesitante",
+  "type": "Menor",
+  "summary": "Saca duas Cartas de Ação e escolhe a menor (exceto Curingas, que pode manter)."
+ },
+ {
+  "name": "Idoso",
+  "type": "Maior",
+  "summary": "-1 Movimentação, corrida, Agilidade, Força e Vigor. O herói obtém 5 pontos de perícia extra."
+ },
+ {
+  "name": "Impulsivo",
+  "type": "Maior",
+  "summary": "O herói se joga de cabeça nas situações."
+ },
+ {
+  "name": "Incrédulo",
+  "type": "Menor",
+  "summary": "O personagem não acredita no sobrenatural, expondo-se frequentemente a riscos desnecessários."
+ },
+ {
+  "name": "Inimigo",
+  "type": "Menor/Maior",
+  "summary": "O personagem tem um nêmesis recorrente."
+ },
+ {
+  "name": "Invejoso",
+  "type": "Menor/Maior",
+  "summary": "O indivíduo cobiça o que os outros têm."
+ },
+ {
+  "name": "Jovem",
+  "type": "Menor/Maior",
+  "summary": "Menor tem 4 pontos de atributo e 10 pontos de perícia, um Bene extra por sessão. Maior tem 3 pontos de atributo, 10 pontos de perícia e dois Benes extras por seção."
+ },
+ {
+  "name": "Leal",
+  "type": "Menor",
+  "summary": "O herói é leal a seus amigos e aliados."
+ },
+ {
+  "name": "Lento",
+  "type": "Menor/Maior",
+  "summary": "Movimentação -1, reduza o dado de corrida em um tipo. Como Maior, Movimentação -2, -2 em Atletismo e rolagens para resistir a Atletismo. Nenhum deles pode escolher a Vantagem Ligeiro."
+ },
+ {
+  "name": "Língua Presa",
+  "type": "Maior",
+  "summary": "O personagem geralmente fala errado ou não consegue expressar suas palavras. -1 em rolagens de Intimidar, Persuadir e Provocar."
+ },
+ {
+  "name": "Má Sorte",
+  "type": "Maior",
+  "summary": "Os personagens começam com um Bene a menos por sessão."
+ },
+ {
+  "name": "Mudo",
+  "type": "Maior",
+  "summary": "O herói não pode falar."
+ },
+ {
+  "name": "Não Sabe Nadar",
+  "type": "Menor",
+  "summary": "-2 em rolagens de nadar (Atletismo); Cada quadro na água custa 3 de Movimentação."
+ },
+ {
+  "name": "Obeso",
+  "type": "Menor",
+  "summary": "Tamanho +1, Movimentação -1 e dado de corrida d4. Trate Força como um tipo de dado menor para atender a For. Min."
+ },
+ {
+  "name": "Obrigação",
+  "type": "Menor/Maior",
+  "summary": "O personagem tem uma obrigação semanal de 20 (Menor) a 40 (Maior) horas."
+ },
+ {
+  "name": "Pacifista",
+  "type": "Menor/Maior",
+  "summary": "Luta apenas em auto-defesa como uma Complicação Menor, não luta se for Maior."
+ },
+ {
+  "name": "Peculiaridade",
+  "type": "Menor",
+  "summary": "Seu herói tem alguma fraqueza menor, mas persistente que geralmente irrita os outros."
+ },
+ {
+  "name": "Pequeno",
+  "type": "Menor",
+  "summary": "Tamanho e Resistência são reduzidos em 1. Tamanho não pode ser reduzido abaixo de -1."
+ },
+ {
+  "name": "Pobreza",
+  "type": "Menor",
+  "summary": "Metade dos recursos iniciais e o personagem sempre está falido."
+ },
+ {
+  "name": "Procurado",
+  "type": "Menor/Maior",
+  "summary": "O personagem é procurado pelas autoridades."
+ },
+ {
+  "name": "Sanguinário",
+  "type": "Maior",
+  "summary": "Nunca faz prisioneiros."
+ },
+ {
+  "name": "Segredo",
+  "type": "Menor/Maior",
+  "summary": "O herói tem algum tipo de segredo obscuro."
+ },
+ {
+  "name": "Sem Escrúpulos",
+  "type": "Menor/Maior",
+  "summary": "O personagem faz o que for preciso pra conseguir o que quer."
+ },
+ {
+  "name": "Sem Noção",
+  "type": "Maior",
+  "summary": "-1 em rolagens de Conhecimento Geral e Perceber."
+ },
+ {
+  "name": "Sensível",
+  "type": "Menor/Maior",
+  "summary": "O personagem é particularmente suscetível a ataques pessoais. Como uma Complicação Menor ele subtrai dois quando resiste a Provocar. Como uma Maior, ele subtrai quatro."
+ },
+ {
+  "name": "Teimoso",
+  "type": "Menor",
+  "summary": "O personagem quer tudo do seu jeito e raramente admite seus erros."
+ },
+ {
+  "name": "Um Braço Só",
+  "type": "Maior",
+  "summary": "-4 em tarefas (como Atletismo) que requerem duas mãos."
+ },
+ {
+  "name": "Um Olho Só",
+  "type": "Maior",
+  "summary": "-2 para ações a 5 quadros (10 metros) ou mais de distância."
+ },
+ {
+  "name": "Vergonha",
+  "type": "Menor/Maior",
+  "summary": "O indivíduo é atormentado por algum evento trágico do seu passado."
+ },
+ {
+  "name": "Vingativo",
+  "type": "Menor/Maior",
+  "summary": "O aventureiro busca vingança pelas ofensas praticadas contra ele. Como uma Complicação maior, ele causará dano físico para obtê-la."
+ },
+ {
+  "name": "Visão Ruim",
+  "type": "Menor/Maior",
+  "summary": "-1 todas as rolagens de Característica dependentes de Visão, ou -2 como uma Complicação Maior. Óculos negam a penalidade mas têm uma chance de 50% de quebrarem quando o herói sofre um trauma."
+ },
+ {
+  "name": "Voto",
+  "type": "Menor/Maior",
+  "summary": "O indivíduo se devotou a uma causa."
+ }
+]

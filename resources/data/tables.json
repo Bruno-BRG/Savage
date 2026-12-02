@@ -1,0 +1,311 @@
+[
+ {
+  "key": "medo",
+  "name": "Tabela de Medo",
+  "dice": "1d20",
+  "modifier": true,
+  "note": "Some a penalidade de Medo da criatura como número positivo. +2 em Falha Crítica no teste de Medo. Corajoso: -2.",
+  "rows": [
+   {
+    "min": 1,
+    "max": 3,
+    "text": "Surto de Adrenalina: o herói age como se tivesse sacado um Curinga nesta ação!"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "text": "Distraído até o fim do próximo turno."
+   },
+   {
+    "min": 7,
+    "max": 9,
+    "text": "Vulnerável até o fim do próximo turno."
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "text": "Abalado."
+   },
+   {
+    "min": 13,
+    "max": 13,
+    "text": "A Marca do Medo: Atordoado e ganha uma alteração física cosmética (mecha branca, tremor nos olhos...)."
+   },
+   {
+    "min": 14,
+    "max": 15,
+    "text": "Aterrorizado: ganha Hesitante pelo resto do encontro. Se já tem, fica Apavorado."
+   },
+   {
+    "min": 16,
+    "max": 17,
+    "text": "Apavorado: foge do perigo com Movimentação total + dado de corrida e está Abalado."
+   },
+   {
+    "min": 18,
+    "max": 19,
+    "text": "Fobia Menor ligada ao trauma."
+   },
+   {
+    "min": 20,
+    "max": 21,
+    "text": "Fobia Maior."
+   },
+   {
+    "min": 22,
+    "max": 99,
+    "text": "Ataque Cardíaco: Vigor -2. Sucesso: Atordoado. Falha: Incapacitado e morre em 2d6 rodadas (Curar -4 salva a vida)."
+   }
+  ]
+ },
+ {
+  "key": "lesoes",
+  "name": "Tabela de Lesões",
+  "dice": "2d6",
+  "modifier": false,
+  "note": "Role quando o herói fica Incapacitado ou sofre Ferimento por Golpe Nocauteador.",
+  "rows": [
+   {
+    "min": 2,
+    "max": 2,
+    "text": "Impronunciáveis: se permanente, a capacidade reprodutiva está fora de questão. Sem outro efeito."
+   },
+   {
+    "min": 3,
+    "max": 4,
+    "text": "Braço: não pode usar o braço esquerdo ou direito (aleatório se não mirado)."
+   },
+   {
+    "min": 5,
+    "max": 9,
+    "text": "Vísceras: ferido no tronco.",
+    "sub": {
+     "dice": "1d6",
+     "rows": [
+      {
+       "min": 1,
+       "max": 2,
+       "text": "Rompido: Agilidade -1 tipo (mín. d4)."
+      },
+      {
+       "min": 3,
+       "max": 4,
+       "text": "Esmagado: Vigor -1 tipo (mín. d4)."
+      },
+      {
+       "min": 5,
+       "max": 6,
+       "text": "Estourado: Força -1 tipo (mín. d4)."
+      }
+     ]
+    }
+   },
+   {
+    "min": 10,
+    "max": 11,
+    "text": "Perna: ganha Lento (Menor), ou Maior se já era Lento ou feriu ambas as pernas."
+   },
+   {
+    "min": 12,
+    "max": 12,
+    "text": "Cabeça: lesão atroz.",
+    "sub": {
+     "dice": "1d6",
+     "rows": [
+      {
+       "min": 1,
+       "max": 3,
+       "text": "Cicatriz Horrenda: ganha Feio (Maior)."
+      },
+      {
+       "min": 4,
+       "max": 5,
+       "text": "Cego: um olho danificado; ganha Um Olho Só (ou Cego se só tinha um)."
+      },
+      {
+       "min": 6,
+       "max": 6,
+       "text": "Dano Cerebral: Astúcia -1 tipo (mín. d4)."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "key": "reacao",
+  "name": "Tabela de Reação",
+  "dice": "2d6",
+  "modifier": true,
+  "note": "Atitude inicial de um PNJ ou grupo. Persuadir melhora um nível (dois com ampliação).",
+  "rows": [
+   {
+    "min": -99,
+    "max": 2,
+    "text": "Hostil: abertamente hostil. Pode atacar, trair ou denunciar. Não ajuda sem ameaça ou recompensa exorbitante."
+   },
+   {
+    "min": 3,
+    "max": 3,
+    "text": "Antipático: só ajuda sem escolha ou por pagamento substancial."
+   },
+   {
+    "min": 4,
+    "max": 5,
+    "text": "Não Cooperativo: não se envolve sem alguma vantagem significativa."
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "text": "Neutro: sem atitude particular; espera pagamento justo por favores ou informação."
+   },
+   {
+    "min": 9,
+    "max": 10,
+    "text": "Cooperativo: simpático; ajuda por pagamento módico, favor ou gentileza."
+   },
+   {
+    "min": 11,
+    "max": 11,
+    "text": "Amigável: se esforça para ajudar; arrisca-se em tarefas perigosas por pagamento justo."
+   },
+   {
+    "min": 12,
+    "max": 99,
+    "text": "Prestativo: ansioso para ajudar, por pouco ou nenhum pagamento."
+   }
+  ]
+ },
+ {
+  "key": "fora_controle",
+  "name": "Fora de Controle (veículos)",
+  "dice": "2d6",
+  "modifier": false,
+  "note": "Dano desta tabela não provoca outra rolagem Fora de Controle; um Ferimento provoca Acerto Crítico.",
+  "rows": [
+   {
+    "min": 2,
+    "max": 2,
+    "text": "Colisão Maior: todos a bordo Distraídos. O veículo sofre d4 Ferimentos e um Acerto Crítico."
+   },
+   {
+    "min": 3,
+    "max": 4,
+    "text": "Colisão Menor: o veículo sofre um Ferimento e um Acerto Crítico."
+   },
+   {
+    "min": 5,
+    "max": 9,
+    "text": "Distraído: o veículo gira, derrapa ou estola. Todos a bordo Distraídos até o fim do próximo turno."
+   },
+   {
+    "min": 10,
+    "max": 11,
+    "text": "Vulnerável: o veículo e todos a bordo Vulneráveis até o fim do próximo turno."
+   },
+   {
+    "min": 12,
+    "max": 12,
+    "text": "Defeito: algo quebra. Acerto Crítico (rerrole resultados de Tripulação)."
+   }
+  ]
+ },
+ {
+  "key": "critico_veiculo",
+  "name": "Acerto Crítico de Veículos",
+  "dice": "2d6",
+  "modifier": false,
+  "note": "",
+  "rows": [
+   {
+    "min": 2,
+    "max": 2,
+    "text": "Arranhões e Amassados: sem dano permanente."
+   },
+   {
+    "min": 3,
+    "max": 3,
+    "text": "Direção/Tração: Manobrabilidade -1 (até -4)."
+   },
+   {
+    "min": 4,
+    "max": 5,
+    "text": "Locomoção: Velocidade Máxima -10% (mínimo 60%)."
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "text": "Chassi: golpe no casco sem efeito especial."
+   },
+   {
+    "min": 9,
+    "max": 10,
+    "text": "Tripulação: o dano (menos a Armadura do veículo) vai para um tripulante aleatório. Em Colisão, ocupantes ficam Abalados."
+   },
+   {
+    "min": 11,
+    "max": 11,
+    "text": "Arma: uma arma aleatória é destruída (ou Chassi)."
+   },
+   {
+    "min": 12,
+    "max": 12,
+    "text": "Sistema: perde um sistema eletrônico, airbag ou similar (ou Chassi)."
+   }
+  ]
+ },
+ {
+  "key": "interludio",
+  "name": "Interlúdio (naipe da carta)",
+  "dice": "card",
+  "modifier": false,
+  "note": "Saque uma carta. Escolha Pausa, Histórico ou Jornada. Quem participa ganha um Bene. Curinga: todos ganham um Bene extra e escolhem naipe e categoria.",
+  "rows": [
+   {
+    "suit": "♠",
+    "text": "ESPADAS — Pausa: contemplação silenciosa; o que ele faz? · Histórico: uma grande vitória ou triunfo pessoal. · Jornada: um obstáculo difícil superado pelo grupo."
+   },
+   {
+    "suit": "♥",
+    "text": "COPAS — Pausa: pratica uma perícia ou habilidade. Qual? · Histórico: o maior amor do herói, perdido, achado ou esperando. · Jornada: como o grupo encarou uma provação."
+   },
+   {
+    "suit": "♦",
+    "text": "OUROS — Pausa: estuda ou trabalha em um objeto. Qual? · Histórico: algo que o herói quer ou já possui. · Jornada: algo que ajudou o grupo (oásis, tesouro, nativos amistosos)."
+   },
+   {
+    "suit": "♣",
+    "text": "PAUS — Pausa: remói ou está com raiva de algo. O quê? · Histórico: um infortúnio do passado, talvez uma Complicação ou segredo. · Jornada: uma provação (morte de um Extra, suprimentos perdidos, tempo péssimo)."
+   }
+  ]
+ },
+ {
+  "key": "contratempo",
+  "name": "Contratempos de Perseguição",
+  "dice": "card",
+  "modifier": false,
+  "note": "Ocorre quando a Carta de Ação é de Paus. O naipe da Carta de Perseguição dá o modificador e o resultado da falha na rolagem de manobra (ação livre).",
+  "rows": [
+   {
+    "suit": "♠",
+    "text": "ESPADAS (sem mod.) — Falha conta como Falha Crítica na manobra."
+   },
+   {
+    "suit": "♥",
+    "text": "COPAS (sem mod.) — Falha: o veículo ou personagem é Batido."
+   },
+   {
+    "suit": "♦",
+    "text": "OUROS (-2) — Falha: o veículo ou personagem é Batido."
+   },
+   {
+    "suit": "♣",
+    "text": "PAUS (-2) — Falha conta como Falha Crítica na manobra."
+   },
+   {
+    "suit": "🃏",
+    "text": "CURINGA (+2) — Falha: Batido até duas Cartas de Perseguição."
+   }
+  ]
+ }
+]

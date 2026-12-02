@@ -1,0 +1,1842 @@
+{
+ "melee": [
+  {
+   "name": "Adaga/Faca",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 25,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Alabarda",
+   "damage": "For+d8",
+   "minStr": "d8",
+   "weight": 3,
+   "cost": 250,
+   "notes": "Alcance 1, duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Bastão",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 10,
+   "notes": "Aparar +1, Alcance 1, duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Clava Leve",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 25,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Clava Pesada",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 2.5,
+   "cost": 50,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Espada Curta",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 1,
+   "cost": 100,
+   "notes": "Inclui sabres de cavalaria",
+   "era": "Medieval"
+  },
+  {
+   "name": "Espada Grande",
+   "damage": "For+d10",
+   "minStr": "d10",
+   "weight": 3,
+   "cost": 400,
+   "notes": "Duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Espada Longa",
+   "damage": "For+d8",
+   "minStr": "d8",
+   "weight": 1.5,
+   "cost": 300,
+   "notes": "Espadas básicas e cimitarras",
+   "era": "Medieval"
+  },
+  {
+   "name": "Katana",
+   "damage": "For+d6+1",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 1000,
+   "notes": "Duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Lança",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 100,
+   "notes": "Alcance 1; Aparar +1 com duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Lança de Cavalaria",
+   "damage": "For+d8",
+   "minStr": "d8",
+   "weight": 3,
+   "cost": 300,
+   "notes": "PA 2 em investidas, Alcance 2, só montado",
+   "era": "Medieval"
+  },
+  {
+   "name": "Maça",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 2,
+   "cost": 100,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Machado de Batalha",
+   "damage": "For+d8",
+   "minStr": "d8",
+   "weight": 2,
+   "cost": 300,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Machado de Mão",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 1,
+   "cost": 100,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Machado Grande",
+   "damage": "For+d10",
+   "minStr": "d10",
+   "weight": 3.5,
+   "cost": 400,
+   "notes": "PA 2, Aparar -1, duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Malho",
+   "damage": "For+d10",
+   "minStr": "d10",
+   "weight": 5,
+   "cost": 400,
+   "notes": "Duas mãos, +2 dano para quebrar objetos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Mangual",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 200,
+   "notes": "Ignora o bônus de escudo",
+   "era": "Medieval"
+  },
+  {
+   "name": "Martelo de Guerra",
+   "damage": "For+d6",
+   "minStr": "d6",
+   "weight": 1,
+   "cost": 250,
+   "notes": "PA 1",
+   "era": "Medieval"
+  },
+  {
+   "name": "Pique",
+   "damage": "For+d8",
+   "minStr": "d8",
+   "weight": 9,
+   "cost": 400,
+   "notes": "Alcance 2, duas mãos",
+   "era": "Medieval"
+  },
+  {
+   "name": "Rapieira",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 150,
+   "notes": "Aparar +1",
+   "era": "Medieval"
+  },
+  {
+   "name": "Baioneta",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 25,
+   "notes": "For+d6, Aparar +1, Alcance 1 e duas mãos quando fixada em rifle",
+   "era": "Moderna"
+  },
+  {
+   "name": "Bastão de Disparo",
+   "damage": "3d6",
+   "minStr": "d6",
+   "weight": 1,
+   "cost": 5,
+   "notes": "Recarregar com um cartucho (uma ação)",
+   "era": "Moderna"
+  },
+  {
+   "name": "Canivete",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 0.25,
+   "cost": 10,
+   "notes": "-2 em Perceber se escondido",
+   "era": "Moderna"
+  },
+  {
+   "name": "Cassetete/Porrete",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 10,
+   "notes": "",
+   "era": "Moderna"
+  },
+  {
+   "name": "Faca de Sobrevivência",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 50,
+   "notes": "+1 em Sobrevivência",
+   "era": "Moderna"
+  },
+  {
+   "name": "Motosserra",
+   "damage": "2d6+4",
+   "minStr": "d6",
+   "weight": 10,
+   "cost": 200,
+   "notes": "Falha Crítica atinge o usuário",
+   "era": "Moderna"
+  },
+  {
+   "name": "Soqueiras",
+   "damage": "For+d4",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 20,
+   "notes": "Não conta como arma para Defensor Desarmado",
+   "era": "Moderna"
+  },
+  {
+   "name": "Espada Laser",
+   "damage": "For+d6+8",
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 1,
+   "notes": "PA 12",
+   "era": "Futurista"
+  },
+  {
+   "name": "Espada Molecular",
+   "damage": "For+d8+2",
+   "minStr": "d6",
+   "weight": 1,
+   "cost": 500,
+   "notes": "PA 4",
+   "era": "Futurista"
+  },
+  {
+   "name": "Faca Molecular",
+   "damage": "For+d4+2",
+   "minStr": "d4",
+   "weight": 0.25,
+   "cost": 250,
+   "notes": "PA 2, não pode ser arremessada",
+   "era": "Futurista"
+  }
+ ],
+ "ranged": [
+  {
+   "name": "Adaga/Faca (arremesso)",
+   "range": "3/6/12",
+   "damage": "For+d4",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 25,
+   "notes": "Atletismo (arremessar)",
+   "era": "Medieval"
+  },
+  {
+   "name": "Arco",
+   "range": "12/24/48",
+   "damage": "2d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 250,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Arco Longo",
+   "range": "15/30/60",
+   "damage": "2d6",
+   "ap": 1,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d8",
+   "weight": 1.5,
+   "cost": 300,
+   "notes": "",
+   "era": "Medieval"
+  },
+  {
+   "name": "Besta (manual)",
+   "range": "10/20/40",
+   "damage": "2d6",
+   "ap": 2,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 2.5,
+   "cost": 250,
+   "notes": "Engatilhada manualmente",
+   "era": "Medieval"
+  },
+  {
+   "name": "Besta Pesada",
+   "range": "15/30/60",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 400,
+   "notes": "Requer molinete. Recarregar 2",
+   "era": "Medieval"
+  },
+  {
+   "name": "Funda",
+   "range": "4/8/16",
+   "damage": "For+d4",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 10,
+   "notes": "Atletismo (arremessar)",
+   "era": "Medieval"
+  },
+  {
+   "name": "Lança/Dardo",
+   "range": "3/6/12",
+   "damage": "For+d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 100,
+   "notes": "Atletismo (arremessar)",
+   "era": "Medieval"
+  },
+  {
+   "name": "Machado de Arremesso",
+   "range": "3/6/12",
+   "damage": "For+d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 100,
+   "notes": "Atletismo (arremessar)",
+   "era": "Medieval"
+  },
+  {
+   "name": "Rede",
+   "range": "3/6/12",
+   "damage": "—",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d4",
+   "weight": 4,
+   "cost": 50,
+   "notes": "Acerto deixa o alvo Enredado; Dureza 10",
+   "era": "Medieval"
+  },
+  {
+   "name": "Arco Composto",
+   "range": "12/24/48",
+   "damage": "For+d6",
+   "ap": 1,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 1.5,
+   "cost": 200,
+   "notes": "",
+   "era": "Moderna"
+  },
+  {
+   "name": "Besta Moderna",
+   "range": "15/30/60",
+   "damage": "2d6",
+   "ap": 2,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 3.5,
+   "cost": 300,
+   "notes": "",
+   "era": "Moderna"
+  },
+  {
+   "name": "Pistola Flintlock",
+   "range": "5/10/20",
+   "damage": "2d6+1",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d4",
+   "weight": 1.5,
+   "cost": 150,
+   "notes": "Pólvora negra: Recarregar 3",
+   "era": "Pólvora"
+  },
+  {
+   "name": "Bacamarte",
+   "range": "10/20/40",
+   "damage": "1-3d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 6,
+   "cost": 300,
+   "notes": "Como escopeta. Recarregar 3",
+   "era": "Pólvora"
+  },
+  {
+   "name": "Brown Bess (mosquete)",
+   "range": "10/20/40",
+   "damage": "2d8",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 7.5,
+   "cost": 300,
+   "notes": "Recarregar 3",
+   "era": "Pólvora"
+  },
+  {
+   "name": "Rifle Kentucky",
+   "range": "15/30/60",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 300,
+   "notes": "Recarregar 4",
+   "era": "Pólvora"
+  },
+  {
+   "name": "Springfield 1861",
+   "range": "15/30/60",
+   "damage": "2d8",
+   "ap": 0,
+   "rof": 1,
+   "shots": "",
+   "minStr": "d6",
+   "weight": 5.5,
+   "cost": 250,
+   "notes": "Recarregar 3",
+   "era": "Pólvora"
+  },
+  {
+   "name": "Colt Peacemaker (.45)",
+   "range": "12/24/48",
+   "damage": "2d6+1",
+   "ap": 1,
+   "rof": 1,
+   "shots": 6,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 200,
+   "notes": "Revólver",
+   "era": "Moderna"
+  },
+  {
+   "name": "Derringer (.41)",
+   "range": "3/6/12",
+   "damage": "2d4",
+   "ap": 0,
+   "rof": 1,
+   "shots": 2,
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 100,
+   "notes": "-2 em Perceber se escondida",
+   "era": "Moderna"
+  },
+  {
+   "name": "Revólver Policial (.38)",
+   "range": "10/20/40",
+   "damage": "2d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": 6,
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 150,
+   "notes": "Revólver",
+   "era": "Moderna"
+  },
+  {
+   "name": "Smith & Wesson (.357)",
+   "range": "12/24/48",
+   "damage": "2d6+1",
+   "ap": 1,
+   "rof": 1,
+   "shots": 6,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 250,
+   "notes": "Revólver",
+   "era": "Moderna"
+  },
+  {
+   "name": "Colt 1911 (.45)",
+   "range": "12/24/48",
+   "damage": "2d6+1",
+   "ap": 1,
+   "rof": 1,
+   "shots": 7,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 200,
+   "notes": "Semiautomática",
+   "era": "Moderna"
+  },
+  {
+   "name": "Desert Eagle (.50)",
+   "range": "15/30/60",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 1,
+   "shots": 7,
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 300,
+   "notes": "Semiautomática",
+   "era": "Moderna"
+  },
+  {
+   "name": "Glock (9mm)",
+   "range": "12/24/48",
+   "damage": "2d6",
+   "ap": 1,
+   "rof": 1,
+   "shots": 17,
+   "minStr": "d4",
+   "weight": 1.5,
+   "cost": 200,
+   "notes": "Semiautomática",
+   "era": "Moderna"
+  },
+  {
+   "name": "Ruger (.22)",
+   "range": "10/20/40",
+   "damage": "2d4",
+   "ap": 0,
+   "rof": 1,
+   "shots": 9,
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 100,
+   "notes": "Semiautomática",
+   "era": "Moderna"
+  },
+  {
+   "name": "H&K MP5 (9mm)",
+   "range": "12/24/48",
+   "damage": "2d6",
+   "ap": 1,
+   "rof": 3,
+   "shots": 30,
+   "minStr": "d6",
+   "weight": 5,
+   "cost": 300,
+   "notes": "Submetralhadora",
+   "era": "Moderna"
+  },
+  {
+   "name": "Tommy Gun (.45)",
+   "range": "12/24/48",
+   "damage": "2d6+1",
+   "ap": 1,
+   "rof": 3,
+   "shots": 20,
+   "minStr": "d6",
+   "weight": 6.5,
+   "cost": 350,
+   "notes": "Submetralhadora; tambor de 50",
+   "era": "Moderna"
+  },
+  {
+   "name": "Uzi (9mm)",
+   "range": "12/24/48",
+   "damage": "2d6",
+   "ap": 1,
+   "rof": 3,
+   "shots": 32,
+   "minStr": "d4",
+   "weight": 4.5,
+   "cost": 300,
+   "notes": "Submetralhadora",
+   "era": "Moderna"
+  },
+  {
+   "name": "Escopeta Cano Duplo",
+   "range": "12/24/48",
+   "damage": "1-3d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": 2,
+   "minStr": "d6",
+   "weight": 5.5,
+   "cost": 150,
+   "notes": "Escopeta",
+   "era": "Moderna"
+  },
+  {
+   "name": "Escopeta Cano Serrado",
+   "range": "5/10/20",
+   "damage": "1-3d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": 2,
+   "minStr": "d4",
+   "weight": 3,
+   "cost": 150,
+   "notes": "Escopeta",
+   "era": "Moderna"
+  },
+  {
+   "name": "Escopeta Pump Action",
+   "range": "12/24/48",
+   "damage": "1-3d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": 6,
+   "minStr": "d4",
+   "weight": 4,
+   "cost": 150,
+   "notes": "Escopeta",
+   "era": "Moderna"
+  },
+  {
+   "name": "Espingarda de Assalto",
+   "range": "12/24/48",
+   "damage": "1-3d6",
+   "ap": 0,
+   "rof": 1,
+   "shots": 12,
+   "minStr": "d6",
+   "weight": 5,
+   "cost": 450,
+   "notes": "Escopeta",
+   "era": "Moderna"
+  },
+  {
+   "name": "Barrett (.50)",
+   "range": "50/100/200",
+   "damage": "2d10",
+   "ap": 4,
+   "rof": 1,
+   "shots": 10,
+   "minStr": "d8",
+   "weight": 17.5,
+   "cost": 750,
+   "notes": "Arma Pesada, Tiro Rápido",
+   "era": "Moderna"
+  },
+  {
+   "name": "Carabina Spencer (.52)",
+   "range": "20/40/80",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 1,
+   "shots": 7,
+   "minStr": "d4",
+   "weight": 4,
+   "cost": 250,
+   "notes": "",
+   "era": "Moderna"
+  },
+  {
+   "name": "M1 Garand (.30-06)",
+   "range": "24/48/96",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 1,
+   "shots": 8,
+   "minStr": "d6",
+   "weight": 5,
+   "cost": 300,
+   "notes": "",
+   "era": "Moderna"
+  },
+  {
+   "name": "Rifle de Caça (.308)",
+   "range": "24/48/96",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 1,
+   "shots": 5,
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 350,
+   "notes": "Tiro Rápido",
+   "era": "Moderna"
+  },
+  {
+   "name": "Sharps Big 50",
+   "range": "30/60/120",
+   "damage": "2d10",
+   "ap": 2,
+   "rof": 1,
+   "shots": 1,
+   "minStr": "d8",
+   "weight": 5.5,
+   "cost": 400,
+   "notes": "Tiro Rápido",
+   "era": "Moderna"
+  },
+  {
+   "name": "Winchester '73 (.44-40)",
+   "range": "24/48/96",
+   "damage": "2d8-1",
+   "ap": 2,
+   "rof": 1,
+   "shots": 15,
+   "minStr": "d6",
+   "weight": 5,
+   "cost": 300,
+   "notes": "",
+   "era": "Moderna"
+  },
+  {
+   "name": "AK47 (7.62mm)",
+   "range": "24/48/96",
+   "damage": "2d8+1",
+   "ap": 2,
+   "rof": 3,
+   "shots": 30,
+   "minStr": "d6",
+   "weight": 5,
+   "cost": 450,
+   "notes": "Rifle de assalto",
+   "era": "Moderna"
+  },
+  {
+   "name": "M-16 (5.56mm)",
+   "range": "24/48/96",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 3,
+   "shots": "20/30",
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 400,
+   "notes": "A-2: Rajada de Três Balas",
+   "era": "Moderna"
+  },
+  {
+   "name": "Steyr AUG (5.56mm)",
+   "range": "24/48/96",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 3,
+   "shots": 30,
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 400,
+   "notes": "Rajada de Três Balas",
+   "era": "Moderna"
+  },
+  {
+   "name": "Browning BAR (.30-06)",
+   "range": "20/40/60",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 3,
+   "shots": 20,
+   "minStr": "d8",
+   "weight": 8.5,
+   "cost": 300,
+   "notes": "CdT 1 a 3",
+   "era": "Moderna"
+  },
+  {
+   "name": "Gatling (.45)",
+   "range": "24/48/96",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 3,
+   "shots": 100,
+   "minStr": "NA",
+   "weight": 85,
+   "cost": 500,
+   "notes": "Metralhadora",
+   "era": "Moderna"
+  },
+  {
+   "name": "Minigun (7.62mm)",
+   "range": "30/60/120",
+   "damage": "2d8+1",
+   "ap": 2,
+   "rof": 5,
+   "shots": 4000,
+   "minStr": "d10",
+   "weight": 42.5,
+   "cost": 100000,
+   "notes": "CdT mínima 3",
+   "era": "Moderna"
+  },
+  {
+   "name": "MG42 (7.92mm)",
+   "range": "30/60/120",
+   "damage": "2d8+1",
+   "ap": 2,
+   "rof": 4,
+   "shots": 200,
+   "minStr": "d10",
+   "weight": 13,
+   "cost": 750,
+   "notes": "Metralhadora",
+   "era": "Moderna"
+  },
+  {
+   "name": "M2 Browning (.50)",
+   "range": "50/100/200",
+   "damage": "2d10",
+   "ap": 4,
+   "rof": 3,
+   "shots": 200,
+   "minStr": "NA",
+   "weight": 42.5,
+   "cost": 1500,
+   "notes": "Arma Pesada",
+   "era": "Moderna"
+  },
+  {
+   "name": "M60 (7.62mm)",
+   "range": "30/60/120",
+   "damage": "2d8+1",
+   "ap": 2,
+   "rof": 3,
+   "shots": 100,
+   "minStr": "d8",
+   "weight": 16.5,
+   "cost": 6000,
+   "notes": "Metralhadora",
+   "era": "Moderna"
+  },
+  {
+   "name": "SAW (5.56mm)",
+   "range": "30/60/120",
+   "damage": "2d8",
+   "ap": 2,
+   "rof": 4,
+   "shots": 200,
+   "minStr": "d8",
+   "weight": 10,
+   "cost": 4000,
+   "notes": "Metralhadora",
+   "era": "Moderna"
+  },
+  {
+   "name": "Pistola Laser",
+   "range": "15/30/60",
+   "damage": "2d6",
+   "ap": 2,
+   "rof": 1,
+   "shots": 50,
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 250,
+   "notes": "Sem Recuo; Sobrecarregar +d6",
+   "era": "Futurista"
+  },
+  {
+   "name": "Rifle Laser",
+   "range": "30/60/120",
+   "damage": "3d6",
+   "ap": 2,
+   "rof": 3,
+   "shots": 100,
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 700,
+   "notes": "Sem Recuo; Sobrecarregar +d6",
+   "era": "Futurista"
+  },
+  {
+   "name": "Submetralhadora Laser",
+   "range": "15/30/60",
+   "damage": "2d6",
+   "ap": 2,
+   "rof": 4,
+   "shots": 100,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 500,
+   "notes": "Sem Recuo; Sobrecarregar +d6",
+   "era": "Futurista"
+  },
+  {
+   "name": "Gatling Laser",
+   "range": "50/100/200",
+   "damage": "3d6+4",
+   "ap": 2,
+   "rof": 4,
+   "shots": 800,
+   "minStr": "d8",
+   "weight": 10,
+   "cost": 1000,
+   "notes": "Sobrecarregar +d6",
+   "era": "Futurista"
+  },
+  {
+   "name": "Granada Mk67",
+   "range": "5/10/20",
+   "damage": "3d6",
+   "ap": 0,
+   "rof": "—",
+   "shots": "—",
+   "minStr": "—",
+   "weight": 0.5,
+   "cost": 50,
+   "notes": "Modelo Médio de Explosão; Arma Pesada",
+   "era": "Moderna"
+  },
+  {
+   "name": "Granada Mk II",
+   "range": "4/8/16",
+   "damage": "3d6",
+   "ap": 0,
+   "rof": "—",
+   "shots": "—",
+   "minStr": "—",
+   "weight": 0.5,
+   "cost": 40,
+   "notes": "Modelo Médio de Explosão",
+   "era": "Moderna"
+  },
+  {
+   "name": "Granada de Fumaça",
+   "range": "5/10/20",
+   "damage": "—",
+   "ap": 0,
+   "rof": "—",
+   "shots": "—",
+   "minStr": "—",
+   "weight": 0.5,
+   "cost": 50,
+   "notes": "MGE de fumaça (-4 visão)",
+   "era": "Moderna"
+  },
+  {
+   "name": "Granada Atordoante",
+   "range": "5/10/20",
+   "damage": "—",
+   "ap": 0,
+   "rof": "—",
+   "shots": "—",
+   "minStr": "—",
+   "weight": 0.5,
+   "cost": 50,
+   "notes": "Modelo Grande de Explosão",
+   "era": "Moderna"
+  }
+ ],
+ "armor": [
+  {
+   "name": "Jaqueta de couro leve",
+   "armor": 1,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 20,
+   "location": "tronco, braços",
+   "era": "Medieval"
+  },
+  {
+   "name": "Manto de couro leve",
+   "armor": 1,
+   "minStr": "d4",
+   "weight": 4,
+   "cost": 30,
+   "location": "tronco, braços, pernas",
+   "era": "Medieval"
+  },
+  {
+   "name": "Calças de couro leve",
+   "armor": 1,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 20,
+   "location": "pernas",
+   "era": "Medieval"
+  },
+  {
+   "name": "Capuz de couro leve",
+   "armor": 1,
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 5,
+   "location": "cabeça",
+   "era": "Medieval"
+  },
+  {
+   "name": "Jaqueta de couro grosso",
+   "armor": 2,
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 80,
+   "location": "tronco, braços",
+   "era": "Medieval"
+  },
+  {
+   "name": "Calças de couro grosso",
+   "armor": 2,
+   "minStr": "d6",
+   "weight": 3.5,
+   "cost": 40,
+   "location": "pernas",
+   "era": "Medieval"
+  },
+  {
+   "name": "Capuz de couro grosso",
+   "armor": 2,
+   "minStr": "d6",
+   "weight": 0.5,
+   "cost": 20,
+   "location": "cabeça",
+   "era": "Medieval"
+  },
+  {
+   "name": "Camisa de cota de malha",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 12.5,
+   "cost": 300,
+   "location": "tronco, braços",
+   "era": "Medieval"
+  },
+  {
+   "name": "Calças de cota de malha",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 5,
+   "cost": 150,
+   "location": "pernas",
+   "era": "Medieval"
+  },
+  {
+   "name": "Capuz de cota ou elmo",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 2,
+   "cost": 25,
+   "location": "cabeça",
+   "era": "Medieval"
+  },
+  {
+   "name": "Corselete de bronze",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 6.5,
+   "cost": 80,
+   "location": "tronco",
+   "era": "Antiga"
+  },
+  {
+   "name": "Braçadeiras de bronze",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 2.5,
+   "cost": 40,
+   "location": "braços",
+   "era": "Antiga"
+  },
+  {
+   "name": "Grevas de bronze",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 3,
+   "cost": 50,
+   "location": "pernas",
+   "era": "Antiga"
+  },
+  {
+   "name": "Elmo de bronze",
+   "armor": 3,
+   "minStr": "d8",
+   "weight": 3,
+   "cost": 25,
+   "location": "cabeça",
+   "era": "Antiga"
+  },
+  {
+   "name": "Corselete de placas",
+   "armor": 4,
+   "minStr": "d10",
+   "weight": 15,
+   "cost": 500,
+   "location": "tronco",
+   "era": "Medieval"
+  },
+  {
+   "name": "Braçadeiras de placas",
+   "armor": 4,
+   "minStr": "d10",
+   "weight": 5,
+   "cost": 200,
+   "location": "braços",
+   "era": "Medieval"
+  },
+  {
+   "name": "Grevas de placas",
+   "armor": 4,
+   "minStr": "d10",
+   "weight": 5,
+   "cost": 200,
+   "location": "pernas",
+   "era": "Medieval"
+  },
+  {
+   "name": "Elmo pesado",
+   "armor": 4,
+   "minStr": "d10",
+   "weight": 2,
+   "cost": 100,
+   "location": "cabeça",
+   "era": "Medieval"
+  },
+  {
+   "name": "Elmo pesado fechado",
+   "armor": 4,
+   "minStr": "d10",
+   "weight": 4,
+   "cost": 200,
+   "location": "cabeça (-1 Perceber visual)",
+   "era": "Medieval"
+  },
+  {
+   "name": "Barda de placas (cavalo)",
+   "armor": 4,
+   "minStr": "d10",
+   "weight": 25,
+   "cost": 1500,
+   "location": "cavalo",
+   "era": "Medieval"
+  },
+  {
+   "name": "Casaco grosso / jaqueta de couro",
+   "armor": 1,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 100,
+   "location": "tronco, braços",
+   "era": "Moderna"
+  },
+  {
+   "name": "Calções de couro para cavalgar",
+   "armor": 1,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 70,
+   "location": "pernas",
+   "era": "Moderna"
+  },
+  {
+   "name": "Jaqueta de motociclista (kevlar)",
+   "armor": 2,
+   "minStr": "d4",
+   "weight": 4,
+   "cost": 350,
+   "location": "tronco, braços",
+   "era": "Moderna"
+  },
+  {
+   "name": "Calças de motociclista (kevlar)",
+   "armor": 2,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 175,
+   "location": "pernas",
+   "era": "Moderna"
+  },
+  {
+   "name": "Capacete de bicicleta",
+   "armor": 2,
+   "minStr": "d4",
+   "weight": 0.5,
+   "cost": 50,
+   "location": "cabeça",
+   "era": "Moderna"
+  },
+  {
+   "name": "Capacete de motociclista",
+   "armor": 3,
+   "minStr": "d4",
+   "weight": 1.5,
+   "cost": 100,
+   "location": "cabeça",
+   "era": "Moderna"
+  },
+  {
+   "name": "Jaqueta à prova de balas (Vietnã)",
+   "armor": 2,
+   "minStr": "d6",
+   "weight": 5,
+   "cost": 40,
+   "location": "tronco",
+   "era": "Moderna"
+  },
+  {
+   "name": "Colete de kevlar*",
+   "armor": 2,
+   "minStr": "d6",
+   "weight": 2.5,
+   "cost": 200,
+   "location": "tronco",
+   "era": "Moderna"
+  },
+  {
+   "name": "Colete de kevlar c/ placas*",
+   "armor": 4,
+   "minStr": "d8",
+   "weight": 8.5,
+   "cost": 500,
+   "location": "tronco",
+   "era": "Moderna"
+  },
+  {
+   "name": "Capacete de kevlar*",
+   "armor": 4,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 80,
+   "location": "cabeça",
+   "era": "Moderna"
+  },
+  {
+   "name": "Traje antibombas",
+   "armor": 10,
+   "minStr": "d12",
+   "weight": 40,
+   "cost": 25000,
+   "location": "corpo inteiro",
+   "era": "Moderna"
+  },
+  {
+   "name": "Armadura corporal (futurista)*",
+   "armor": 4,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 200,
+   "location": "tronco, braços, pernas",
+   "era": "Futurista"
+  },
+  {
+   "name": "Traje de batalha de infantaria*",
+   "armor": 6,
+   "minStr": "d6",
+   "weight": 6,
+   "cost": 800,
+   "location": "tronco, braços, pernas",
+   "era": "Futurista"
+  },
+  {
+   "name": "Capacete de batalha*",
+   "armor": 6,
+   "minStr": "d6",
+   "weight": 1,
+   "cost": 100,
+   "location": "cabeça",
+   "era": "Futurista"
+  }
+ ],
+ "shields": [
+  {
+   "name": "Escudo pequeno",
+   "parry": 1,
+   "cover": 0,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 50,
+   "era": "Medieval"
+  },
+  {
+   "name": "Escudo médio",
+   "parry": 2,
+   "cover": -2,
+   "minStr": "d6",
+   "weight": 4,
+   "cost": 100,
+   "era": "Medieval"
+  },
+  {
+   "name": "Escudo grande",
+   "parry": 3,
+   "cover": -4,
+   "minStr": "d8",
+   "weight": 6,
+   "cost": 200,
+   "era": "Medieval"
+  },
+  {
+   "name": "Escudo antichoque",
+   "parry": 3,
+   "cover": -4,
+   "minStr": "d4",
+   "weight": 2.5,
+   "cost": 80,
+   "era": "Moderna"
+  },
+  {
+   "name": "Escudo balístico",
+   "parry": 3,
+   "cover": -4,
+   "minStr": "d6",
+   "weight": 4.5,
+   "cost": 250,
+   "era": "Moderna"
+  },
+  {
+   "name": "Escudo de polímero pequeno",
+   "parry": 1,
+   "cover": 0,
+   "minStr": "d4",
+   "weight": 1,
+   "cost": 200,
+   "era": "Futurista"
+  },
+  {
+   "name": "Escudo de polímero médio",
+   "parry": 2,
+   "cover": -2,
+   "minStr": "d4",
+   "weight": 2,
+   "cost": 300,
+   "era": "Futurista"
+  },
+  {
+   "name": "Escudo de polímero grande",
+   "parry": 3,
+   "cover": -4,
+   "minStr": "d6",
+   "weight": 3,
+   "cost": 400,
+   "era": "Futurista"
+  }
+ ],
+ "gear": [
+  {
+   "name": "Cavalo",
+   "cost": 300,
+   "weight": 0,
+   "notes": "",
+   "group": "Animais"
+  },
+  {
+   "name": "Cavalo de Guerra",
+   "cost": 750,
+   "weight": 0,
+   "notes": "",
+   "group": "Animais"
+  },
+  {
+   "name": "Sela",
+   "cost": 10,
+   "weight": 5,
+   "notes": "",
+   "group": "Animais"
+  },
+  {
+   "name": "Sela Elaborada",
+   "cost": 50,
+   "weight": 5,
+   "notes": "",
+   "group": "Animais"
+  },
+  {
+   "name": "Algemas",
+   "cost": 15,
+   "weight": 1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Aljava (20 flechas)",
+   "cost": 25,
+   "weight": 1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Apito",
+   "cost": 2,
+   "weight": 0,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Câmera descartável",
+   "cost": 10,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Câmera digital",
+   "cost": 300,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Cantil",
+   "cost": 5,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Cobertor",
+   "cost": 10,
+   "weight": 2,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Corda de cânhamo (20 m)",
+   "cost": 10,
+   "weight": 7.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Corda de nylon (20 m)",
+   "cost": 10,
+   "weight": 1.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Frasco de cerâmica",
+   "cost": 5,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Gancho de escalada",
+   "cost": 100,
+   "weight": 1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Gazuas",
+   "cost": 200,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Guarda-chuva",
+   "cost": 5,
+   "weight": 1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Isqueiro",
+   "cost": 2,
+   "weight": 0,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Kit de ferramentas",
+   "cost": 200,
+   "weight": 2.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Kit de primeiros socorros",
+   "cost": 10,
+   "weight": 0.5,
+   "notes": "Três usos",
+   "group": "Aventura"
+  },
+  {
+   "name": "Kit médico",
+   "cost": 100,
+   "weight": 2,
+   "notes": "Cinco usos, +1 em Curar",
+   "group": "Aventura"
+  },
+  {
+   "name": "Lamparina",
+   "cost": 25,
+   "weight": 1.5,
+   "notes": "4 horas, raio de 4 quadros",
+   "group": "Aventura"
+  },
+  {
+   "name": "Lanterna",
+   "cost": 20,
+   "weight": 1.5,
+   "notes": "Feixe de 10 quadros",
+   "group": "Aventura"
+  },
+  {
+   "name": "Martelo",
+   "cost": 10,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Mochila",
+   "cost": 50,
+   "weight": 1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Óculos",
+   "cost": 20,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Óleo (meio litro)",
+   "cost": 2,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Pá",
+   "cost": 5,
+   "weight": 2.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Pé de cabra",
+   "cost": 10,
+   "weight": 1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Pederneira e aço",
+   "cost": 3,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Pedra de amolar",
+   "cost": 5,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Sabão",
+   "cost": 1,
+   "weight": 0.1,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Saco de dormir",
+   "cost": 25,
+   "weight": 2,
+   "notes": "",
+   "group": "Aventura"
+  },
+  {
+   "name": "Tocha",
+   "cost": 5,
+   "weight": 0.5,
+   "notes": "1 hora, raio de 4 quadros",
+   "group": "Aventura"
+  },
+  {
+   "name": "Vela",
+   "cost": 1,
+   "weight": 0.5,
+   "notes": "1 hora, raio de 2 quadros",
+   "group": "Aventura"
+  },
+  {
+   "name": "Botas de inverno",
+   "cost": 100,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Vestuário"
+  },
+  {
+   "name": "Botas de caminhada",
+   "cost": 100,
+   "weight": 1,
+   "notes": "",
+   "group": "Vestuário"
+  },
+  {
+   "name": "Equipamento de inverno",
+   "cost": 200,
+   "weight": 1.5,
+   "notes": "",
+   "group": "Vestuário"
+  },
+  {
+   "name": "Vestuário camuflado",
+   "cost": 20,
+   "weight": 1.5,
+   "notes": "",
+   "group": "Vestuário"
+  },
+  {
+   "name": "Vestuário casual",
+   "cost": 20,
+   "weight": 1,
+   "notes": "",
+   "group": "Vestuário"
+  },
+  {
+   "name": "Vestuário formal",
+   "cost": 200,
+   "weight": 1.5,
+   "notes": "",
+   "group": "Vestuário"
+  },
+  {
+   "name": "Computador desktop",
+   "cost": 800,
+   "weight": 10,
+   "notes": "",
+   "group": "Eletrônicos"
+  },
+  {
+   "name": "Computador de mão",
+   "cost": 250,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Eletrônicos"
+  },
+  {
+   "name": "GPS",
+   "cost": 250,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Eletrônicos"
+  },
+  {
+   "name": "Laptop",
+   "cost": 1200,
+   "weight": 2.5,
+   "notes": "",
+   "group": "Eletrônicos"
+  },
+  {
+   "name": "Bipé/Tripé",
+   "cost": 100,
+   "weight": 1,
+   "notes": "Nega Recuo e For Mín.",
+   "group": "Acessórios"
+  },
+  {
+   "name": "Luneta de rifle",
+   "cost": 100,
+   "weight": 1,
+   "notes": "+2 ao Mirar",
+   "group": "Acessórios"
+  },
+  {
+   "name": "Mira laser",
+   "cost": 150,
+   "weight": 0.5,
+   "notes": "+1 em Atirar curta/média",
+   "group": "Acessórios"
+  },
+  {
+   "name": "Refeição fast food",
+   "cost": 8,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Comida"
+  },
+  {
+   "name": "Boa refeição",
+   "cost": 15,
+   "weight": 0,
+   "notes": "",
+   "group": "Comida"
+  },
+  {
+   "name": "Ração pronta (RPC)",
+   "cost": 10,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Comida"
+  },
+  {
+   "name": "Rações de viagem",
+   "cost": 10,
+   "weight": 2.5,
+   "notes": "5 refeições, dura uma semana",
+   "group": "Comida"
+  },
+  {
+   "name": "Arma atordoante",
+   "cost": 25,
+   "weight": 0.25,
+   "notes": "Atirar 1/2/4; Vigor -2 ou Atordoado",
+   "group": "Defesa"
+  },
+  {
+   "name": "Spray de pimenta",
+   "cost": 15,
+   "weight": 0.25,
+   "notes": "Até 2 quadros; Vigor -2 ou Atordoado",
+   "group": "Defesa"
+  },
+  {
+   "name": "Óculos de visão noturna",
+   "cost": 500,
+   "weight": 1.5,
+   "notes": "Sem penalidade em Penumbra/Escuridão",
+   "group": "Vigilância"
+  },
+  {
+   "name": "Microfone parabólico",
+   "cost": 750,
+   "weight": 2,
+   "notes": "Ouve sussurros a 200 m",
+   "group": "Vigilância"
+  },
+  {
+   "name": "Balas pequenas (50)",
+   "cost": 10,
+   "weight": 0.5,
+   "notes": ".22 a .32",
+   "group": "Munição"
+  },
+  {
+   "name": "Balas médias (50)",
+   "cost": 20,
+   "weight": 1,
+   "notes": "9mm a .45",
+   "group": "Munição"
+  },
+  {
+   "name": "Balas grandes (50)",
+   "cost": 50,
+   "weight": 7.5,
+   "notes": ".50 e maiores",
+   "group": "Munição"
+  },
+  {
+   "name": "Cartuchos de escopeta (25)",
+   "cost": 15,
+   "weight": 0.7,
+   "notes": "",
+   "group": "Munição"
+  },
+  {
+   "name": "Flechas/virotes (2)",
+   "cost": 1,
+   "weight": 0.2,
+   "notes": "",
+   "group": "Munição"
+  },
+  {
+   "name": "Pedras de funda (20)",
+   "cost": 2,
+   "weight": 0.5,
+   "notes": "",
+   "group": "Munição"
+  },
+  {
+   "name": "Pólvora e balas (10)",
+   "cost": 1,
+   "weight": 0.25,
+   "notes": "",
+   "group": "Munição"
+  }
+ ],
+ "load": [
+  {
+   "str": "d4",
+   "kg": 10
+  },
+  {
+   "str": "d6",
+   "kg": 20
+  },
+  {
+   "str": "d8",
+   "kg": 30
+  },
+  {
+   "str": "d10",
+   "kg": 40
+  },
+  {
+   "str": "d12",
+   "kg": 50
+  },
+  {
+   "str": "cada +1",
+   "kg": "+10"
+  }
+ ]
+}

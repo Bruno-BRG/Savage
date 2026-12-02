@@ -1,0 +1,295 @@
+[
+ {
+  "name": "Humano",
+  "summary": "Versáteis e adaptáveis.",
+  "attributes": {},
+  "skills": {},
+  "pace": 0,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 1,
+  "abilities": [
+   {
+    "name": "Adaptável",
+    "text": "Começa com uma Vantagem de Novato à sua escolha (cumprindo os Requisitos)."
+   }
+  ]
+ },
+ {
+  "name": "Anão",
+  "summary": "Povo baixo, robusto e orgulhoso das montanhas. Vivem mais de 200 anos.",
+  "attributes": {
+   "vig": 1
+  },
+  "skills": {},
+  "pace": -1,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Movimentação Reduzida",
+    "text": "Movimentação -1 e dado de corrida um tipo menor."
+   },
+   {
+    "name": "Resistente",
+    "text": "Começa com d6 em Vigor; máximo d12+1."
+   },
+   {
+    "name": "Visão no Escuro",
+    "text": "Ignora penalidades por Penumbra e Escuridão."
+   }
+  ]
+ },
+ {
+  "name": "Androide",
+  "summary": "Seres semiorgânicos de tecnologia avançada.",
+  "attributes": {},
+  "skills": {},
+  "pace": 0,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Construto",
+    "text": "+2 para se recuperar de Abalado; não respira; ignora um nível de Ferimento; imune a venenos e doenças; não se cura naturalmente (usa Consertar)."
+   },
+   {
+    "name": "Forasteiro (Maior)",
+    "text": "-2 em Persuadir com não androides; sem direitos legais na maioria dos lugares."
+   },
+   {
+    "name": "Pacifista (Maior)",
+    "text": "\"Circuitos Asimov\": não pode ferir seres sencientes (salvo modelos de combate)."
+   },
+   {
+    "name": "Voto (Maior)",
+    "text": "Programado para um propósito amplo."
+   }
+  ]
+ },
+ {
+  "name": "Aquariano",
+  "summary": "Povo aquático das profundezas do oceano.",
+  "attributes": {},
+  "skills": {},
+  "pace": 0,
+  "toughness": 1,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Aquático",
+    "text": "Não se afoga; Movimentação total ao nadar."
+   },
+   {
+    "name": "Dependência",
+    "text": "Deve ficar imerso 1 hora a cada 24 ou sofre Fadiga diária até Incapacitado."
+   },
+   {
+    "name": "Resistência",
+    "text": "+1 em Resistência (pele dura)."
+   },
+   {
+    "name": "Visão no Escuro",
+    "text": "Ignora penalidades por Penumbra e Escuridão."
+   }
+  ]
+ },
+ {
+  "name": "Aviano",
+  "summary": "Humanoides alados de ossos ocos.",
+  "attributes": {},
+  "skills": {
+   "Perceber": 1
+  },
+  "pace": -1,
+  "toughness": -1,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Frágil",
+    "text": "Resistência -1."
+   },
+   {
+    "name": "Movimentação Reduzida",
+    "text": "Movimentação -1 e dado de corrida um tipo menor."
+   },
+   {
+    "name": "Não Sabe Nadar",
+    "text": "-2 em Atletismo (natação); cada quadro na água custa 3."
+   },
+   {
+    "name": "Sentidos Aguçados",
+    "text": "Começa com d6 em Perceber; máximo d12+1."
+   },
+   {
+    "name": "Voo",
+    "text": "Voa com Movimentação 12. Usa Atletismo para manobras."
+   }
+  ]
+ },
+ {
+  "name": "Elfo",
+  "summary": "Seres altos e graciosos. Vivem mais de 300 anos.",
+  "attributes": {
+   "agi": 1
+  },
+  "skills": {},
+  "pace": 0,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Ágil",
+    "text": "Começa com d6 em Agilidade; máximo d12+1."
+   },
+   {
+    "name": "Desastrado",
+    "text": "Recebe a Complicação Desastrado."
+   },
+   {
+    "name": "Visão no Escuro",
+    "text": "Ignora penalidades por Penumbra e Escuridão."
+   }
+  ]
+ },
+ {
+  "name": "Meio-Elfo",
+  "summary": "Entre dois mundos, vivem cerca de 100 anos.",
+  "attributes": {},
+  "skills": {},
+  "pace": 0,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Forasteiro (Menor)",
+    "text": "-2 em Persuadir com todos menos meio-elfos."
+   },
+   {
+    "name": "Herança",
+    "text": "Uma Vantagem de Novato grátis OU d6 em Agilidade (máximo d12+1). Marque na ficha."
+   },
+   {
+    "name": "Visão no Escuro",
+    "text": "Ignora penalidades por Penumbra e Escuridão."
+   }
+  ]
+ },
+ {
+  "name": "Pequenino",
+  "summary": "Seres baixos, ágeis e otimistas.",
+  "attributes": {
+   "esp": 1
+  },
+  "skills": {},
+  "pace": -1,
+  "toughness": -1,
+  "size": -1,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Espirituoso",
+    "text": "Começa com d6 em Espírito; máximo d12+1."
+   },
+   {
+    "name": "Movimentação Reduzida",
+    "text": "Movimentação -1 e dado de corrida um tipo menor."
+   },
+   {
+    "name": "Sorte",
+    "text": "Um Bene adicional por sessão."
+   },
+   {
+    "name": "Tamanho -1",
+    "text": "Tamanho e Resistência -1."
+   }
+  ]
+ },
+ {
+  "name": "Rakashano",
+  "summary": "Felinos humanoides, belos e cruéis.",
+  "attributes": {
+   "agi": 1
+  },
+  "skills": {},
+  "pace": 0,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Ágil",
+    "text": "Começa com d6 em Agilidade; máximo d12+1."
+   },
+   {
+    "name": "Inimigo Racial",
+    "text": "Escolha uma raça comum: -2 em Persuadir entre as duas culturas."
+   },
+   {
+    "name": "Mordida/Garras",
+    "text": "Armas Naturais: For+d4."
+   },
+   {
+    "name": "Não Sabe Nadar",
+    "text": "-2 em Atletismo (natação); cada quadro na água custa 3."
+   },
+   {
+    "name": "Sanguinário",
+    "text": "Raramente fazem prisioneiros."
+   },
+   {
+    "name": "Visão no Escuro",
+    "text": "Ignora penalidades por Penumbra e Escuridão."
+   }
+  ]
+ },
+ {
+  "name": "Sáurio",
+  "summary": "Homens-lagarto de selvas e desertos.",
+  "attributes": {},
+  "skills": {},
+  "pace": 0,
+  "toughness": 2,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": [
+   {
+    "name": "Armadura +2",
+    "text": "Pele escamosa (conta como armadura de couro)."
+   },
+   {
+    "name": "Forasteiro (Menor)",
+    "text": "-2 em Persuadir com todos menos sáurios."
+   },
+   {
+    "name": "Fraqueza Ambiental",
+    "text": "-4 para resistir ao frio; +4 de dano de ataques de frio."
+   },
+   {
+    "name": "Mordida",
+    "text": "Arma Natural: For+d4."
+   },
+   {
+    "name": "Sentidos Aguçados",
+    "text": "Recebe a Vantagem Prontidão."
+   }
+  ]
+ },
+ {
+  "name": "Outra / Personalizada",
+  "summary": "Use as regras de Criando Raças (pág. 19). Ajuste à mão.",
+  "attributes": {},
+  "skills": {},
+  "pace": 0,
+  "toughness": 0,
+  "size": 0,
+  "freeEdges": 0,
+  "abilities": []
+ }
+]

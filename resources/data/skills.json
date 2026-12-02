@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Atirar",
+  "attr": "agi",
+  "summary": "Precisão com qualquer arma de combate a distância.",
+  "core": false
+ },
+ {
+  "name": "Atletismo",
+  "attr": "agi",
+  "summary": "Escalar, saltar, equilíbrio, luta livre, esquiar, nadar, arremessar ou pegar.",
+  "core": true
+ },
+ {
+  "name": "Cavalgar",
+  "attr": "agi",
+  "summary": "Montar, controlar e cavalgar uma fera domada.",
+  "core": false
+ },
+ {
+  "name": "Ciência",
+  "attr": "ast",
+  "summary": "Biologia, química, geologia, engenharia etc.",
+  "core": false
+ },
+ {
+  "name": "Ciência Estranha",
+  "attr": "ast",
+  "summary": "Perícia arcana do Antecedente Arcano (Ciência Estranha).",
+  "core": false
+ },
+ {
+  "name": "Conhecimento Acadêmico",
+  "attr": "ast",
+  "summary": "Artes, ciências sociais, literatura, história etc.",
+  "core": false
+ },
+ {
+  "name": "Conhecimento Batalha",
+  "attr": "ast",
+  "summary": "Estratégia, táticas e operações militares. Chave em Batalhas em Massa.",
+  "core": false
+ },
+ {
+  "name": "Conhecimento Geral",
+  "attr": "ast",
+  "summary": "Conhecimento geral sobre o mundo do personagem.",
+  "core": true
+ },
+ {
+  "name": "Conjurar",
+  "attr": "ast",
+  "summary": "Perícia arcana do Antecedente Arcano (Magia).",
+  "core": false
+ },
+ {
+  "name": "Consertar",
+  "attr": "ast",
+  "summary": "Consertar dispositivos eletrônicos e mecânicos.",
+  "core": false
+ },
+ {
+  "name": "Curar",
+  "attr": "ast",
+  "summary": "Tratar Ferimentos e doenças; decifrar evidências forenses.",
+  "core": false
+ },
+ {
+  "name": "Dirigir",
+  "attr": "agi",
+  "summary": "Controlar e operar veículos terrestres.",
+  "core": false
+ },
+ {
+  "name": "Eletrônica",
+  "attr": "ast",
+  "summary": "Uso de dispositivos e sistemas eletrônicos.",
+  "core": false
+ },
+ {
+  "name": "Fé",
+  "attr": "esp",
+  "summary": "Perícia arcana do Antecedente Arcano (Milagres).",
+  "core": false
+ },
+ {
+  "name": "Foco",
+  "attr": "esp",
+  "summary": "Perícia arcana do Antecedente Arcano (Dom).",
+  "core": false
+ },
+ {
+  "name": "Furtividade",
+  "attr": "agi",
+  "summary": "Esgueirar-se e esconder-se.",
+  "core": true
+ },
+ {
+  "name": "Hackear",
+  "attr": "ast",
+  "summary": "Programação e invasão de sistemas de computador.",
+  "core": false
+ },
+ {
+  "name": "Idiomas",
+  "attr": "ast",
+  "summary": "Fluência em um idioma em particular (crie uma linha por idioma).",
+  "core": false
+ },
+ {
+  "name": "Intimidar",
+  "attr": "esp",
+  "summary": "Intimidar os outros a fazer o que você deseja.",
+  "core": false
+ },
+ {
+  "name": "Jogar",
+  "attr": "ast",
+  "summary": "Jogos de azar.",
+  "core": false
+ },
+ {
+  "name": "Ladinagem",
+  "attr": "agi",
+  "summary": "Prestidigitação, bater carteiras, arrombar e truques sujos.",
+  "core": false
+ },
+ {
+  "name": "Lutar",
+  "attr": "agi",
+  "summary": "Combate armado e desarmado.",
+  "core": false
+ },
+ {
+  "name": "Navegar",
+  "attr": "agi",
+  "summary": "Navegar ou pilotar barcos e embarcações.",
+  "core": false
+ },
+ {
+  "name": "Ocultismo",
+  "attr": "ast",
+  "summary": "Eventos, criaturas, história e métodos sobrenaturais.",
+  "core": false
+ },
+ {
+  "name": "Perceber",
+  "attr": "ast",
+  "summary": "Prontidão e percepção geral.",
+  "core": true
+ },
+ {
+  "name": "Performance",
+  "attr": "esp",
+  "summary": "Cantar, dançar, atuar e outras expressões públicas.",
+  "core": false
+ },
+ {
+  "name": "Persuadir",
+  "attr": "esp",
+  "summary": "Convencer os outros a fazer o que você deseja.",
+  "core": true
+ },
+ {
+  "name": "Pesquisar",
+  "attr": "ast",
+  "summary": "Encontrar informação escrita em várias fontes.",
+  "core": false
+ },
+ {
+  "name": "Pilotar",
+  "attr": "agi",
+  "summary": "Aeronaves, helicópteros, espaçonaves e veículos em três dimensões.",
+  "core": false
+ },
+ {
+  "name": "Provocar",
+  "attr": "ast",
+  "summary": "Insultar ou menosprezar outro. Quase sempre um Desafio.",
+  "core": false
+ },
+ {
+  "name": "Psiônicos",
+  "attr": "ast",
+  "summary": "Perícia arcana do Antecedente Arcano (Psiônicos).",
+  "core": false
+ },
+ {
+  "name": "Sobrevivência",
+  "attr": "ast",
+  "summary": "Achar comida, água ou abrigo; rastrear.",
+  "core": false
+ }
+]

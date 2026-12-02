@@ -1,0 +1,27 @@
+[
+ {
+  "key": "agi",
+  "name": "Agilidade",
+  "summary": "Flexibilidade, destreza e coordenação física."
+ },
+ {
+  "key": "ast",
+  "name": "Astúcia",
+  "summary": "Intelecto, percepção e capacidade de usar informação complexa."
+ },
+ {
+  "key": "esp",
+  "name": "Espírito",
+  "summary": "Força interior e de vontade."
+ },
+ {
+  "key": "for",
+  "name": "Força",
+  "summary": "Força muscular bruta."
+ },
+ {
+  "key": "vig",
+  "name": "Vigor",
+  "summary": "Resistência, vitalidade e constituição."
+ }
+]
