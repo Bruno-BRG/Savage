@@ -1,18 +1,6 @@
 /* ==========================================================================
-   SAVAGE SOLO — Estilo exato do Oathbound (Stargazer-style flat UI)
-   Paleta flat escura por tema (frost, gold, ember, verdant, arcane, moss),
-   raio único de 4px, botões chapados sem gradiente/neon, cabeçalhos condensados.
+   SAVAGE SOLO — Estilo flat do Oathbound + tipografia Inter / JetBrains Mono
    ========================================================================== */
-@font-face { font-family: 'Archivo Black'; src: url(../fonts/archivo-black-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Barlow Condensed'; src: url(../fonts/barlow-condensed-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Barlow Condensed'; src: url(../fonts/barlow-condensed-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'Crimson Text'; src: url(../fonts/crimson-text-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Crimson Text'; src: url(../fonts/crimson-text-latin-400-italic.woff2) format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Crimson Text'; src: url(../fonts/crimson-text-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Crimson Text'; src: url(../fonts/crimson-text-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'Lato'; src: url(../fonts/lato-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Lato'; src: url(../fonts/lato-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'Lato'; src: url(../fonts/lato-latin-900-normal.woff2) format('woff2'); font-weight: 900; font-display: swap; }
 
 :root {
   /* Default: Oathbound Frost */
@@ -23,10 +11,11 @@
   --text: #eef1f6; --muted: #aab2c2; --dim: #7d869a;
   --goldbg: rgba(var(--goldrgb), .16); --goldln: rgba(var(--goldrgb), .48);
   --good: #9fd08c; --weak: #e8c96d; --bad: #ea7360;
-  --head: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
-  --display: 'Archivo Black', 'Arial Black', Impact, sans-serif;
-  --ui: 'Lato', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --serif: 'Crimson Text', Georgia, 'Times New Roman', serif;
+  --ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --head: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --r: 4px; --r-sm: 4px; --ease: cubic-bezier(.2, .8, .2, 1);
   --drawer-w: 420px; --top-h: 56px; --tabs-h: 46px;
 }
@@ -55,13 +44,13 @@
 * { box-sizing: border-box; }
 [x-cloak] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
-body { margin: 0; min-height: 100vh; background: var(--page); color: var(--text); font-family: var(--ui); font-size: 15px; line-height: 1.45; overflow-x: hidden; }
-h1, h2, h3, h4, h5 { margin: 0; font-weight: 700; }
-h1 { font-family: var(--display); letter-spacing: .12em; text-transform: uppercase; font-size: 1.6rem; }
-h2 { font-family: var(--head); text-transform: uppercase; letter-spacing: .08em; font-size: 1.35rem; }
-h3 { font-family: var(--head); text-transform: uppercase; letter-spacing: .06em; font-size: 1.08rem; color: #fff; }
-h4 { font-family: var(--head); text-transform: uppercase; letter-spacing: .08em; font-size: .95rem; margin: 14px 0 6px; color: var(--text); }
-h5 { font-size: .74rem; color: var(--muted); margin: 10px 0 4px; text-transform: uppercase; letter-spacing: .08em; }
+body { margin: 0; min-height: 100vh; background: var(--page); color: var(--text); font-family: var(--ui); font-size: 14.5px; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+h1, h2, h3, h4, h5 { margin: 0; font-weight: 600; }
+h1 { font-family: var(--display); letter-spacing: -.02em; font-size: 1.5rem; font-weight: 700; }
+h2 { font-family: var(--head); letter-spacing: -.01em; font-size: 1.2rem; font-weight: 700; }
+h3 { font-family: var(--head); letter-spacing: .02em; text-transform: uppercase; font-size: .92rem; font-weight: 700; color: #fff; }
+h4 { font-family: var(--head); letter-spacing: .03em; text-transform: uppercase; font-size: .78rem; font-weight: 700; margin: 14px 0 6px; color: var(--muted); }
+h5 { font-size: .72rem; color: var(--muted); margin: 10px 0 4px; text-transform: uppercase; letter-spacing: .06em; }
 p { margin: 0 0 .65em; }
 a { color: var(--gold2); }
 .muted { color: var(--muted); } .dim { color: var(--dim); } .warn { color: var(--bad); } .ok { color: var(--good); } .small, small { font-size: .82rem; }
@@ -81,9 +70,9 @@ ul, ol { padding-left: 1.2em; margin: 0 0 .7em; } li { margin-bottom: .25em; }
 .topbar { position: sticky; top: 0; z-index: 60; height: var(--top-h); display: flex; align-items: center; gap: 12px; padding: 0 14px;
   background: var(--chrome); border-bottom: 1px solid rgba(0,0,0,.28); }
 .ttl { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; }
-.brand { font-family: var(--display); font-size: 1.02rem; letter-spacing: .32em; color: #fff; text-decoration: none; white-space: nowrap; }
-.topbar .bar { width: 2px; height: 22px; background: rgba(255,255,255,.35); flex: none; }
-.sub { font-family: var(--head); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: #cfd6e3; font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand { font-family: var(--display); font-weight: 700; font-size: .96rem; letter-spacing: .06em; color: #fff; text-decoration: none; white-space: nowrap; }
+.topbar .bar { width: 1px; height: 18px; background: rgba(255,255,255,.28); flex: none; }
+.sub { font-family: var(--ui); font-weight: 500; letter-spacing: .01em; color: #cfd6e3; font-size: .88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .save-badge { font-size: .78rem; color: var(--dim); white-space: nowrap; } .save-badge.warn { color: var(--bad); }
 .ib { background: transparent; border: 0; color: #e7ebf3; width: 36px; height: 36px; border-radius: 4px; display: inline-grid; place-items: center; padding: 0; transition: background-color .12s, color .12s; text-decoration: none; }
 .ib:hover { background: rgba(255,255,255,.1); color: #fff; } .ib .ico { width: 20px; height: 20px; }
@@ -153,9 +142,9 @@ body.drawer-open .drawer { width: var(--drawer-w); }
 .csteps { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; grid-template-columns: 1fr; }
 @media (min-width: 760px) { .csteps { grid-template-columns: 1fr 1fr; } }
 .cstep { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; background: var(--field); padding: 10px 12px; border-radius: 4px; border-left: 3px solid var(--accent); margin: 0; }
-.cstep .cn { display: grid; place-items: center; width: 34px; height: 34px; background: var(--accent); color: #10161f; font-family: var(--head); font-weight: 700; font-size: 1.25rem; border-radius: 4px; }
-.cstep strong { font-family: var(--head); font-size: 1.18rem; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: #fff; }
-.cstep .cb p { margin: 2px 0 0; line-height: 1.38; font-size: .88rem; color: var(--muted); }
+.cstep .cn { display: grid; place-items: center; width: 32px; height: 32px; background: var(--accent); color: #10161f; font-family: var(--mono); font-weight: 600; font-size: .95rem; border-radius: 4px; }
+.cstep strong { font-family: var(--ui); font-size: .92rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: #fff; }
+.cstep .cb p { margin: 2px 0 0; line-height: 1.42; font-size: .85rem; color: var(--muted); }
 
 /* ---------- cartões (Oathbound flat slabs) ---------- */
 .card { background: var(--slab); border: 1px solid var(--line); border-radius: 4px; padding: 16px; min-width: 0; }
@@ -170,11 +159,11 @@ body.drawer-open .drawer { width: var(--drawer-w); }
 .hero-title { display: flex; align-items: end; gap: 16px; margin: 8px 0 18px; flex-wrap: wrap; }
 
 /* ---------- formulários e botões chapados (Oathbound Flat UI Parity) ---------- */
-input[type=text], input[type=search], input[type=number], select, textarea { width: 100%; background: var(--field); border: 1px solid rgba(255,255,255,.12); border-radius: 4px; padding: 8px 10px; color: var(--text); font-family: var(--serif); font-size: 1.05rem; }
-input[type=search], select { font-family: var(--ui); font-size: .95rem; }
+input[type=text], input[type=search], input[type=number], select, textarea { width: 100%; background: var(--field); border: 1px solid rgba(255,255,255,.12); border-radius: 4px; padding: 8px 10px; color: var(--text); font-family: var(--ui); font-size: .92rem; }
+input[type=search], select { font-family: var(--ui); font-size: .92rem; }
 select { appearance: none; background-color: var(--field); background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 17px) 52%, calc(100% - 12px) 52%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 32px; }
 select option { background-color: var(--page); color: var(--text); }
-input::placeholder, textarea::placeholder { color: var(--dim); font-style: italic; }
+input::placeholder, textarea::placeholder { color: var(--dim); }
 input:hover:not(:focus), select:hover, textarea:hover { background-color: var(--field-hi); }
 input:focus, select:focus, textarea:focus { border-color: var(--accent); outline: none; background-color: var(--field-hi); }
 textarea { resize: vertical; min-height: 80px; line-height: 1.45; }
