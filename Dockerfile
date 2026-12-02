@@ -15,4 +15,5 @@ ENV APP_ENV=production APP_DEBUG=false SERVER_NAME=:80 \
     SESSION_DRIVER=file CACHE_STORE=file LOG_CHANNEL=stderr
 
 EXPOSE 80
+HEALTHCHECK --interval=15s --timeout=5s --start-period=15s --retries=3 CMD curl -fsS http://127.0.0.1:80/up || exit 1
 CMD ["docker/start.sh"]
