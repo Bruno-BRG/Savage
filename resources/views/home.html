@@ -1,0 +1,106 @@
+{% extends "layouts.app" %}
+{% from "components.icons" import icon %}
+
+{% block title %}Início{% endblock %}
+{% block subtitle_wrap %}<span class="bar"></span><span class="sub">Savage Worlds + Mythic</span>{% endblock %}
+
+{% block body %}
+<main class="page">
+    {% if session("status") %}<div class="flash-msg">{{ session("status") }}</div>{% endif %}
+    {% if session("error") %}<div class="errors">{{ session("error") }}</div>{% endif %}
+
+    <div class="system-card">
+        <div class="system-card-h">
+            <div class="system-sigil">{{ icon("dice") }}</div>
+            <div class="system-card-t">
+                <span class="system-kicker">Savage Worlds (SWADE) · Mythic GME 2e · Laravel Rust</span>
+                <h3>Mesa Solo <b>Savage Worlds</b></h3>
+            </div>
+            <a class="btn sm ghost" href="/guia">{{ icon("book") }} Guia</a>
+        </div>
+        <p class="system-card-d">Crie o herói com contagem automática de pontos, abra uma campanha, consulte as tabelas do Mythic 2e e Savage Worlds com seus dados físicos ou role direto pelo app.</p>
+        <div class="system-card-tags">
+            <span>{{ campaigns|length }} {{ "campanha" if campaigns|length == 1 else "campanhas" }}</span>
+            <span>{{ characters|length }} {{ "herói" if characters|length == 1 else "heróis" }}</span>
+            <span>Baralho de Ação</span>
+            <span>Oráculo Mythic 2e</span>
+            <span>Export JSON &amp; MD</span>
+        </div>
+    </div>
+
+    <div class="g2">
+        <section class="card">
+            <div class="card-h"><h3>Campanhas</h3><span class="pill">{{ campaigns|length }}</span></div>
+            <div class="stack">
+                {% for c in campaigns %}
+                    <a class="tile" href="/campanhas/{{ c.id }}">
+                        <span class="tn">{{ c.name }}</span>
+                        <span class="small muted">{{ c.setting or "Sem cenário" }} · Cena {{ c.scene }} · Caos {{ c.chaos_factor }}</span>
+                        <span class="small dim">{{ c.characters_count }} herói(s) · {{ c.journal_count }} entradas</span>
+                    </a>
+                {% else %}
+                    <p class="empty">Nenhuma campanha ainda.</p>
+                {% endfor %}
+            </div>
+            <h4>Nova campanha</h4>
+            <form method="post" action="/campanhas" class="stack">
+                {{ csrf_field() }}
+                <input type="text" name="name" placeholder="Nome da campanha" required maxlength="120">
+                <input type="text" name="setting" placeholder="Cenário ou gênero (fantasia, pulp, faroeste...)" maxlength="120">
+                {% if free_characters|length %}
+                    <select name="character_id">
+                        <option value="">Herói: escolher depois</option>
+                        {% for ch in free_characters %}
+                            <option value="{{ ch.id }}">{{ ch.name }}</option>
+                        {% endfor %}
+                    </select>
+                {% endif %}
+                <button class="btn primary">{{ icon("plus") }} Criar campanha</button>
+            </form>
+            <form method="post" action="/campanhas/importar" enctype="multipart/form-data" class="row wrap" style="margin-top: 10px">
+                {{ csrf_field() }}
+                <input type="file" name="file" accept=".json,application/json" class="grow small" required>
+                <button class="btn sm ghost">{{ icon("upload") }} Importar</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-h"><h3>Personagens</h3><span class="pill">{{ characters|length }}</span></div>
+            <div class="stack">
+                {% for ch in characters %}
+                    <a class="tile" href="/personagens/{{ ch.id }}">
+                        <span class="tn">{{ ch.name }}</span>
+                        <span class="small muted">{{ ch.race }}{% if ch.concept %} · {{ ch.concept }}{% endif %}</span>
+                        <span class="small dim">{% if ch.campaign_name %}Em: {{ ch.campaign_name }}{% else %}Sem campanha{% endif %} · {{ ch.advances_count }} Progressos</span>
+                    </a>
+                {% else %}
+                    <p class="empty">Nenhum personagem ainda.</p>
+                {% endfor %}
+            </div>
+            <h4>Novo personagem</h4>
+            <form method="post" action="/personagens" class="row">
+                {{ csrf_field() }}
+                <input type="text" name="name" placeholder="Nome do herói" maxlength="120" class="grow">
+                <button class="btn primary">{{ icon("plus") }} Criar</button>
+            </form>
+            <form method="post" action="/personagens/importar" enctype="multipart/form-data" class="row wrap" style="margin-top: 10px">
+                {{ csrf_field() }}
+                <input type="file" name="file" accept=".json,application/json" class="grow small" required>
+                <button class="btn sm ghost">{{ icon("upload") }} Importar ficha</button>
+            </form>
+        </section>
+    </div>
+
+    <section class="card">
+        <div class="card-h"><h3>Como jogar solo</h3><a class="btn sm ghost" href="/guia#mythic">{{ icon("book") }} Guia do oráculo</a></div>
+        <ol class="csteps">
+            <li class="cstep"><span class="cn">1</span><div class="cb"><strong>Crie o herói</strong><p>A ficha conta os pontos: 5 em atributos, 12 em perícias, até 4 pontos de Complicações.</p></div></li>
+            <li class="cstep"><span class="cn">2</span><div class="cb"><strong>Abra uma campanha</strong><p>Escreva a primeira cena esperada. O Fator de Caos começa em 5.</p></div></li>
+            <li class="cstep"><span class="cn">3</span><div class="cb"><strong>Pergunte ao Destino</strong><p>Consulte a Tabela do Destino com seus dados físicos ou role pelo app. Dados iguais até o Caos trazem Evento Aleatório.</p></div></li>
+            <li class="cstep"><span class="cn">4</span><div class="cb"><strong>Tabelas de Sentido e Palavras</strong><p>Ações, Descrições e 13 tabelas de elementos numeradas (01–100) na barra lateral direita.</p></div></li>
+            <li class="cstep"><span class="cn">5</span><div class="cb"><strong>Jogue Savage Worlds</strong><p>Use dados físicos ou clique na ficha para rolar com Dado Selvagem; o combate usa o Baralho de Ação.</p></div></li>
+            <li class="cstep"><span class="cn">6</span><div class="cb"><strong>Feche e avance a cena</strong><p>No controle (Caos −1) ou fora de controle (Caos +1). Avance a cena manualmente (+1) ou teste d10.</p></div></li>
+        </ol>
+    </section>
+</main>
+{% endblock %}

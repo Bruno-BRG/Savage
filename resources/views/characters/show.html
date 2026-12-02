@@ -1,0 +1,30 @@
+{% extends "layouts.app" %}
+{% from "components.icons" import icon %}
+
+{% block title %}{{ character.name }}{% endblock %}
+{% block subtitle_wrap %}<span class="bar"></span><span class="sub">Ficha</span>{% endblock %}
+
+{% block menu %}
+    <div class="msec">Este personagem</div>
+    {% if character.campaign_id %}
+        <a class="mbtn" href="/campanhas/{{ character.campaign_id }}?tab=hero-{{ character.id }}">{{ icon("eye") }} Voltar para a campanha</a>
+    {% endif %}
+    <a class="mbtn" href="/personagens/{{ character.id }}/exportar">{{ icon("download") }} Exportar ficha (JSON)</a>
+    <button class="mbtn" onclick="window.print()">{{ icon("print") }} Imprimir</button>
+    <form method="post" action="/personagens/{{ character.id }}/duplicar">{{ csrf_field() }}<button class="mbtn">{{ icon("copy") }} Duplicar</button></form>
+    <form method="post" action="/personagens/{{ character.id }}" onsubmit="return confirm('Apagar este personagem? Não dá para desfazer.')">
+        {{ csrf_field() }}
+        <input type="hidden" name="_method" value="DELETE">
+        <button class="mbtn">{{ icon("trash") }} Apagar personagem</button>
+    </form>
+{% endblock %}
+
+{% block body %}
+<main class="page">
+    {% set sheet_char = character %}
+    {% set sheet_trait = "/campanhas/" ~ character.campaign_id ~ "/mesa/caracteristica" if character.campaign_id else "/rolar/caracteristica" %}
+    {% set sheet_damage = "/campanhas/" ~ character.campaign_id ~ "/mesa/dano" if character.campaign_id else "/rolar/dano" %}
+    {% set sheet_standalone = true %}
+    {% include "partials.sheet" %}
+</main>
+{% endblock %}

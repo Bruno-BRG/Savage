@@ -1,19 +1,34 @@
-# Savage Solo: Laravel + SQLite servido pelo FrankenPHP (um só container).
-# O banco fica em /app/storage/database.sqlite: monte um volume em /app/storage para não perder dados.
-FROM dunglas/frankenphp:1-php8.3
+# Savage Solo: Laravel Rust + SQLite (um único binário nativo)
+FROM rust:1-bookworm AS builder
 
-RUN install-php-extensions pdo_sqlite intl zip opcache
-COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+WORKDIR /build
+COPY Cargo.toml Cargo.lock* build.rs ./
+COPY database ./database
+COPY src ./src
+COPY resources ./resources
+
+RUN cargo build --release
+
+FROM debian:bookworm-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl \
+ && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY . .
-RUN composer install --no-dev --optimize-autoloader --no-interaction \
- && chmod +x docker/start.sh
+COPY --from=builder /build/target/release/savage-solo /app/savage-solo
+COPY public ./public
+COPY resources ./resources
+RUN mkdir -p /app/storage/logs /app/storage/app
 
-ENV APP_ENV=production APP_DEBUG=false SERVER_NAME=:80 \
-    DB_CONNECTION=sqlite DB_DATABASE=/app/storage/database.sqlite \
-    SESSION_DRIVER=file CACHE_STORE=file LOG_CHANNEL=stderr
+ENV APP_ENV=production \
+    APP_DEBUG=false \
+    SERVER_HOST=0.0.0.0 \
+    SERVER_PORT=80 \
+    DB_CONNECTION=sqlite \
+    DATABASE_URL=sqlite:///app/storage/savage.sqlite?mode=rwc \
+    SESSION_DRIVER=cookie \
+    CACHE_STORE=memory
 
 EXPOSE 80
-HEALTHCHECK --interval=15s --timeout=5s --start-period=15s --retries=3 CMD curl -fsS http://127.0.0.1:80/up || exit 1
-CMD ["docker/start.sh"]
+HEALTHCHECK --interval=15s --timeout=5s --start-period=10s --retries=3 CMD curl -fsS http://127.0.0.1:80/up || exit 1
+CMD ["sh", "-c", "mkdir -p /app/storage/logs /app/storage/app && ./savage-solo migrate --force && exec ./savage-solo"]

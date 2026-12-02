@@ -1,0 +1,231 @@
+{% extends "layouts.app" %}
+{% from "components.icons" import icon %}
+
+{% block title %}Guia{% endblock %}
+{% block subtitle_wrap %}<span class="bar"></span><span class="sub">Guia</span>{% endblock %}
+
+{% block body %}
+<main class="page" x-data="guide">
+    <div class="guide-nav">
+        <input type="search" x-model="q" placeholder="Buscar em todo o guia..." style="max-width: 300px">
+        {% for id, t in [
+            ("mythic", "Oráculo"), ("criacao", "Criação"), ("racas", "Raças"),
+            ("pericias", "Perícias"), ("complicacoes", "Complicações"), ("vantagens", "Vantagens"),
+            ("poderes", "Poderes"), ("equipamento", "Equipamento"), ("tabelas", "Tabelas"),
+            ("regras", "Regras"), ("bestiario", "Bestiário")
+        ] %}
+            <a class="chip" href="#{{ id }}">{{ t }}</a>
+        {% endfor %}
+    </div>
+
+    <section class="card mb gsec" id="mythic" x-show="match('oráculo mythic destino caos evento cena sentido')">
+        <div class="card-h"><h3>Oráculo (Mythic GME 2e)</h3></div>
+        <div class="g2">
+            <div>
+                <h4>O ciclo de jogo</h4>
+                <ol class="small">
+                    <li><b>Cena esperada.</b> Role d10: maior que o Caos, cena esperada. Igual ou menor e ímpar: <b>cena alterada</b> (Tabela de Ajuste). Par: <b>cena interrompida</b> (Evento Aleatório).</li>
+                    <li><b>Jogue.</b> Faça perguntas de sim ou não na Tabela do Destino (d100) ou Teste do Destino (2d10).</li>
+                    <li><b>Interprete.</b> Use as Tabelas de Sentido e Elementos para detalhes abertos.</li>
+                    <li><b>Evento Aleatório.</b> Dados iguais (11, 22, 33…) com dígito ≤ Caos.</li>
+                    <li><b>Fim de cena.</b> Herói no controle: Caos −1. Fora de controle: Caos +1 (limites 1 e 9).</li>
+                </ol>
+                <h4>Teste do Destino (2d10)</h4>
+                <p class="small">Some 2d10 + chance + caos. 18+ Sim excepcional · 11–17 Sim · 5–10 Não · 4− Não excepcional.</p>
+                <table class="tbl small">
+                    <tr><th>Chance</th><th>Mod</th><th>Caos</th><th>Mod</th></tr>
+                    {% for o in mythic_data.odds %}
+                        <tr>
+                            <td>{{ o.name }}</td>
+                            <td>{{ mythic_data.fate_check.odds[o.key] }}</td>
+                            <td>{{ loop.index }}</td>
+                            <td>{{ mythic_data.fate_check.chaos[loop.index|string] }}</td>
+                        </tr>
+                    {% endfor %}
+                </table>
+            </div>
+            <div>
+                <h4>Foco do Evento (d100)</h4>
+                <table class="tbl small">
+                    {% for f in mythic_data.event_focus %}
+                        <tr><td style="white-space: nowrap">{{ f.min }}–{{ f.max }}</td><td><b>{{ f.name }}</b> <span class="muted">{{ f.hint }}</span></td></tr>
+                    {% endfor %}
+                </table>
+                <h4>Ajuste de Cena (d10)</h4>
+                <table class="tbl small">
+                    {% for a in mythic_data.scene_adjust %}
+                        <tr><td>{{ a.min }}{% if a.max > a.min %}–{{ a.max }}{% endif %}</td><td>{{ a.text }}</td></tr>
+                    {% endfor %}
+                </table>
+            </div>
+        </div>
+        <h4>Tabela do Destino (d100: chance de Sim)</h4>
+        <div class="scroll-x">
+            <table class="tbl fchart">
+                <tr><th>Chance \ Caos</th>{% for i in range(1, 10) %}<th>{{ i }}</th>{% endfor %}</tr>
+                {% for row in fate_chart %}
+                    <tr><td>{{ row.name }}</td>{% for v in row.values %}<td class="{{ 'hl' if loop.index == 5 else '' }}">{{ v }}</td>{% endfor %}</tr>
+                {% endfor %}
+            </table>
+        </div>
+        <h4>Tabelas de Sentido e Elementos</h4>
+        <div class="g2">
+            {% for key, t in mythic_data.meaning|items %}
+                {% for p in t.parts %}
+                    <details><summary><b>{{ t.name }} — {{ p.name }}</b> <span class="dim small">({{ p.words|length }})</span></summary><p class="small muted">{{ p.words|join(", ") }}</p></details>
+                {% endfor %}
+            {% endfor %}
+            {% for name, words in mythic_data.elements|items %}
+                <details><summary><b>{{ name }}</b> <span class="dim small">({{ words|length }})</span></summary><p class="small muted">{{ words|join(", ") }}</p></details>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card mb gsec" id="criacao" x-show="match('criação personagem pontos atributos perícias complicações vantagens equipamento')">
+        <div class="card-h"><h3>Criação de personagem</h3></div>
+        <ol class="small">
+            <li><b>Conceito</b> e <b>Raça</b> (aplique as habilidades raciais).</li>
+            <li><b>Complicações:</b> até 4 pontos (Maior = 2, Menor = 1). 2 pts: +1 atributo ou Vantagem. 1 pt: +1 perícia ou dobrar dinheiro.</li>
+            <li><b>Atributos:</b> começam em d4; 5 pontos.</li>
+            <li><b>Perícias:</b> Atletismo, Conhecimento Geral, Furtividade, Perceber e Persuadir começam em d4 grátis. 12 pontos.</li>
+            <li><b>Derivadas:</b> Movimentação 6; Aparar = 2 + metade de Lutar; Resistência = 2 + metade do Vigor + Armadura.</li>
+            <li><b>Equipamento:</b> $500 iniciais.</li>
+        </ol>
+    </section>
+
+    <section class="card mb gsec" id="racas">
+        <div class="card-h"><h3>Raças</h3></div>
+        <div class="g2">
+            {% for r in game.races %}
+                <div class="item" x-show="match({{ (r.name ~ ' ' ~ r.summary)|js }})">
+                    <div class="iname">{{ r.name }}</div>
+                    <div class="isum">{{ r.summary }}</div>
+                    <ul class="small" style="margin: 4px 0 0">{% for a in r.abilities %}<li><b>{{ a.name }}:</b> {{ a.text }}</li>{% endfor %}</ul>
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card mb gsec" id="pericias">
+        <div class="card-h"><h3>Atributos e perícias</h3></div>
+        <table class="tbl">
+            {% for a in game.attributes %}
+                <tr x-show="match({{ (a.name ~ ' ' ~ a.summary)|js }})"><td><b>{{ a.name }}</b></td><td class="muted">atributo</td><td>{{ a.summary }}</td></tr>
+            {% endfor %}
+            {% for s in game.skills %}
+                <tr x-show="match({{ (s.name ~ ' ' ~ s.summary)|js }})"><td><b>{{ s.name }}</b>{% if s.core %} ★{% endif %}</td><td class="muted">{{ s.attr }}</td><td>{{ s.summary }}</td></tr>
+            {% endfor %}
+        </table>
+    </section>
+
+    <section class="card mb gsec" id="complicacoes">
+        <div class="card-h"><h3>Complicações</h3><span class="pill">{{ game.hindrances|length }}</span></div>
+        <table class="tbl">
+            {% for h in game.hindrances %}
+                <tr x-show="match({{ (h.name ~ ' ' ~ h.summary)|js }})"><td style="white-space: nowrap"><b>{{ h.name }}</b></td><td class="muted" style="white-space: nowrap">{{ h.type }}</td><td>{{ h.summary }}</td></tr>
+            {% endfor %}
+        </table>
+    </section>
+
+    <section class="card mb gsec" id="vantagens">
+        <div class="card-h"><h3>Vantagens</h3><span class="pill">{{ game.edges|length }}</span></div>
+        <table class="tbl">
+            {% for e in game.edges %}
+                <tr x-show="match({{ (e.name ~ ' ' ~ e.summary ~ ' ' ~ e.requirements ~ ' ' ~ e.category)|js }})">
+                    <td style="white-space: nowrap"><b>{{ e.name }}</b> <span class="dim small">({{ e.category }})</span></td>
+                    <td class="muted small" style="min-width: 110px">{{ e.requirements }}</td>
+                    <td>{{ e.summary }}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    </section>
+
+    <section class="card mb gsec" id="poderes">
+        <div class="card-h"><h3>Poderes</h3><span class="pill">{{ game.powers|length }}</span></div>
+        <h4>Antecedentes Arcanos</h4>
+        <table class="tbl">
+            <tr><th>Antecedente</th><th>Perícia</th><th>Poderes</th><th>PP</th><th></th></tr>
+            {% for a in game.arcane %}
+                <tr x-show="match({{ (a.name ~ ' ' ~ a.skill ~ ' ' ~ a.summary)|js }})"><td><b>{{ a.name }}</b></td><td>{{ a.skill }}</td><td>{{ a.powers }}</td><td>{{ a.pp }}</td><td class="small muted">{{ a.summary }}</td></tr>
+            {% endfor %}
+        </table>
+        <h4>Lista de poderes</h4>
+        <div class="scroll-x">
+            <table class="tbl">
+                <tr><th>Poder</th><th>Est.</th><th>PP</th><th>Dist.</th><th>Dur.</th><th>Resumo</th></tr>
+                {% for p in game.powers %}
+                    <tr x-show="match({{ (p.name ~ ' ' ~ p.summary)|js }})"><td><b>{{ p.name }}</b></td><td>{{ p.rank }}</td><td>{{ p.pp }}</td><td>{{ p.range }}</td><td>{{ p.duration }}</td><td>{{ p.summary }}</td></tr>
+                {% endfor %}
+            </table>
+        </div>
+    </section>
+
+    <section class="card mb gsec" id="equipamento">
+        <div class="card-h"><h3>Equipamento</h3></div>
+        <h4>Armas corpo a corpo</h4>
+        <div class="scroll-x"><table class="tbl">
+            <tr><th>Arma</th><th>Dano</th><th>For Mín</th><th>Peso</th><th>$</th><th>Era</th><th>Notas</th></tr>
+            {% for w in game.gear.melee %}
+                <tr x-show="match({{ (w.name ~ ' ' ~ w.notes)|js }})"><td><b>{{ w.name }}</b></td><td>{{ w.damage }}</td><td>{{ w.minStr }}</td><td>{{ w.weight }}</td><td>{{ w.cost }}</td><td>{{ w.era }}</td><td class="small">{{ w.notes }}</td></tr>
+            {% endfor %}
+        </table></div>
+        <h4>Armas a distância</h4>
+        <div class="scroll-x"><table class="tbl">
+            <tr><th>Arma</th><th>Dist.</th><th>Dano</th><th>PA</th><th>CdT</th><th>Tiros</th><th>For Mín</th><th>Peso</th><th>$</th><th>Notas</th></tr>
+            {% for w in game.gear.ranged %}
+                <tr x-show="match({{ (w.name ~ ' ' ~ w.notes)|js }})"><td><b>{{ w.name }}</b></td><td>{{ w.range }}</td><td>{{ w.damage }}</td><td>{{ w.ap }}</td><td>{{ w.rof }}</td><td>{{ w.shots }}</td><td>{{ w.minStr }}</td><td>{{ w.weight }}</td><td>{{ w.cost }}</td><td class="small">{{ w.notes }}</td></tr>
+            {% endfor %}
+        </table></div>
+    </section>
+
+    <section class="card mb gsec" id="tabelas">
+        <div class="card-h"><h3>Tabelas</h3><span class="small muted">Também disponíveis na barra lateral direita.</span></div>
+        <div class="g2">
+            {% for t in game.tables %}
+                <div x-show="match({{ t.name|js }})">
+                    <h4>{{ t.name }} <span class="dim small">({{ "carta" if t.dice == "card" else t.dice }})</span></h4>
+                    {% if t.note %}<p class="small muted">{{ t.note }}</p>{% endif %}
+                    <table class="tbl small">
+                        {% for r in t.rows %}
+                            <tr>
+                                <td style="white-space: nowrap">{% if r.suit %}{{ r.suit }}{% elif r.min == r.max %}{{ r.min }}{% else %}{{ r.min }}–{{ "+" if r.max >= 99 else r.max }}{% endif %}</td>
+                                <td>{{ r.text }}</td>
+                            </tr>
+                        {% endfor %}
+                    </table>
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card mb gsec" id="regras">
+        <div class="card-h"><h3>Regras rápidas</h3></div>
+        <div class="g3">
+            {% for r in game.rules %}
+                <div x-show="match({{ (r.title ~ ' ' ~ r.items|join(' '))|js }})">
+                    <h4>{{ r.title }}</h4>
+                    <ul class="small">{% for it in r.items %}<li>{{ it }}</li>{% endfor %}</ul>
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card mb gsec" id="bestiario">
+        <div class="card-h"><h3>Bestiário</h3><span class="pill">{{ game.bestiary|length }}</span></div>
+        <div class="g2">
+            {% for b in game.bestiary %}
+                <div class="item creature" x-show="match({{ (b.name ~ ' ' ~ b.description)|js }})">
+                    <div class="row"><span class="iname grow">{% if b.wildcard %}★ {% endif %}{{ b.name }}</span><span class="pill">Mov {{ b.pace }} · Apa {{ b.parry }} · Res {{ b.toughness }}</span></div>
+                    <p class="isum small">{{ b.description }}</p>
+                    <div class="stats"><b>Atributos:</b> {{ b.attributes }}</div>
+                    <div class="stats"><b>Perícias:</b> {{ b.skills }}</div>
+                    {% if b.edges and b.edges != "—" %}<div class="stats"><b>Vantagens:</b> {{ b.edges }}</div>{% endif %}
+                    {% if b.hindrances and b.hindrances != "—" %}<div class="stats"><b>Complicações:</b> {{ b.hindrances }}</div>{% endif %}
+                    {% if b.gear %}<div class="stats"><b>Equipamento:</b> {{ b.gear }}</div>{% endif %}
+                    {% if b.special %}<ul class="small" style="margin: 4px 0 0">{% for s in b.special %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+</main>
+{% endblock %}
