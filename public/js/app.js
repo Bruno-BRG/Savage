@@ -49,7 +49,7 @@
     Alpine.data('shell', () => ({
       menu: false,
       drawer: localStorage.getItem('sw.drawer') !== '0' && window.innerWidth >= 1024,
-      theme: localStorage.getItem('sw.theme') || 'ember',
+      theme: localStorage.getItem('sw.theme') || 'stone',
       toasts: [],
       init() {
         document.body.classList.toggle('drawer-open', this.drawer);
