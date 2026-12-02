@@ -35,12 +35,18 @@ class PlayController extends Controller
             'question' => 'nullable|string|max:500',
             'odds' => ['required', 'string', Rule::in(array_column(app(GameData::class)->get('mythic')['odds'], 'key'))],
             'method' => 'in:chart,check',
+            'context' => 'nullable|string|in:normal,npc_behavior,npc_stats',
         ]);
-        $r = $this->mythic->fate($data['odds'], $campaign->chaos_factor, $data['method'] ?? 'chart');
+        $flavor = $campaign->chaos_flavor ?: 'standard';
+        $context = $data['context'] ?? 'normal';
+        $r = $this->mythic->fate($data['odds'], $campaign->chaos_factor, $data['method'] ?? 'chart', $flavor, $context);
 
         $body = $r['method'] === 'chart'
             ? "{$r['odds']} · Caos {$r['chaos']} · chance {$r['chance']}% · d100 = {$r['roll']}"
             : "{$r['odds']} · Caos {$r['chaos']} · 2d10 ({$r['dice'][0]}+{$r['dice'][1]}) ".sprintf('%+d', $r['modifier'])." = {$r['roll']}";
+        if (! empty($r['contextHint'])) {
+            $body .= "\n".$r['contextHint'];
+        }
 
         $entries = [$this->record($campaign, 'fate', ($data['question'] ?? '') ?: 'Pergunta ao Destino', $body, $r + ['question' => $data['question'] ?? null])];
 
@@ -91,7 +97,8 @@ class PlayController extends Controller
         $campaign->scene_title = $data['title'] ?? null;
         $campaign->save();
 
-        $r = $this->mythic->sceneCheck($campaign->chaos_factor, $campaign->threads ?? [], $campaign->npcs ?? []);
+        $flavor = $campaign->chaos_flavor ?: 'standard';
+        $r = $this->mythic->sceneCheck($campaign->chaos_factor, $campaign->threads ?? [], $campaign->npcs ?? [], $flavor);
         $lines = [($data['title'] ?? '') ? "Cena esperada: {$data['title']}" : 'Cena esperada: (não descrita)'];
         $lines[] = "d10 = {$r['roll']} contra Caos {$r['chaos']} → {$r['label']}";
         foreach ($r['adjustments'] as $a) {
@@ -104,18 +111,37 @@ class PlayController extends Controller
         return $this->reply([$this->record($campaign, 'scene', "Cena {$campaign->scene}", implode("\n", $lines), $r)], $campaign, $r);
     }
 
-    /** Fim de cena: o herói esteve no controle? Caos -1. Senão, Caos +1. */
+    /** Fim de cena: o herói esteve no controle? Caos -1. Senão, Caos +1. (Em Sem Caos, mantém 5.) */
     public function endScene(Request $request, Campaign $campaign)
     {
         $data = $request->validate(['in_control' => 'required|boolean', 'summary' => 'nullable|string|max:5000']);
         $before = $campaign->chaos_factor;
-        $campaign->shiftChaos($data['in_control'] ? -1 : 1);
-        $campaign->save();
+        if (($campaign->chaos_flavor ?: 'standard') !== 'none') {
+            $campaign->shiftChaos($data['in_control'] ? -1 : 1);
+            $campaign->save();
+        }
 
         $body = ($data['summary'] ?? '') ? $data['summary']."\n" : '';
-        $body .= ($data['in_control'] ? 'O herói esteve no controle.' : 'A cena fugiu do controle.')." Caos {$before} → {$campaign->chaos_factor}.";
+        $body .= ($data['in_control'] ? 'O herói esteve no controle.' : 'A cena fugiu do controle.');
+        $body .= ($campaign->chaos_flavor === 'none')
+            ? ' (Modo Sem Caos: Caos permanece 5.)'
+            : " Caos {$before} → {$campaign->chaos_factor}.";
 
         return $this->reply([$this->record($campaign, 'chaos', "Fim da cena {$campaign->scene}", $body)], $campaign, ['chaos' => $campaign->chaos_factor]);
+    }
+
+    /** Teste de Descoberta de Enredo (Thread Discovery Check: 1d10 + progresso atual). */
+    public function threadDiscovery(Request $request, Campaign $campaign)
+    {
+        $data = $request->validate([
+            'thread' => 'nullable|string|max:200',
+            'progress' => 'required|integer|min:0|max:30',
+        ]);
+        $r = $this->mythic->threadDiscovery($data['progress']);
+        $title = 'Descoberta'.(! empty($data['thread']) ? ': '.$data['thread'] : '');
+        $body = "1d10 ({$r['die']}) + Progresso ({$r['progress']}) = {$r['total']} → {$r['label']}\n{$r['hint']}\nSentido: {$r['meaning']['text']}";
+
+        return $this->reply([$this->record($campaign, 'event', $title, $body, $r)], $campaign, $r);
     }
 
     /* ---------------- Savage Worlds ---------------- */

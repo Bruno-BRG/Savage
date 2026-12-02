@@ -53,10 +53,12 @@ class CampaignController extends Controller
             'name' => 'sometimes|string|max:120',
             'setting' => 'sometimes|nullable|string|max:120',
             'chaos_factor' => 'sometimes|integer|min:1|max:9',
+            'chaos_flavor' => 'sometimes|string|in:standard,mid,low,none',
             'scene' => 'sometimes|integer|min:1',
             'scene_title' => 'sometimes|nullable|string|max:2000',
             'threads' => 'sometimes|array',
             'npcs' => 'sometimes|array',
+            'keyed_scenes' => 'sometimes|nullable|array',
             'combat' => 'sometimes|nullable|array',
             'notes' => 'sometimes|nullable|string|max:100000',
         ]);
@@ -87,7 +89,7 @@ class CampaignController extends Controller
         $payload = [
             'app' => 'savage-solo',
             'version' => 1,
-            'campaign' => $campaign->only(['name', 'setting', 'chaos_factor', 'scene', 'scene_title', 'threads', 'npcs', 'combat', 'notes']),
+            'campaign' => $campaign->only(['name', 'setting', 'chaos_factor', 'chaos_flavor', 'scene', 'scene_title', 'threads', 'npcs', 'keyed_scenes', 'combat', 'notes']),
             'characters' => $campaign->characters()->get(['name', 'data'])->toArray(),
             'journal' => $campaign->journal()->orderBy('id')->get(['kind', 'scene', 'title', 'body', 'data', 'created_at'])->toArray(),
         ];
@@ -128,10 +130,12 @@ class CampaignController extends Controller
             'name' => ($c['name'] ?? 'Campanha').' (importada)',
             'setting' => $c['setting'] ?? null,
             'chaos_factor' => (int) ($c['chaos_factor'] ?? 5),
+            'chaos_flavor' => $c['chaos_flavor'] ?? 'standard',
             'scene' => (int) ($c['scene'] ?? 1),
             'scene_title' => $c['scene_title'] ?? null,
             'threads' => $c['threads'] ?? [],
             'npcs' => $c['npcs'] ?? [],
+            'keyed_scenes' => $c['keyed_scenes'] ?? [],
             'combat' => $c['combat'] ?? null,
             'notes' => $c['notes'] ?? null,
         ]);

@@ -7,10 +7,11 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Campaign extends Model
 {
-    protected $fillable = ['name', 'setting', 'chaos_factor', 'scene', 'scene_title', 'threads', 'npcs', 'combat', 'notes'];
+    protected $fillable = ['name', 'setting', 'chaos_factor', 'chaos_flavor', 'scene', 'scene_title', 'threads', 'npcs', 'keyed_scenes', 'combat', 'notes'];
 
     protected $attributes = [
         'chaos_factor' => 5,
+        'chaos_flavor' => 'standard',
         'scene' => 1,
     ];
 
@@ -19,6 +20,7 @@ class Campaign extends Model
         return [
             'threads' => 'array',
             'npcs' => 'array',
+            'keyed_scenes' => 'array',
             'combat' => 'array',
             'chaos_factor' => 'integer',
             'scene' => 'integer',

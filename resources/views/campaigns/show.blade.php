@@ -21,6 +21,7 @@
         'meaning' => route('play.meaning', $campaign),
         'scene' => route('play.scene', $campaign),
         'endScene' => route('play.endScene', $campaign),
+        'discovery' => route('play.discovery', $campaign),
         'trait' => route('play.trait', $campaign),
         'damage' => route('play.damage', $campaign),
         'dice' => route('play.dice', $campaign),
@@ -33,7 +34,7 @@
     $tab = request('tab', 'aventura');
 @endphp
 <div x-data="play({
-        campaign: {{ Js::from($campaign->only(['id', 'name', 'setting', 'chaos_factor', 'scene', 'scene_title', 'threads', 'npcs', 'combat', 'notes'])) }},
+        campaign: {{ Js::from($campaign->only(['id', 'name', 'setting', 'chaos_factor', 'chaos_flavor', 'scene', 'scene_title', 'threads', 'npcs', 'keyed_scenes', 'combat', 'notes'])) }},
         heroes: {{ Js::from($campaign->characters->map(fn ($h) => ['id' => $h->id, 'name' => $h->name, 'data' => $h->data])) }},
         journal: {{ Js::from($journal) }},
         urls: {{ Js::from($urls) }},
@@ -80,11 +81,22 @@
                         </section>
 
                         <section class="card mb">
-                            <div class="card-h"><h3>Fator de Caos</h3><span class="pill hi" x-text="c.chaos_factor"></span></div>
-                            <div class="chaos">
-                                <template x-for="n in 9"><button :class="{ on: c.chaos_factor === n, lit: n < c.chaos_factor }" @click="setChaos(n)" x-text="n"></button></template>
+                            <div class="card-h">
+                                <h3>Fator de Caos</h3>
+                                <div class="row" style="gap: 8px">
+                                    <select :value="c.chaos_flavor || 'standard'" @change="setChaosFlavor($event.target.value)" style="width: auto; padding: 4px 28px 4px 8px; font-size: .82rem" title="Sabor de Caos (Mythic 2e p. 147)">
+                                        <option value="standard">Caos Padrão</option>
+                                        <option value="mid">Caos Médio</option>
+                                        <option value="low">Caos Baixo</option>
+                                        <option value="none">Sem Caos</option>
+                                    </select>
+                                    <span class="pill hi" x-text="c.chaos_factor"></span>
+                                </div>
                             </div>
-                            <p class="small dim" style="margin: 8px 0 0">Caos alto: mais "sim", mais eventos, cenas instáveis. Caos baixo: o herói controla a história.</p>
+                            <div class="chaos">
+                                <template x-for="n in 9"><button :disabled="c.chaos_flavor === 'none'" :class="{ on: c.chaos_factor === n, lit: n < c.chaos_factor }" @click="setChaos(n)" x-text="n"></button></template>
+                            </div>
+                            <p class="small dim" style="margin: 8px 0 0" x-text="(GAME.mythic.chaos_flavors || []).find(f => f.key === (c.chaos_flavor || 'standard'))?.hint || 'Caos alto: mais sim, mais eventos, cenas instáveis.'"></p>
                         </section>
                     </div>
 
@@ -104,16 +116,27 @@
                                                 <button class="ib sm del" @click="c.threads.splice(i, 1)" title="Remover"><x-icon name="x" /></button>
                                             </span>
                                         </div>
-                                        <div x-show="t.open" style="padding: 6px 4px 4px">
+                                        <div x-show="t.open" style="padding: 8px 6px 6px; display: grid; gap: 8px">
                                             <div class="row wrap">
                                                 <span class="small muted">Progresso</span>
                                                 <div class="boxes">
-                                                    <template x-for="n in (t.size || 10)"><button class="box" :class="{ on: (t.progress || 0) >= n, flash: n % 5 === 0 }" @click="t.progress = t.progress === n ? n - 1 : n" x-text="n % 5 === 0 ? '★' : ''" style="width: 22px; height: 22px"></button></template>
+                                                    <template x-for="n in (t.size || 10)"><button class="box" :class="{ on: (t.progress || 0) >= n, flash: n % 5 === 0 }" @click="t.progress = t.progress === n ? n - 1 : n" x-text="n % 5 === 0 ? '★' : ''" style="width: 24px; height: 24px"></button></template>
                                                 </div>
-                                                <select x-model.number="t.size" style="width: auto; padding: 3px"><option :value="10">10</option><option :value="15">15</option><option :value="20">20</option></select>
-                                                <label class="check"><input type="checkbox" x-model="t.closed"> Fechado</label>
+                                                <select x-model.number="t.size" style="width: auto; padding: 3px 26px 3px 6px"><option :value="10">10</option><option :value="15">15</option><option :value="20">20</option></select>
                                             </div>
-                                            <p class="small dim" style="margin: 4px 0 0">★ = ponto de virada: algo importante acontece ao chegar nele.</p>
+                                            <div class="row wrap between">
+                                                <div class="row wrap" style="gap: 10px">
+                                                    <button class="btn sm primary" @click="discoverThread(t)" title="Mythic 2e: rola 1d10 + progresso atual e avança a trilha">Descoberta (1d10+<span x-text="t.progress || 0"></span>)</button>
+                                                    <template x-for="fp in [5, 10, 15].filter(x => x < (t.size || 10))" :key="fp">
+                                                        <label class="check small" title="Aconteceu um Flashpoint neste bloco?">
+                                                            <input type="checkbox" :checked="t.fp && t.fp[fp]" @change="t.fp = Object.assign({}, t.fp || {}, { [fp]: $event.target.checked })">
+                                                            <span x-text="'FP ' + fp"></span>
+                                                        </label>
+                                                    </template>
+                                                </div>
+                                                <label class="check small"><input type="checkbox" x-model="t.closed"> Fechado</label>
+                                            </div>
+                                            <p class="small dim" style="margin: 0">★ = Flashpoint (se chegar ao fim do bloco sem Flashpoint marcado, a próxima cena dispara um automaticamente).</p>
                                         </div>
                                     </div>
                                 </template>
@@ -132,6 +155,28 @@
                                     </div>
                                 </template>
                                 <p class="empty small" x-show="!c.npcs.length">Aliados, inimigos, rostos que voltam.</p>
+                            </div>
+                        </section>
+
+                        <section class="card mb">
+                            <div class="card-h"><h3>Cenas-Chave (Keyed Scenes)</h3><button class="btn sm ghost" @click="addKeyedScene()"><x-icon name="plus" /> Cena-Chave</button></div>
+                            <div class="list">
+                                <template x-for="(ks, i) in c.keyed_scenes" :key="i">
+                                    <div class="ks-item" :class="{ closed: ks.done }">
+                                        <div class="row between" style="gap: 6px">
+                                            <input type="text" x-model="ks.trigger" placeholder="Gatilho (ex.: Se o herói demorar 3 cenas...)" class="grow">
+                                            <div class="step" title="Contador opcional">
+                                                <button @click="ks.count = Math.max(0, (ks.count || 0) - 1)">−</button>
+                                                <span class="pill" x-text="(ks.count || 0) + (ks.max ? '/' + ks.max : '')"></span>
+                                                <button @click="ks.count = (ks.count || 0) + 1">+</button>
+                                            </div>
+                                            <label class="check small" title="Cena já disparada"><input type="checkbox" x-model="ks.done"></label>
+                                            <button class="ib sm del" @click="c.keyed_scenes.splice(i, 1)" title="Remover"><x-icon name="x" /></button>
+                                        </div>
+                                        <input type="text" class="bare small" x-model="ks.event" placeholder="Evento que acontece quando o gatilho dispara...">
+                                    </div>
+                                </template>
+                                <p class="empty small" x-show="!c.keyed_scenes.length">Gatilhos e eventos em segundo plano (Mythic 2e p. 149).</p>
                             </div>
                         </section>
                     </div>

@@ -81,6 +81,46 @@ class MythicTest extends TestCase
         $this->assertStringContainsString(' / ', $r['text']);
     }
 
+    public function test_fate_chart_extremes_match_mythic_2e(): void
+    {
+        // 99%: Sim Excepcional = 1–20, Não Excepcional = impossível (X)
+        $r20 = $this->mythic([20])->fate('certo', 9);
+        $this->assertTrue($r20['yes']);
+        $this->assertTrue($r20['exceptional']);
+
+        $r100 = $this->mythic([100])->fate('certo', 9);
+        $this->assertFalse($r100['yes']);
+        $this->assertFalse($r100['exceptional']);
+
+        // 1%: Sim Excepcional = impossível (X), Não Excepcional = 81–100
+        $r1 = $this->mythic([1])->fate('impossivel', 1);
+        $this->assertTrue($r1['yes']);
+        $this->assertFalse($r1['exceptional']);
+
+        $r81 = $this->mythic([81])->fate('impossivel', 1);
+        $this->assertFalse($r81['yes']);
+        $this->assertTrue($r81['exceptional']);
+    }
+
+    public function test_chaos_flavors_and_thread_discovery(): void
+    {
+        $m = $this->mythic([5, 1, 2]);
+        $this->assertSame(25, $m->chance('50_50', 1, 'mid'));
+        $this->assertSame(35, $m->chance('50_50', 1, 'low'));
+        $this->assertSame(50, $m->chance('50_50', 9, 'none'));
+
+        // 1d10 (5) + progresso (5) = 10 → Flashpoint +2
+        $d = $m->threadDiscovery(5);
+        $this->assertSame(10, $d['total']);
+        $this->assertSame(2, $d['delta']);
+        $this->assertTrue($d['flashpoint']);
+
+        // Elemento rola 2 palavras distintas
+        $el = $this->mythic([1, 2])->element('Ações de Combate');
+        $this->assertCount(2, $el['words']);
+        $this->assertStringContainsString(' / ', $el['text']);
+    }
+
     public function test_action_deck_order_and_joker(): void
     {
         $this->assertGreaterThan(ActionDeck::value('A♣'), ActionDeck::value('JK-R'));

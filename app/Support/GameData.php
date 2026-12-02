@@ -40,6 +40,13 @@ class GameData
         $m = $this->get('mythic');
         $out['mythic'] = [
             'odds' => $m['odds'],
+            'chart_steps' => $m['chart_steps'],
+            'chaos_flavors' => $m['chaos_flavors'] ?? [],
+            'event_focus' => $m['event_focus'],
+            'scene_adjust' => $m['scene_adjust'],
+            'thread_discovery' => $m['thread_discovery'] ?? [],
+            'npc_behavior' => $m['npc_behavior'] ?? [],
+            'npc_statistics' => $m['npc_statistics'] ?? [],
             'meaning' => array_map(fn ($t) => $t['name'], $m['meaning']),
             'elements' => array_keys($m['elements']),
         ];

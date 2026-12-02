@@ -108,9 +108,11 @@
       tab: cfg.tab || 'aventura',
       saving: '',
       // oráculo
-      question: '', odds: '50_50', method: localStorage.getItem('sw.method') || 'chart', last: null,
+      question: '', odds: '50_50', method: localStorage.getItem('sw.method') || 'chart', fateContext: 'normal', last: null,
       element: (GAME.mythic?.elements || [])[0] || '',
       sceneTitle: '', endSummary: '',
+      // tabelas na gaveta
+      tableTab: 'mythic',
       // dados
       dr: { die: 8, mod: 0, wild: true, target: 4, label: '' },
       dmg: { expr: '2d6', raise: false, toughness: '', ap: 0, armor: 0, label: '' },
@@ -119,11 +121,12 @@
       bestiaryOpen: false, bq: '',
 
       init() {
-        this.c.threads ||= []; this.c.npcs ||= [];
+        this.c.threads ||= []; this.c.npcs ||= []; this.c.keyed_scenes ||= [];
+        this.c.chaos_flavor ||= 'standard';
         this.c.combat ||= { round: 0, combatants: [] };
         this.c.combat.combatants ||= [];
         this.save = SW.debounce(this.saveNow.bind(this), 700);
-        ['c.threads', 'c.npcs', 'c.notes', 'c.name', 'c.setting', 'c.scene_title', 'c.combat.combatants'].forEach(k => this.$watch(k, () => this.save(), { deep: true }));
+        ['c.threads', 'c.npcs', 'c.keyed_scenes', 'c.notes', 'c.name', 'c.setting', 'c.scene_title', 'c.combat.combatants'].forEach(k => this.$watch(k, () => this.save(), { deep: true }));
         this.$watch('method', v => localStorage.setItem('sw.method', v));
         window.addEventListener('sw-entries', e => { this.journal = [...e.detail.slice().reverse(), ...this.journal]; });
         const u = new URL(location.href);
@@ -135,7 +138,9 @@
         try {
           await SW.api(this.urls.update, Object.assign({
             name: this.c.name, setting: this.c.setting, scene_title: this.c.scene_title,
-            threads: this.c.threads, npcs: this.c.npcs, notes: this.c.notes, combat: this.c.combat,
+            chaos_flavor: this.c.chaos_flavor,
+            threads: this.c.threads, npcs: this.c.npcs, keyed_scenes: this.c.keyed_scenes,
+            notes: this.c.notes, combat: this.c.combat,
           }, extra), 'PUT');
           this.saving = 'salvo';
         } catch (e) { this.saving = 'erro ao salvar'; SW.toast(e.message); }
@@ -152,12 +157,31 @@
 
       /* --- Mythic --- */
       async setChaos(n) { this.c.chaos_factor = n; await this.saveNow({ chaos_factor: n }); },
+      async setChaosFlavor(f) {
+        this.c.chaos_flavor = f;
+        if (f === 'none') this.c.chaos_factor = 5;
+        await this.saveNow({ chaos_flavor: f, chaos_factor: this.c.chaos_factor });
+      },
       async ask() {
-        const r = await this.act(this.urls.fate, { question: this.question, odds: this.odds, method: this.method });
+        const r = await this.act(this.urls.fate, { question: this.question, odds: this.odds, method: this.method, context: this.fateContext });
         if (r) { this.last = { kind: 'fate', ...r.result, question: this.question, extra: r.entries.slice(1) }; this.question = ''; }
       },
       async randomEvent() { const r = await this.act(this.urls.event); if (r) this.last = { kind: 'event', ...r.result }; },
       async meaning(table, kind = 'meaning') { const r = await this.act(this.urls.meaning, { table, kind }); if (r) this.last = { kind: 'meaning', ...r.result }; },
+      async discoverThread(t) {
+        const r = await this.act(this.urls.discovery, { thread: t.name || 'Enredo', progress: +(t.progress || 0) });
+        if (r?.result) {
+          const max = +(t.size || 10);
+          t.progress = Math.min(max, +(t.progress || 0) + (r.result.delta || 0));
+          if (r.result.flashpoint) {
+            t.fp ||= {};
+            const block = Math.min(Math.ceil((t.progress || 1) / 5) * 5, max - 5);
+            if (block >= 5) t.fp[block] = true;
+          }
+          this.last = { kind: 'discovery', thread: t.name || 'Enredo', ...r.result };
+          SW.toast('Descoberta: ' + r.result.label);
+        }
+      },
       async newScene() {
         const r = await this.act(this.urls.scene, { title: this.sceneTitle });
         if (r) { this.last = { kind: 'scene', ...r.result }; this.c.scene_title = this.sceneTitle; this.sceneTitle = ''; }
@@ -166,9 +190,12 @@
         const r = await this.act(this.urls.endScene, { in_control: inControl, summary: this.endSummary });
         if (r) this.endSummary = '';
       },
-      chanceFor(oddsKey) { return SW.fateChance(oddsKey, this.c.chaos_factor); },
-      addThread() { this.c.threads.push({ name: '', weight: 1, progress: 0, size: 10, closed: false }); },
+      chanceFor(oddsKey, cf = null) { return SW.fateChance(oddsKey, cf ?? this.c.chaos_factor, this.c.chaos_flavor); },
+      exYesFor(ch) { return ch <= 1 ? '—' : (ch >= 99 ? '1–20' : '1–' + Math.floor(ch / 5)); },
+      exNoFor(ch) { return ch >= 99 ? '—' : (ch <= 1 ? '81–100' : (101 - Math.floor((100 - ch) / 5)) + '–100'); },
+      addThread() { this.c.threads.push({ name: '', weight: 1, progress: 0, size: 10, fp: {}, closed: false }); },
       addNpc() { this.c.npcs.push({ name: '', weight: 1, notes: '' }); },
+      addKeyedScene() { this.c.keyed_scenes.push({ trigger: '', event: '', count: 0, max: 0, done: false }); },
 
       /* --- dados --- */
       rollTrait() { return this.act(this.urls.trait, { die: +this.dr.die, mod: +this.dr.mod || 0, wild: this.dr.wild, target: +this.dr.target || 4, label: this.dr.label || ('d' + this.dr.die) }); },
@@ -371,11 +398,21 @@
 
   /* ---------------- regras da ficha (puras, fáceis de testar) ---------------- */
 
+  /** Fator de Caos efetivo conforme Sabor de Caos (mesma conta de App\Game\Mythic::effectiveChaos). */
+  SW.effectiveChaos = function (chaos, flavor = 'standard') {
+    const c = Math.max(1, Math.min(9, chaos));
+    if (flavor === 'mid') return c <= 1 ? 3 : (c <= 3 ? 4 : (c <= 6 ? 5 : (c <= 8 ? 6 : 7)));
+    if (flavor === 'low') return c <= 2 ? 4 : (c <= 7 ? 5 : 6);
+    if (flavor === 'none') return 5;
+    return c;
+  };
+
   /** Chance de Sim na Tabela do Destino (mesma conta de App\Game\Mythic::chance). */
-  SW.fateChance = function (oddsKey, chaos) {
+  SW.fateChance = function (oddsKey, chaos, flavor = 'standard') {
     const steps = [1, 5, 10, 15, 25, 35, 50, 65, 75, 85, 90, 95, 99];
     const o = (GAME.mythic?.odds || []).find(x => x.key === oddsKey) || { shift: 0 };
-    const i = Math.max(0, Math.min(steps.length - 1, 6 + o.shift + (Math.max(1, Math.min(9, chaos)) - 5)));
+    const eff = SW.effectiveChaos(chaos, flavor);
+    const i = Math.max(0, Math.min(steps.length - 1, 6 + o.shift + (eff - 5)));
     return steps[i];
   };
 

@@ -8,15 +8,19 @@ use InvalidArgumentException;
 /**
  * Oráculo no estilo do Mythic Game Master Emulator (2ª edição).
  *
- * - Pergunta ao Destino (Tabela do Destino em d100, ou Teste do Destino em 2d10).
+ * - Pergunta ao Destino (Tabela do Destino em d100, ou Teste do Destino em 2d10) + Sabores de Caos.
+ * - Comportamento e Estatísticas de PNJ (p. 109, 127, 217).
  * - Eventos Aleatórios (foco do evento + tabela de sentido).
- * - Tabelas de sentido (Ações, Descrições) e de elementos.
+ * - Tabelas de sentido (Ações, Descrições) e de elementos (2 palavras).
  * - Teste de cena (cena esperada, alterada ou interrompida).
+ * - Teste de Descoberta de Enredo (1d10 + Progresso, p. 137, 219).
  *
  * As listas de palavras e as probabilidades ficam em resources/data/mythic.json.
  */
 class Mythic
 {
+    public const CHAOS_FLAVORS = ['standard', 'mid', 'low', 'none'];
+
     public function __construct(private Dice $dice, private GameData $data) {}
 
     private function m(): array
@@ -35,27 +39,79 @@ class Mythic
     }
 
     /**
-     * Chance de "Sim" na Tabela do Destino (1–99).
-     * Cada passo de chance e cada ponto de caos acima/abaixo de 5 move uma coluna na escala.
+     * Converte o Fator de Caos (1–9) conforme o Sabor de Caos da campanha (Mythic 2e, p. 147–148, 221).
      */
-    public function chance(string $odds, int $chaos): int
+    public function effectiveChaos(int $chaos, string $flavor = 'standard'): int
+    {
+        $chaos = $this->clampChaos($chaos);
+
+        return match ($flavor) {
+            'mid' => match (true) {
+                $chaos <= 1 => 3,
+                $chaos <= 3 => 4,
+                $chaos <= 6 => 5,
+                $chaos <= 8 => 6,
+                default => 7,
+            },
+            'low' => match (true) {
+                $chaos <= 2 => 4,
+                $chaos <= 7 => 5,
+                default => 6,
+            },
+            'none' => 5,
+            default => $chaos,
+        };
+    }
+
+    /**
+     * Chance de "Sim" na Tabela do Destino (1–99).
+     * Cada passo de chance e cada ponto de caos efetivo acima/abaixo de 5 move uma coluna na escala.
+     */
+    public function chance(string $odds, int $chaos, string $flavor = 'standard'): int
     {
         $steps = $this->m()['chart_steps'];
         $mid = intdiv(count($steps), 2);
-        $i = $mid + $this->odds($odds)['shift'] + ($this->clampChaos($chaos) - 5);
+        $eff = $this->effectiveChaos($chaos, $flavor);
+        $i = $mid + $this->odds($odds)['shift'] + ($eff - 5);
         $i = max(0, min(count($steps) - 1, $i));
 
         return $steps[$i];
     }
 
+    /** Limiar de Sim Excepcional (roll <= valor) — 0 significa impossível (X). */
+    public function exceptionalYesMax(int $chance): int
+    {
+        if ($chance <= 1) {
+            return 0;
+        }
+        if ($chance >= 99) {
+            return 20;
+        }
+
+        return intdiv($chance, 5);
+    }
+
+    /** Limiar de Não Excepcional (roll >= valor) — 101 significa impossível (X). */
+    public function exceptionalNoMin(int $chance): int
+    {
+        if ($chance >= 99) {
+            return 101;
+        }
+        if ($chance <= 1) {
+            return 81;
+        }
+
+        return 101 - intdiv(100 - $chance, 5);
+    }
+
     /** Tabela completa (linhas = chance, colunas = caos 1–9) para mostrar na tela. */
-    public function chart(): array
+    public function chart(string $flavor = 'standard'): array
     {
         $rows = [];
         foreach ($this->m()['odds'] as $o) {
             $cols = [];
             for ($cf = 1; $cf <= 9; $cf++) {
-                $cols[] = $this->chance($o['key'], $cf);
+                $cols[] = $this->chance($o['key'], $cf, $flavor);
             }
             $rows[] = ['name' => $o['name'], 'values' => $cols];
         }
@@ -66,26 +122,36 @@ class Mythic
     /**
      * Pergunta de sim ou não.
      *
-     * @param  string  $method  "chart" (d100) ou "check" (2d10)
+     * @param  string  $method   "chart" (d100) ou "check" (2d10)
+     * @param  string  $flavor   "standard" | "mid" | "low" | "none"
+     * @param  string  $context  "normal" | "npc_behavior" | "npc_stats"
      */
-    public function fate(string $odds, int $chaos, string $method = 'chart'): array
+    public function fate(string $odds, int $chaos, string $method = 'chart', string $flavor = 'standard', string $context = 'normal'): array
     {
         $chaos = $this->clampChaos($chaos);
+        $r = $method === 'check'
+            ? $this->fateCheck($odds, $chaos, $flavor)
+            : $this->fateChart($odds, $chaos, $flavor);
 
-        return $method === 'check' ? $this->fateCheck($odds, $chaos) : $this->fateChart($odds, $chaos);
+        $r['flavor'] = $flavor;
+        $r['context'] = $context;
+        $r['contextHint'] = $this->contextHint($context, $r['yes'], $r['exceptional'], $r['randomEvent']);
+
+        return $r;
     }
 
-    private function fateChart(string $odds, int $chaos): array
+    private function fateChart(string $odds, int $chaos, string $flavor): array
     {
-        $chance = $this->chance($odds, $chaos);
+        $chance = $this->chance($odds, $chaos, $flavor);
         $roll = $this->dice->d100();
         $yes = $roll <= $chance;
-        $exYes = $roll <= intdiv($chance, 5);
-        $exNo = $roll > 100 - intdiv(100 - $chance, 5);
+        $exYes = $roll <= $this->exceptionalYesMax($chance);
+        $exNo = $roll >= $this->exceptionalNoMin($chance);
 
         // Evento Aleatório: dezena e unidade iguais (11, 22 ... 99) e o dígito <= Caos.
+        $eventChaos = $flavor === 'none' ? 5 : $chaos;
         $digit = $roll % 10;
-        $event = $roll < 100 && $roll > 10 && $roll % 11 === 0 && $digit <= $chaos;
+        $event = $roll < 100 && $roll > 10 && $roll % 11 === 0 && $digit <= $eventChaos;
 
         return [
             'method' => 'chart',
@@ -100,15 +166,17 @@ class Mythic
         ];
     }
 
-    private function fateCheck(string $odds, int $chaos): array
+    private function fateCheck(string $odds, int $chaos, string $flavor): array
     {
         $fc = $this->m()['fate_check'];
+        $eff = $this->effectiveChaos($chaos, $flavor);
         $a = $this->dice->roll(10);
         $b = $this->dice->roll(10);
-        $mod = $fc['odds'][$odds] + $fc['chaos'][(string) $chaos];
+        $mod = $fc['odds'][$odds] + $fc['chaos'][(string) $eff];
         $total = $a + $b + $mod;
         $yes = $total >= 11;
         $exceptional = $total >= 18 || $total <= 4;
+        $eventChaos = $flavor === 'none' ? 5 : $chaos;
 
         return [
             'method' => 'check',
@@ -120,8 +188,34 @@ class Mythic
             'yes' => $yes,
             'exceptional' => $exceptional,
             'answer' => $this->answer($yes, $exceptional),
-            'randomEvent' => $a === $b && $a <= $chaos,
+            'randomEvent' => $a === $b && $a <= $eventChaos,
         ];
+    }
+
+    private function contextHint(string $context, bool $yes, bool $exceptional, bool $randomEvent): ?string
+    {
+        $key = match (true) {
+            $yes && $exceptional => 'ex_yes',
+            $yes => 'yes',
+            $exceptional => 'ex_no',
+            default => 'no',
+        };
+
+        $table = match ($context) {
+            'npc_behavior' => $this->m()['npc_behavior'] ?? null,
+            'npc_stats' => $this->m()['npc_statistics'] ?? null,
+            default => null,
+        };
+        if (! $table) {
+            return null;
+        }
+
+        $hint = $table[$key] ?? null;
+        if ($randomEvent && ! empty($table['event'])) {
+            $hint .= ' · Evento: '.$table['event'];
+        }
+
+        return $hint;
     }
 
     private function answer(bool $yes, bool $exceptional): string
@@ -155,7 +249,6 @@ class Mythic
             'hint' => $focus['hint'],
             'list' => $focus['list'] ?? null,
             'target' => $target,
-            // Lista vazia: o jogador escolhe o mais lógico (ou o foco vira "Contexto atual").
             'targetNote' => (isset($focus['list']) && $focus['list'] !== 'new' && $target === null) ? 'Lista vazia: escolha o mais lógico ou trate como Contexto atual.' : null,
             'meaning' => $meaning,
         ];
@@ -195,22 +288,63 @@ class Mythic
         return ['table' => $t['name'], 'parts' => $parts, 'text' => implode(' / ', array_column($parts, 'word'))];
     }
 
-    /** Tabela de elementos (Locais, Objetos, Personagens...): uma palavra. */
-    public function element(string $name): array
+    /** Tabela de elementos (Locais, Objetos, Personagens...): 2 palavras (Mythic 2e, p. 49/87). */
+    public function element(string $name, int $count = 2): array
     {
         $words = $this->m()['elements'][$name] ?? throw new InvalidArgumentException("Tabela desconhecida: {$name}");
-        $r = $this->dice->roll(count($words));
+        $total = count($words);
+        $count = max(1, min($count, $total));
+        $rolls = [];
+        $picked = [];
+        while (count($picked) < $count) {
+            $r = $this->dice->roll($total);
+            $w = $words[$r - 1];
+            if (in_array($w, $picked, true) && $total > $count) {
+                continue;
+            }
+            $rolls[] = $r;
+            $picked[] = $w;
+        }
 
-        return ['table' => $name, 'roll' => $r, 'text' => $words[$r - 1]];
+        return [
+            'table' => $name,
+            'roll' => $rolls[0],
+            'rolls' => $rolls,
+            'words' => $picked,
+            'text' => implode(' / ', $picked),
+        ];
+    }
+
+    /**
+     * Teste de Descoberta de Enredo (Thread Discovery Check — Mythic 2e, p. 137 & 219).
+     * Rola 1d10 + progresso atual da trilha.
+     */
+    public function threadDiscovery(int $progress): array
+    {
+        $progress = max(0, $progress);
+        $die = $this->dice->roll(10);
+        $total = $die + $progress;
+        $row = collect($this->m()['thread_discovery'])->first(fn ($r) => $total >= $r['min'] && $total <= $r['max']);
+
+        return [
+            'die' => $die,
+            'progress' => $progress,
+            'total' => $total,
+            'label' => $row['label'],
+            'delta' => $row['delta'],
+            'flashpoint' => (bool) ($row['flashpoint'] ?? false),
+            'hint' => $row['hint'],
+            'meaning' => $this->meaning('acoes'),
+        ];
     }
 
     /**
      * Teste de cena: d10 contra o Fator de Caos.
      * d10 > Caos: cena esperada. d10 <= Caos e ímpar: cena alterada. Par: interrompida (Evento Aleatório).
      */
-    public function sceneCheck(int $chaos, array $threads = [], array $npcs = []): array
+    public function sceneCheck(int $chaos, array $threads = [], array $npcs = [], string $flavor = 'standard'): array
     {
-        $chaos = $this->clampChaos($chaos);
+        $chaos = $flavor === 'none' ? 5 : $this->clampChaos($chaos);
         $roll = $this->dice->roll(10);
 
         if ($roll > $chaos) {

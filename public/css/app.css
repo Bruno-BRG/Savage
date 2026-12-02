@@ -403,3 +403,21 @@ button, a, input, select, textarea, summary { touch-action: manipulation; -webki
 @media (hover: none) {
   .entry .tools { opacity: 1; }
 }
+
+/* ---------- Tabelas formatadas na gaveta direita & Cenas-Chave ---------- */
+.dtbl { border: 1px solid var(--line); border-radius: 4px; background: var(--page); overflow: hidden; }
+.dtbl > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 10px; background: var(--field); user-select: none; }
+.dtbl > summary::-webkit-details-marker { display: none; }
+.dtbl > summary:hover { background: var(--field-hi); }
+.dtbl-n { font-weight: 600; font-size: .86rem; color: #fff; }
+.dtbl-b { padding: 8px 10px 10px; border-top: 1px solid var(--line); background: var(--page); }
+.tbl.compact { font-size: .82rem; }
+.tbl.compact th { padding: 5px 6px; font-size: .7rem; background: var(--slab); }
+.tbl.compact td { padding: 5px 6px; line-height: 1.35; }
+.tbl.compact td.rng { font-family: var(--mono); font-size: .76rem; white-space: nowrap; color: var(--gold2); font-weight: 600; width: 1%; }
+.tbl.compact.mono-num td:not(:first-child) { font-family: var(--mono); text-align: center; font-size: .78rem; }
+.tbl.compact.mono-num th:not(:first-child) { text-align: center; }
+.tbl.compact tr.row-hi td { background: var(--goldbg); }
+.ks-item { display: grid; gap: 4px; padding: 8px 10px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; background: var(--field); }
+.ks-item.closed { opacity: .5; }
+.ks-item.closed input { text-decoration: line-through; }

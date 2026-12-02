@@ -29,6 +29,7 @@ Route::prefix('/campanhas/{campaign}/mesa')->name('play.')->controller(PlayContr
     Route::post('/sentido', 'meaning')->name('meaning');
     Route::post('/cena', 'scene')->name('scene');
     Route::post('/fim-de-cena', 'endScene')->name('endScene');
+    Route::post('/descoberta', 'threadDiscovery')->name('discovery');
     Route::post('/caracteristica', 'trait')->name('trait');
     Route::post('/dano', 'damage')->name('damage');
     Route::post('/dados', 'dice')->name('dice');
