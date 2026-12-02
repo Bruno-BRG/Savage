@@ -43,20 +43,59 @@
     toast(msg) { window.dispatchEvent(new CustomEvent('sw-toast', { detail: msg })); },
   };
 
+  const THEME_CHROME = {
+    frost: '#4e586d', gold: '#5b5242', ember: '#6b4a43',
+    verdant: '#476150', arcane: '#54497a', moss: '#35473e',
+  };
+  let deferredInstall = null;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredInstall = e;
+    window.dispatchEvent(new CustomEvent('sw-pwa-ready'));
+  });
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    });
+  }
+
   document.addEventListener('alpine:init', () => {
 
-    /* ============ casca: menu, gaveta, tema ============ */
+    /* ============ casca: menu, gaveta, tema, PWA ============ */
     Alpine.data('shell', () => ({
       menu: false,
       drawer: localStorage.getItem('sw.drawer') !== '0' && window.innerWidth >= 1024,
       theme: localStorage.getItem('sw.theme') || 'frost',
+      canInstall: !!deferredInstall,
       toasts: [],
       init() {
         document.body.classList.toggle('drawer-open', this.drawer);
+        this.syncThemeColor(this.theme);
         this.$watch('drawer', v => { document.body.classList.toggle('drawer-open', v); localStorage.setItem('sw.drawer', v ? '1' : '0'); });
         window.addEventListener('sw-toast', e => this.toast(e.detail));
+        window.addEventListener('sw-pwa-ready', () => { this.canInstall = true; });
+        window.addEventListener('appinstalled', () => { this.canInstall = false; deferredInstall = null; this.toast('Savage Solo instalado!'); });
+        const mq = window.matchMedia('(max-width: 1023px)');
+        mq.addEventListener?.('change', (e) => { if (e.matches && this.drawer) this.drawer = false; });
       },
-      setTheme(t) { this.theme = t; document.documentElement.dataset.theme = t; localStorage.setItem('sw.theme', t); },
+      syncThemeColor(t) {
+        const meta = document.querySelector('meta[name=theme-color]');
+        if (meta && THEME_CHROME[t]) meta.setAttribute('content', THEME_CHROME[t]);
+      },
+      setTheme(t) {
+        this.theme = t;
+        document.documentElement.dataset.theme = t;
+        localStorage.setItem('sw.theme', t);
+        this.syncThemeColor(t);
+      },
+      async installPwa() {
+        if (!deferredInstall) return;
+        deferredInstall.prompt();
+        const choice = await deferredInstall.userChoice.catch(() => null);
+        if (choice?.outcome === 'accepted') this.canInstall = false;
+        deferredInstall = null;
+        this.menu = false;
+      },
       toast(msg) { const id = Date.now() + Math.random(); this.toasts.push({ id, msg }); setTimeout(() => { this.toasts = this.toasts.filter(x => x.id !== id); }, 4200); },
     }));
 
