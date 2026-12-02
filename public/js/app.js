@@ -113,6 +113,8 @@
       sceneTitle: '', endSummary: '',
       // tabelas na gaveta
       tableTab: 'mythic',
+      wordTable: 'acoes:0',
+      wordLookup: '',
       // dados
       dr: { die: 8, mod: 0, wild: true, target: 4, label: '' },
       dmg: { expr: '2d6', raise: false, toughness: '', ap: 0, armor: 0, label: '' },
@@ -182,9 +184,41 @@
           SW.toast('Descoberta: ' + r.result.label);
         }
       },
-      async newScene() {
-        const r = await this.act(this.urls.scene, { title: this.sceneTitle });
-        if (r) { this.last = { kind: 'scene', ...r.result }; this.c.scene_title = this.sceneTitle; this.sceneTitle = ''; }
+      async newScene(manual = false) {
+        const r = await this.act(this.urls.scene, { title: this.sceneTitle, manual });
+        if (r) {
+          if (!manual) this.last = { kind: 'scene', ...r.result };
+          this.c.scene_title = this.sceneTitle;
+          this.sceneTitle = '';
+          if (manual) SW.toast('Cena ' + this.c.scene + ' iniciada');
+        }
+      },
+      get wordTableOptions() {
+        const opts = [];
+        const mt = GAME.mythic?.meaning_tables || {};
+        Object.entries(mt).forEach(([k, t]) => {
+          (t.parts || []).forEach((p, idx) => opts.push({ key: k + ':' + idx, label: t.name + ' — ' + p.name + ' (' + p.words.length + ')' }));
+        });
+        const et = GAME.mythic?.element_tables || {};
+        Object.entries(et).forEach(([name, words]) => {
+          opts.push({ key: 'el:' + name, label: name + ' (' + words.length + ')' });
+        });
+        return opts;
+      },
+      get currentWords() {
+        let list = [];
+        if (this.wordTable.startsWith('el:')) {
+          list = (GAME.mythic?.element_tables || {})[this.wordTable.slice(3)] || [];
+        } else {
+          const [k, idx] = this.wordTable.split(':');
+          list = GAME.mythic?.meaning_tables?.[k]?.parts?.[+idx]?.words || [];
+        }
+        const q = SW.norm(this.wordLookup).trim();
+        return list.map((w, i) => ({ n: i + 1, w })).filter(x => !q || String(x.n) === q || SW.norm(x.w).includes(q));
+      },
+      rollCurrentWordTable() {
+        if (this.wordTable.startsWith('el:')) return this.meaning(this.wordTable.slice(3), 'element');
+        return this.meaning(this.wordTable.split(':')[0], 'meaning');
       },
       async endScene(inControl) {
         const r = await this.act(this.urls.endScene, { in_control: inControl, summary: this.endSummary });

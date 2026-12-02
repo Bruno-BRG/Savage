@@ -73,9 +73,10 @@
                             </div>
 
                             <h4>Próxima cena</h4>
-                            <div class="row">
-                                <input type="text" x-model="sceneTitle" placeholder="Cena esperada" @keydown.enter="newScene()">
-                                <button class="btn primary" @click="newScene()">Testar cena</button>
+                            <div class="row wrap">
+                                <input type="text" class="grow" x-model="sceneTitle" placeholder="Cena esperada" @keydown.enter="newScene(true)">
+                                <button class="btn primary" @click="newScene(true)" title="Avança a cena sem rolar d10 (para quem usa dados físicos)">Avançar (+1)</button>
+                                <button class="btn" @click="newScene(false)" title="Rola d10 digital contra o Fator de Caos">Testar d10</button>
                             </div>
                             <p class="small dim" style="margin: 6px 0 0">d10 ≤ Caos: ímpar = cena alterada, par = cena interrompida (Evento Aleatório).</p>
                         </section>

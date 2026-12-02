@@ -89,13 +89,22 @@ class PlayController extends Controller
         return $this->reply([$this->record($campaign, 'meaning', $r['table'], $r['text'], $r)], $campaign, $r);
     }
 
-    /** Começa uma cena nova: testa a cena esperada contra o Caos. */
+    /** Começa uma cena nova: testa a cena esperada contra o Caos, ou avança manualmente (dados físicos). */
     public function scene(Request $request, Campaign $campaign)
     {
-        $data = $request->validate(['title' => 'nullable|string|max:2000']);
+        $data = $request->validate([
+            'title' => 'nullable|string|max:2000',
+            'manual' => 'boolean',
+        ]);
         $campaign->scene += 1;
         $campaign->scene_title = $data['title'] ?? null;
         $campaign->save();
+
+        if (! empty($data['manual'])) {
+            $body = ($data['title'] ?? '') ?: 'Nova cena iniciada.';
+
+            return $this->reply([$this->record($campaign, 'scene', "Cena {$campaign->scene}", $body)], $campaign, ['manual' => true, 'scene' => $campaign->scene]);
+        }
 
         $flavor = $campaign->chaos_flavor ?: 'standard';
         $r = $this->mythic->sceneCheck($campaign->chaos_factor, $campaign->threads ?? [], $campaign->npcs ?? [], $flavor);

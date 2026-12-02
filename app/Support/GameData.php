@@ -41,6 +41,7 @@ class GameData
         $out['mythic'] = [
             'odds' => $m['odds'],
             'chart_steps' => $m['chart_steps'],
+            'fate_check' => $m['fate_check'],
             'chaos_flavors' => $m['chaos_flavors'] ?? [],
             'event_focus' => $m['event_focus'],
             'scene_adjust' => $m['scene_adjust'],
@@ -48,7 +49,9 @@ class GameData
             'npc_behavior' => $m['npc_behavior'] ?? [],
             'npc_statistics' => $m['npc_statistics'] ?? [],
             'meaning' => array_map(fn ($t) => $t['name'], $m['meaning']),
+            'meaning_tables' => $m['meaning'],
             'elements' => array_keys($m['elements']),
+            'element_tables' => $m['elements'],
         ];
 
         return $out;
